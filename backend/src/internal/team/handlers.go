@@ -1,0 +1,64 @@
+package team
+
+import (
+	"encoding/json"
+	"fmt"
+	"io"
+	"net/http"
+	"strconv"
+)
+
+type Handler struct {
+	service TeamService
+}
+
+func NewHandler(service TeamService) *Handler {
+	return &Handler{
+		service: service,
+	}
+}
+
+func (h *Handler) GetTeamById(w http.ResponseWriter, r *http.Request) {
+	id, err := strconv.ParseInt(r.PathValue("tid"), 10, 64)
+	if err != nil {
+		fmt.Println("Error in handler")
+		fmt.Println(err)
+	}
+	team, err := h.service.getTeamById(id)
+	if err != nil {
+		fmt.Println("Error in handler")
+	}
+	json_team, err := json.Marshal(team)
+	if err != nil {
+		fmt.Println("Error in handler")
+		fmt.Println(err)
+	}
+	w.Write(json_team)
+}
+
+func (h *Handler) CreateTeam(w http.ResponseWriter, r *http.Request) {
+	body, err := io.ReadAll(r.Body)
+	if err != nil {
+		fmt.Println("Error in handler:")
+		fmt.Println(err)
+	}
+	var req CreateTeamRequest
+	err = json.Unmarshal(body, &req)
+	if err != nil {
+		fmt.Println("Error in handler:")
+		fmt.Println(err)
+	}
+	id, err := h.service.createTeam(req)
+	if err != nil {
+		fmt.Println("Error in handler")
+	}
+	res := CreateTeamResponse{
+		Tid: id,
+	}
+	resBody, err := json.Marshal(res)
+	if err != nil {
+		fmt.Println("Error in handler")
+		fmt.Println(err)
+	}
+	w.Write(resBody)
+}

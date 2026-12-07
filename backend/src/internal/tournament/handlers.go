@@ -1,0 +1,51 @@
+package tournament
+
+import (
+	"encoding/json"
+	"fmt"
+	"io"
+	"net/http"
+	"strconv"
+)
+
+type Handler struct {
+	service TournamentService
+}
+
+func NewHandler(service TournamentService) *Handler {
+	return &Handler{
+		service: service,
+	}
+}
+
+func (h Handler) GetTournament(w http.ResponseWriter, r *http.Request) {
+	id, err := strconv.ParseInt(r.PathValue("tourid"), 10, 64)
+	if err != nil {
+		fmt.Println(err)
+		fmt.Println("Error in converting id")
+	}
+	tournament, err :=  h.service.getTournamentById(id)
+	if err != nil {
+		fmt.Println("Error in handler:")
+		fmt.Println(err)
+	}
+	json_t, err := json.Marshal(tournament)
+	w.Write(json_t)
+}
+
+func (h Handler) CreateTournament(w http.ResponseWriter, r *http.Request) {
+	body, err := io.ReadAll(r.Body)
+	if err != nil {
+		fmt.Println("Error create new user")
+	}
+	var req CreateTournamentRequest
+	err = json.Unmarshal(body, &req)
+	if err != nil {
+		fmt.Println("Error in parsing json")
+	}
+	id, err := h.service.createTournament(req)
+	if err != nil {
+		fmt.Println("Error in creating new tournament")
+	}
+	fmt.Println(id)
+}
