@@ -30,6 +30,28 @@ func (r *Repository) getTournamentById(id int64) (Tournament, error) {
 	return tournament, err
 }
 
+func (r *Repository) getAllTournament() ([]Tournament, error) {
+	var tournaments []Tournament
+	rows, err := r.db.Query(context.Background(), `
+		SELECT *
+		FROM Tournaments T
+	`)
+	if err != nil {
+		fmt.Println("Error  happened in repo layer")
+		fmt.Println(err)
+	}
+	for rows.Next() {
+		var tournament Tournament
+		err := rows.Scan(&tournament.Tourid, &tournament.Name)
+		if err != nil {
+			fmt.Println("Error happened in repo layer")
+			fmt.Println(err)
+		}
+		tournaments = append(tournaments, tournament)
+	}
+	return tournaments, err
+}
+
  
 func (r *Repository) createTournament(req CreateTournamentRequest) (int64, error) {
 	var newId int64
