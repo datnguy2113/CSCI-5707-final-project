@@ -1,4 +1,4 @@
-DROP TABLE IF EXISTS Stats, Games, Teams, Divisions, Tournaments CASCADE;
+DROP TABLE IF EXISTS Registers, Stats, Games, Teams, Divisions, Tournaments CASCADE;
 
 CREATE TABLE IF NOT EXISTS Tournaments (
     tourid BIGINT GENERATED ALWAYS AS IDENTITY,
@@ -27,7 +27,7 @@ CREATE TABLE IF NOT EXISTS Games (
     date Date,
     tourid BIGINT NOT NULL,
     home_team_id BIGINT,
-    away_team_id BIGint,
+    away_team_id BIGINT,
     PRIMARY KEY (gameid),
     FOREIGN KEY (divid) REFERENCES Divisions ON DELETE NO ACTION,
     FOREIGN KEY (tourid) REFERENCES Tournaments ON DELETE NO ACTION,
@@ -44,135 +44,135 @@ CREATE TABLE IF NOT EXISTS Stats (
 );
 
 CREATE TABLE IF NOT EXISTS Registers (
-    tid BIGINT,
-    tourid BIGINT, 
+    tid BIGINT NOT NULL,
+    tourid BIGINT NOT NULL,
+    PRIMARY KEY (tid, tourid),
     FOREIGN KEY (tid) REFERENCES Teams ON DELETE CASCADE,
     FOREIGN KEY (tourid) REFERENCES Tournaments ON DELETE CASCADE
-)
+);
 
 INSERT INTO Tournaments (name)
 VALUES ('2026 Shakopee Flag Football');
 
 INSERT INTO Teams (name)
 VALUES
-    ('K1-T1-Lime Green'),                    -- 1
-    ('Flowers K-1st-T2-Green'),              -- 2
-    ('K1-T3-Blue'),                          -- 3
-    ('K1-T4-Red'),                           -- 4
-    ('K1-T5-Black'),                         -- 5
-    ('2nd-3rd-T1-Neon Bolts'),               -- 6
-    ('2nd-3rd-T2-Grey'),                     -- 7
-    ('2nd-3rd-T3-Hunter Green (Mean Green)'),-- 8
-    ('2nd-3rd-T4-Light Blue'),               -- 9
-    ('2nd-3rd-T5-White'),                    -- 10
-    ('2nd-3rd-T6-Purple'),                   -- 11
-    ('2nd-3rd-T7-Orange'),                   -- 12
-    ('2nd-3rd-T8-Yellow'),                   -- 13
-    ('Girls 4th-5th-T1-Pink'),               -- 14
-    ('Girls 4th-5th-T2-Purple'),             -- 15
-    ('Girls 4th-5th-T3-Red'),                -- 16
-    ('Girls 6th-8th-T1-Black'),              -- 17
-    ('Girls 6th-8th-T2-Lime Green'),         -- 18
-    ('Girls 6th-8th-T3-Orange');             -- 19
+    ('K1-T1-Lime Green'),
+    ('Flowers K-1st-T2-Green'),
+    ('K1-T3-Blue'),
+    ('K1-T4-Red'),
+    ('K1-T5-Black'),
+    ('2nd-3rd-T1-Neon Bolts'),
+    ('2nd-3rd-T2-Grey'),
+    ('2nd-3rd-T3-Hunter Green (Mean Green)'),
+    ('2nd-3rd-T4-Light Blue'),
+    ('2nd-3rd-T5-White'),
+    ('2nd-3rd-T6-Purple'),
+    ('2nd-3rd-T7-Orange'),
+    ('2nd-3rd-T8-Yellow'),
+    ('Girls 4th-5th-T1-Pink'),
+    ('Girls 4th-5th-T2-Purple'),
+    ('Girls 4th-5th-T3-Red'),
+    ('Girls 6th-8th-T1-Black'),
+    ('Girls 6th-8th-T2-Lime Green'),
+    ('Girls 6th-8th-T3-Orange');
+
+INSERT INTO Registers (tid, tourid)
+SELECT tid, 1
+FROM Teams;
 
 INSERT INTO Divisions (min_age, max_age)
 VALUES
-    (5, 7),    -- 1: K-1st
-    (7, 9),    -- 2: 2nd-3rd
-    (9, 11),   -- 3: Girls 4th-5th
-    (11, 14);  -- 4: Girls 6th-8th
+    (5, 7),
+    (7, 9),
+    (9, 11),
+    (11, 14);
 
 INSERT INTO Games (field, referee, date, divid, tourid, home_team_id, away_team_id)
 VALUES
-    -- 8/29/2026
-    (1, 'Reese B', '8/29/2026', 2, 1, 6, 13),           -- 1
-    (2, 'Duane Bogne', '8/29/2026', 2, 1, 7, 12),       -- 2
-    (3, 'Talen', '8/29/2026', 2, 1, 8, 11),             -- 3
-    (4, 'Gianna Roberson', '8/29/2026', 2, 1, 9, 10),   -- 4
-    (1, 'Reese B', '8/29/2026', 2, 1, 6, 12),           -- 5
-    (2, 'Duane Bogne', '8/29/2026', 2, 1, 13, 11),      -- 6
-    (3, 'Talen', '8/29/2026', 2, 1, 7, 10),             -- 7
-    (4, 'Gianna Roberson', '8/29/2026', 2, 1, 8, 9),    -- 8
-    (1, 'N/A', '8/29/2026', 1, 1, 2, 5),                -- 9
-    (2, 'Duane Bogne', '8/29/2026', 1, 1, 3, 4),        -- 10
-    (3, 'Talen', '8/29/2026', 3, 1, 14, 15),            -- 11
-    (4, 'Gianna Roberson', '8/29/2026', 4, 1, 17, 18),  -- 12
-    (1, 'N/A', '8/29/2026', 1, 1, 1, 5),                -- 13
-    (2, 'Duane Bogne', '8/29/2026', 1, 1, 2, 3),        -- 14
-    (3, 'Talen', '8/29/2026', 3, 1, 14, 16),            -- 15
-    (4, 'Gianna Roberson', '8/29/2026', 4, 1, 17, 19),  -- 16
-    (1, 'N/A', '8/29/2026', 1, 1, 1, 4),                -- 17
-    (2, 'Duane Bogne', '8/29/2026', 3, 1, 15, 16),      -- 18
-    (3, 'Gianna Roberson', '8/29/2026', 4, 1, 18, 19),  -- 19
-    -- 9/12/2026
-    (1, 'Duane Bogne', '9/12/2026', 2, 1, 6, 11),       -- 20
-    (2, 'Romere Lahr', '9/12/2026', 2, 1, 12, 10),      -- 21
-    (3, 'Gianna Roberson', '9/12/2026', 2, 1, 13, 9),   -- 22
-    (4, 'Talen Thomas', '9/12/2026', 2, 1, 7, 8),       -- 23
-    (1, 'Duane Bogne', '9/12/2026', 2, 1, 6, 10),       -- 24
-    (2, 'Romere Lahr', '9/12/2026', 2, 1, 11, 9),       -- 25
-    (3, 'Gianna Roberson', '9/12/2026', 2, 1, 12, 8),   -- 26
-    (4, 'Talen Thomas', '9/12/2026', 2, 1, 13, 7),      -- 27
-    (1, 'Duane Bogne', '9/12/2026', 1, 1, 4, 5),        -- 28
-    (2, 'Romere Lahr', '9/12/2026', 3, 1, 14, 16),      -- 29
-    (3, 'Gianna Roberson', '9/12/2026', 4, 1, 17, 19),  -- 30
-    (1, 'Duane Bogne', '9/12/2026', 1, 1, 5, 3),        -- 31
-    (2, 'Romere Lahr', '9/12/2026', 1, 1, 1, 2),        -- 32
-    (3, 'Gianna Roberson', '9/12/2026', 3, 1, 14, 15),  -- 33
-    (4, 'Kaydence Brown', '9/12/2026', 4, 1, 17, 18),   -- 34
-    (1, 'Duane Bogne', '9/12/2026', 1, 1, 4, 2),        -- 35
-    (2, 'Romere Lahr', '9/12/2026', 1, 1, 1, 3),        -- 36
-    (3, 'Gianna Roberson', '9/12/2026', 3, 1, 15, 16),  -- 37
-    (4, 'Kaydence Brown', '9/12/2026', 4, 1, 18, 19),   -- 38
-    -- 9/26/2026
-    (1, 'Duane Bogne', '9/26/2026', 2, 1, 6, 9),        -- 39
-    (2, 'Kiiantes Todd', '9/26/2026', 2, 1, 10, 8),     -- 40
-    (3, 'Garrett Blondin', '9/26/2026', 2, 1, 11, 7),   -- 41
-    (4, 'Gianna Roberson', '9/26/2026', 2, 1, 12, 13),  -- 42
-    (1, 'Duane Bogne', '9/26/2026', 2, 1, 6, 7),        -- 43
-    (2, 'Kiiantes Todd', '9/26/2026', 2, 1, 8, 13),     -- 44
-    (3, 'Romere Lahr', '9/26/2026', 2, 1, 9, 12),       -- 45
-    (4, 'Gianna Roberson', '9/26/2026', 2, 1, 10, 11),  -- 46
-    (1, 'Duane Bogne', '9/26/2026', 2, 1, 6, 8),        -- 47
-    (2, 'Kiiantes Todd', '9/26/2026', 2, 1, 9, 7),      -- 48
-    (3, 'Romere Lahr', '9/26/2026', 2, 1, 10, 13),      -- 49
-    (4, 'Gianna Roberson', '9/26/2026', 2, 1, 11, 12),  -- 50
-    (1, 'Duane Bogne', '9/26/2026', 1, 1, 3, 4),        -- 51
-    (2, 'Kiiantes Todd', '9/26/2026', 1, 1, 1, 2),      -- 52
-    (1, 'N/A', '9/26/2026', 1, 1, 2, 5),                -- 53
-    (2, 'Duane Bogne', '9/26/2026', 1, 1, 1, 3),        -- 54
-    (3, 'Romere Lahr', '9/26/2026', 3, 1, 14, 16),      -- 55
-    (4, 'Kaydence Brown', '9/26/2026', 4, 1, 17, 19),   -- 56
-    (1, 'Duane Bogne', '9/26/2026', 1, 1, 1, 4),        -- 57
-    (2, 'Garrett Blondin', '9/26/2026', 1, 1, 5, 3),    -- 58
-    (3, 'N/A', '9/26/2026', 3, 1, 14, 15),              -- 59
-    (4, 'Gianna Roberson', '9/26/2026', 4, 1, 17, 18),  -- 60
-    (1, 'Duane Bogne', '9/26/2026', 1, 1, 1, 5),        -- 61
-    (2, 'Kiiantes Todd', '9/26/2026', 1, 1, 4, 2),      -- 62
-    (3, 'N/A', '9/26/2026', 3, 1, 15, 16),              -- 63
-    (4, 'Deonta Thomas', '9/26/2026', 4, 1, 18, 19),    -- 64
-    (1, 'Duane Bogne', '9/26/2026', 1, 1, 4, 5),        -- 65
-    (2, 'Kiiantes Todd', '9/26/2026', 1, 1, 2, 3),      -- 66
-    -- 10/3/2026
-    (NULL, 'Duane Bogne', '10/3/2026', 2, 1, 7, 8),     -- 67
-    (NULL, 'Kiiantes Todd', '10/3/2026', 2, 1, 9, 10),  -- 68
-    (NULL, 'Damarion White', '10/3/2026', 2, 1, 11, 12),-- 69
-    (NULL, 'Kaydence Brown', '10/3/2026', 2, 1, 13, 6), -- 70
-    (NULL, 'Deonta', '10/3/2026', 4, 1, 17, 19),        -- 71
-    (NULL, 'Duane Bogne', '10/3/2026', 2, 1, 13, 7),    -- 72
-    (NULL, 'Damarion White', '10/3/2026', 2, 1, 11, 9), -- 73
-    (NULL, 'Deonta', '10/3/2026', 4, 1, 18, 17),        -- 74
-    (NULL, 'Talen', '10/3/2026', 3, 1, 14, 15),         -- 75
-    (NULL, 'Talen', '10/3/2026', 1, 1, 1, 3),           -- 76
-    (NULL, 'Duane Bogne', '10/3/2026', 2, 1, 13, 9),    -- 77
-    (NULL, 'Romere', '10/3/2026', 1, 1, 4, 5),          -- 78
-    (NULL, 'Kiiantes Todd', '10/3/2026', 1, 1, 2, 1),   -- 79
-    (NULL, 'Duane Bogne', '10/3/2026', 3, 1, 16, 14),   -- 80
-    (NULL, 'Romere Talen', '10/3/2026', 1, 1, 2, 5);    -- 81
+    (1, 'Reese B', '8/29/2026', 2, 1, 6, 13),
+    (2, 'Duane Bogne', '8/29/2026', 2, 1, 7, 12),
+    (3, 'Talen', '8/29/2026', 2, 1, 8, 11),
+    (4, 'Gianna Roberson', '8/29/2026', 2, 1, 9, 10),
+    (1, 'Reese B', '8/29/2026', 2, 1, 6, 12),
+    (2, 'Duane Bogne', '8/29/2026', 2, 1, 13, 11),
+    (3, 'Talen', '8/29/2026', 2, 1, 7, 10),
+    (4, 'Gianna Roberson', '8/29/2026', 2, 1, 8, 9),
+    (1, 'N/A', '8/29/2026', 1, 1, 2, 5),
+    (2, 'Duane Bogne', '8/29/2026', 1, 1, 3, 4),
+    (3, 'Talen', '8/29/2026', 3, 1, 14, 15),
+    (4, 'Gianna Roberson', '8/29/2026', 4, 1, 17, 18),
+    (1, 'N/A', '8/29/2026', 1, 1, 1, 5),
+    (2, 'Duane Bogne', '8/29/2026', 1, 1, 2, 3),
+    (3, 'Talen', '8/29/2026', 3, 1, 14, 16),
+    (4, 'Gianna Roberson', '8/29/2026', 4, 1, 17, 19),
+    (1, 'N/A', '8/29/2026', 1, 1, 1, 4),
+    (2, 'Duane Bogne', '8/29/2026', 3, 1, 15, 16),
+    (3, 'Gianna Roberson', '8/29/2026', 4, 1, 18, 19),
+    (1, 'Duane Bogne', '9/12/2026', 2, 1, 6, 11),
+    (2, 'Romere Lahr', '9/12/2026', 2, 1, 12, 10),
+    (3, 'Gianna Roberson', '9/12/2026', 2, 1, 13, 9),
+    (4, 'Talen Thomas', '9/12/2026', 2, 1, 7, 8),
+    (1, 'Duane Bogne', '9/12/2026', 2, 1, 6, 10),
+    (2, 'Romere Lahr', '9/12/2026', 2, 1, 11, 9),
+    (3, 'Gianna Roberson', '9/12/2026', 2, 1, 12, 8),
+    (4, 'Talen Thomas', '9/12/2026', 2, 1, 13, 7),
+    (1, 'Duane Bogne', '9/12/2026', 1, 1, 4, 5),
+    (2, 'Romere Lahr', '9/12/2026', 3, 1, 14, 16),
+    (3, 'Gianna Roberson', '9/12/2026', 4, 1, 17, 19),
+    (1, 'Duane Bogne', '9/12/2026', 1, 1, 5, 3),
+    (2, 'Romere Lahr', '9/12/2026', 1, 1, 1, 2),
+    (3, 'Gianna Roberson', '9/12/2026', 3, 1, 14, 15),
+    (4, 'Kaydence Brown', '9/12/2026', 4, 1, 17, 18),
+    (1, 'Duane Bogne', '9/12/2026', 1, 1, 4, 2),
+    (2, 'Romere Lahr', '9/12/2026', 1, 1, 1, 3),
+    (3, 'Gianna Roberson', '9/12/2026', 3, 1, 15, 16),
+    (4, 'Kaydence Brown', '9/12/2026', 4, 1, 18, 19),
+    (1, 'Duane Bogne', '9/26/2026', 2, 1, 6, 9),
+    (2, 'Kiiantes Todd', '9/26/2026', 2, 1, 10, 8),
+    (3, 'Garrett Blondin', '9/26/2026', 2, 1, 11, 7),
+    (4, 'Gianna Roberson', '9/26/2026', 2, 1, 12, 13),
+    (1, 'Duane Bogne', '9/26/2026', 2, 1, 6, 7),
+    (2, 'Kiiantes Todd', '9/26/2026', 2, 1, 8, 13),
+    (3, 'Romere Lahr', '9/26/2026', 2, 1, 9, 12),
+    (4, 'Gianna Roberson', '9/26/2026', 2, 1, 10, 11),
+    (1, 'Duane Bogne', '9/26/2026', 2, 1, 6, 8),
+    (2, 'Kiiantes Todd', '9/26/2026', 2, 1, 9, 7),
+    (3, 'Romere Lahr', '9/26/2026', 2, 1, 10, 13),
+    (4, 'Gianna Roberson', '9/26/2026', 2, 1, 11, 12),
+    (1, 'Duane Bogne', '9/26/2026', 1, 1, 3, 4),
+    (2, 'Kiiantes Todd', '9/26/2026', 1, 1, 1, 2),
+    (1, 'N/A', '9/26/2026', 1, 1, 2, 5),
+    (2, 'Duane Bogne', '9/26/2026', 1, 1, 1, 3),
+    (3, 'Romere Lahr', '9/26/2026', 3, 1, 14, 16),
+    (4, 'Kaydence Brown', '9/26/2026', 4, 1, 17, 19),
+    (1, 'Duane Bogne', '9/26/2026', 1, 1, 1, 4),
+    (2, 'Garrett Blondin', '9/26/2026', 1, 1, 5, 3),
+    (3, 'N/A', '9/26/2026', 3, 1, 14, 15),
+    (4, 'Gianna Roberson', '9/26/2026', 4, 1, 17, 18),
+    (1, 'Duane Bogne', '9/26/2026', 1, 1, 1, 5),
+    (2, 'Kiiantes Todd', '9/26/2026', 1, 1, 4, 2),
+    (3, 'N/A', '9/26/2026', 3, 1, 15, 16),
+    (4, 'Deonta Thomas', '9/26/2026', 4, 1, 18, 19),
+    (1, 'Duane Bogne', '9/26/2026', 1, 1, 4, 5),
+    (2, 'Kiiantes Todd', '9/26/2026', 1, 1, 2, 3),
+    (NULL, 'Duane Bogne', '10/3/2026', 2, 1, 7, 8),
+    (NULL, 'Kiiantes Todd', '10/3/2026', 2, 1, 9, 10),
+    (NULL, 'Damarion White', '10/3/2026', 2, 1, 11, 12),
+    (NULL, 'Kaydence Brown', '10/3/2026', 2, 1, 13, 6),
+    (NULL, 'Deonta', '10/3/2026', 4, 1, 17, 19),
+    (NULL, 'Duane Bogne', '10/3/2026', 2, 1, 13, 7),
+    (NULL, 'Damarion White', '10/3/2026', 2, 1, 11, 9),
+    (NULL, 'Deonta', '10/3/2026', 4, 1, 18, 17),
+    (NULL, 'Talen', '10/3/2026', 3, 1, 14, 15),
+    (NULL, 'Talen', '10/3/2026', 1, 1, 1, 3),
+    (NULL, 'Duane Bogne', '10/3/2026', 2, 1, 13, 9),
+    (NULL, 'Romere', '10/3/2026', 1, 1, 4, 5),
+    (NULL, 'Kiiantes Todd', '10/3/2026', 1, 1, 2, 1),
+    (NULL, 'Duane Bogne', '10/3/2026', 3, 1, 16, 14),
+    (NULL, 'Romere Talen', '10/3/2026', 1, 1, 2, 5);
 
 INSERT INTO Stats (score, gameid, tid)
 VALUES
-    -- 8/29/2026
     (13, 1, 6),
     (18, 1, 13),
     (19, 2, 7),
@@ -211,7 +211,6 @@ VALUES
     (14, 18, 16),
     (20, 19, 18),
     (6, 19, 19),
-    -- 9/12/2026
     (12, 20, 6),
     (12, 20, 11),
     (6, 21, 12),
@@ -250,7 +249,6 @@ VALUES
     (20, 37, 16),
     (22, 38, 18),
     (6, 38, 19),
-    -- 9/26/2026
     (13, 39, 6),
     (22, 39, 9),
     (7, 40, 10),
@@ -307,7 +305,6 @@ VALUES
     (24, 65, 5),
     (19, 66, 2),
     (6, 66, 3),
-    -- 10/3/2026
     (23, 67, 7),
     (12, 67, 8),
     (18, 68, 9),
