@@ -43,6 +43,13 @@ CREATE TABLE IF NOT EXISTS Stats (
     FOREIGN KEY (tid) REFERENCES Teams ON DELETE CASCADE
 );
 
+CREATE TABLE IF NOT EXISTS Registers (
+    tid BIGINT,
+    tourid BIGINT, 
+    FOREIGN KEY (tid) REFERENCES Teams ON DELETE CASCADE,
+    FOREIGN KEY (tourid) REFERENCES Tournaments ON DELETE CASCADE
+)
+
 INSERT INTO Tournaments (name)
 VALUES ('2026 Shakopee Flag Football');
 
