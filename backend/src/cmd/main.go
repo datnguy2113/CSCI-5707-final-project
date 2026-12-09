@@ -47,6 +47,7 @@ func main() {
 	gameService := game.NewService(gameRepo)
 	gameHandler := game.NewHandler(gameService)
 
+	mux.HandleFunc("GET /tournament/all", tournamentHandler.GetAllTournaments)
 	mux.HandleFunc("POST /tournament", tournamentHandler.CreateTournament)
 	mux.HandleFunc("GET /tournament/{tourid}", tournamentHandler.GetTournament)
 
