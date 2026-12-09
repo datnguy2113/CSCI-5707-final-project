@@ -3,7 +3,6 @@ package team
 import (
 	"context"
 	"fmt"
-
 	"github.com/jackc/pgx/v5"
 )
 
@@ -30,6 +29,31 @@ func (r *Repository) getTeamById(id int64) (Team, error) {
 		fmt.Println(err)
 	}
 	return team, err
+}
+
+
+
+func (r *Repository) getTeamByTournamentId(id int64) ([]Team, error) {
+	var teams []Team
+	rows, err := r.db.Query(context.Background(), `
+		SELECT T.tid, T.name
+		FROM Registers R, Team T
+		WHERE R.tid = T.tid AND R.tourid
+	`, id)
+	if err != nil {
+		fmt.Println("Error in repo layer")
+		fmt.Println(err)
+	}
+	for rows.Next() {
+		var team Team
+		err := rows.Scan(&team.Tid, &team.Name)
+		if err != nil {
+			fmt.Println("Error in repo layer")
+			fmt.Println(err)
+		}
+		teams = append(teams, team)
+	}
+	return teams, err
 }
 
 
