@@ -1,0 +1,24 @@
+import type { ReactNode } from "react";
+import UrlContext, { type UrlList } from "../../contexts/UrlContexts";
+
+type UrlProviderType = {
+    children: ReactNode
+}
+
+const UrlProvider = ({children} : UrlProviderType) => {
+    const api_url = import.meta.env.VITE_API_URL;
+    const urls: UrlList = {
+        tournamentURL: api_url + "/tournament/all"
+    }
+
+    return (
+        <UrlContext
+            value={urls}
+        >
+            {children}
+        </UrlContext>
+    );
+
+};
+
+export default UrlProvider;
