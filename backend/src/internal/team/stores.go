@@ -33,12 +33,12 @@ func (r *Repository) getTeamById(id int64) (Team, error) {
 
 
 
-func (r *Repository) getTeamByTournamentId(id int64) ([]Team, error) {
+func (r *Repository) getTeamsByTournamentId(id int64) ([]Team, error) {
 	var teams []Team
 	rows, err := r.db.Query(context.Background(), `
 		SELECT T.tid, T.name
-		FROM Registers R, Team T
-		WHERE R.tid = T.tid AND R.tourid
+		FROM Registers R, Teams T
+		WHERE R.tid = T.tid AND R.tourid = ($1)
 	`, id)
 	if err != nil {
 		fmt.Println("Error in repo layer")
