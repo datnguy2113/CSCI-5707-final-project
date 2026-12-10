@@ -1,8 +1,11 @@
+import { Route, Routes } from "react-router";
+import HomePage from "./pages/HomePage";
+
 const App = () => {
   return (
-    <>
-      <p className="">Hello world</p>
-    </>
+    <Routes>
+      <Route path="/" element={<HomePage/>}/>
+    </Routes>
   );
 };
 
