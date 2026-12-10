@@ -7,3 +7,7 @@ type CreateTeamRequest struct {
 type CreateTeamResponse struct {
 	Tid int64 `json:"tid"`
 }
+
+type TeamsResponse struct {
+	Teams []Team `json:"teams"`
+}
