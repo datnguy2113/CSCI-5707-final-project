@@ -3,14 +3,14 @@ package main
 import (
 	"context"
 	"final_project/src/internal/game"
+	"final_project/src/internal/middlewares"
 	"final_project/src/internal/team"
 	"final_project/src/internal/tournament"
 	"final_project/src/migrations"
 	"fmt"
+	"github.com/jackc/pgx/v5"
 	"net/http"
 	"os"
-
-	"github.com/jackc/pgx/v5"
 )
 
 const (
@@ -60,6 +60,6 @@ func main() {
 	mux.HandleFunc("POST /game", gameHandler.CreateGame)
 
 	fmt.Printf("Server listen on port: %d\n", PORT)
-	http.ListenAndServe(fmt.Sprintf(":%d", PORT), mux)
+	http.ListenAndServe(fmt.Sprintf(":%d", PORT), middlewares.CorsMiddleware(mux))
 
 }
