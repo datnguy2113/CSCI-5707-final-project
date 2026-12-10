@@ -1,1 +1,34 @@
-
+[
+  {
+    "tourid": 1,
+    "name": "2026 Shakopee Flag Football"
+  },
+  {
+    "tourid": 2,
+    "name": "2026 Battle of the North 7on7 Showcase"
+  },
+  {
+    "tourid": 3,
+    "name": "2026 MidAmerican Madness 7on7 Championships"
+  },
+  {
+    "tourid": 4,
+    "name": "2026 Snow Bowl Flag Football Tournament"
+  },
+  {
+    "tourid": 5,
+    "name": "2026 Ultimate Warfare 7on7 Face off (10U/12U)"
+  },
+  {
+    "tourid": 6,
+    "name": "2026 Ultimate Warfare 7on7 Face off (14U/15U/18U)"
+  },
+  {
+    "tourid": 7,
+    "name": "2026 Great Lakes Rivals 7on7 Takeover"
+  },
+  {
+    "tourid": 8,
+    "name": "Midwest Legends 7on7 Classic 2026"
+  }
+]

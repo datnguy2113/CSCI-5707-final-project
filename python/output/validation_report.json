@@ -1,0 +1,178 @@
+{
+  "record_counts": {
+    "tournaments": 8,
+    "teams": 173,
+    "divisions": 15,
+    "games": 588,
+    "stats": 1176
+  },
+  "files": {
+    "2026 Shakopee Flag Football Game Schedule_2026.xlsx": {
+      "source_game_rows": 81,
+      "new_games": 81
+    },
+    "2026_Battle_of_the_North_7on7_Showcase_Standings_and_Results.xlsx": {
+      "source_game_rows": 145,
+      "new_games": 145
+    },
+    "2026_MidAmerican_Madness_7on7_Championships_Standings_and_Results.xlsx": {
+      "source_game_rows": 106,
+      "new_games": 106
+    },
+    "2026_Snow_Bowl_Flag_Football_Tournament_Standings_and_Results.xlsx": {
+      "source_game_rows": 19,
+      "new_games": 19
+    },
+    "2026_Ultimare_Warfare_7on7_Face_off__10U_12U__Standings_and_Results.xlsx": {
+      "source_game_rows": 18,
+      "new_games": 18
+    },
+    "2026_Ultimate_Warfare_7on7_Face_off__14U_15U_18U__Standings_and_Results.xlsx": {
+      "source_game_rows": 27,
+      "new_games": 27
+    },
+    "Great_Lakes_Rivals_7on7_Takeover_Standings_and_Results.xlsx": {
+      "source_game_rows": 46,
+      "new_games": 40
+    },
+    "Midwest_Legends_7on7_Classic_2026_Standings_and_Results.xlsx": {
+      "source_game_rows": 152,
+      "new_games": 152
+    }
+  },
+  "duplicate_crossover_rows_removed": 6,
+  "validation": "PASS: unique IDs, all foreign keys resolve, exactly two scores per game with correct team IDs",
+  "null_fields": 21,
+  "null_referees": 588,
+  "division_labels": {
+    "1": "K-1",
+    "2": "2nd-3rd",
+    "3": "Girls 4-5",
+    "4": "Girls 6-8",
+    "5": "8U",
+    "6": "12U",
+    "7": "14U",
+    "8": "10U",
+    "9": "18U",
+    "10": "15U",
+    "11": "14U - Girls",
+    "12": "12U - Girls",
+    "13": "14U/15U crossover",
+    "14": "10U/12U crossover",
+    "15": "Girls Varsity"
+  },
+  "field_codes_by_tournament": {
+    "2": {
+      "SHS Field 7B": 172,
+      "SHS Field 7A": 171,
+      "SHS Field 1": 1,
+      "SHS Field 2": 2,
+      "SHS Field 3": 3,
+      "SHS Field 4": 4,
+      "SHS Field 5": 5,
+      "SHS Field 6": 6
+    },
+    "3": {
+      "MID Indoor Field 1": 1,
+      "MID Indoor Field 2": 2,
+      "MID Outdoor Field 3": 3,
+      "MID Outdoor Field 4": 4,
+      "MID Indoor Quad Field 1A": 111,
+      "MID Indoor Quad Field 1B": 112,
+      "MID Indoor Quad Field 2A": 121,
+      "MID Indoor Quad Field 2B": 122
+    },
+    "4": {
+      "AUG Field 1": 1,
+      "AUG Field 2": 2,
+      "AUG Field 3": 3,
+      "AUG Field 4": 4
+    },
+    "5": {
+      "END Field 1": 1,
+      "END Field 2": 2
+    },
+    "6": {
+      "END Field 1": 1,
+      "END Field 2": 2
+    },
+    "7": {
+      "PHS Field 2": 2,
+      "PHS F1-A": 111,
+      "PHS F2-A": 121,
+      "PHS Field 1": 1
+    },
+    "8": {
+      "CON Field 5": 5,
+      "CON Field 1": 1,
+      "CON Field 2": 2,
+      "CON Field 4": 4,
+      "CON Field 3": 3
+    }
+  },
+  "standings_team_event_pairs_without_games": [],
+  "notes": [
+    {
+      "file": "2026_Ultimare_Warfare_7on7_Face_off__10U_12U__Standings_and_Results.xlsx",
+      "row": 23,
+      "issue": "Bracket placeholders resolved from scored semifinals",
+      "original": [
+        "Bracket Winner B1",
+        "Bracket Winner B2"
+      ],
+      "resolved": [
+        "Iowa Flex",
+        "Sanford Sports"
+      ]
+    },
+    {
+      "file": "2026_Ultimare_Warfare_7on7_Face_off__10U_12U__Standings_and_Results.xlsx",
+      "row": 43,
+      "issue": "Bracket placeholders resolved from scored semifinals",
+      "original": [
+        "Bracket Winner B1",
+        "Bracket Winner B2"
+      ],
+      "resolved": [
+        "Sanford Sports",
+        "Iowa Flex"
+      ]
+    },
+    {
+      "gameid": 397,
+      "issue": "Conflicting field labels in duplicate cross-division listings; field set null"
+    },
+    {
+      "gameid": 399,
+      "issue": "Conflicting field labels in duplicate cross-division listings; field set null"
+    },
+    {
+      "gameid": 401,
+      "issue": "Conflicting field labels in duplicate cross-division listings; field set null"
+    },
+    {
+      "gameid": 425,
+      "issue": "Conflicting field labels in duplicate cross-division listings; field set null"
+    },
+    {
+      "gameid": 427,
+      "issue": "Conflicting field labels in duplicate cross-division listings; field set null"
+    },
+    {
+      "gameid": 428,
+      "issue": "Conflicting field labels in duplicate cross-division listings; field set null"
+    }
+  ],
+  "assumptions": [
+    "Shakopee: use completed games in main export, not overlapping Revised/Sheet1 schedules. Carry forward October 3 date through blank/Champ cells. Shakopee grade-age mapping and team order match existing SQL seed. October short names mapped to existing SQL seed (Blue and Light Blue in 2nd-3rd both map to Light Blue).",
+    "Tournament standings rows are used for team discovery, not scores; scores come from game listings only.",
+    "Team identity: case-insensitive exact name plus age/girls division; preserve color variants; do not merge uncertain aliases. Display name includes division to avoid mixing teams of different ages.",
+    "U divisions: max_age is numeric label, not verified eligibility; min_age unknown (null). Girls Varsity ages unknown. Distinct division IDs preserve labels via this report only. Crossover categories retain separate IDs.",
+    "Ultimate Warfare exports kept as separate tournament sessions because dates differ. Great Lakes title year inferred from game dates.",
+    "Tournament field labels encoded as integers (simple field numbers unchanged; lettered codes 100+10*number+letter position); duplicate crossovers with conflicting field labels use null.",
+    "Tournament exports do not designate home/away; first listed team is home for schema purposes.",
+    "Referees omitted (null) to avoid publishing personal names; no contact or player data exported. Use --include-referees only for an approved private dataset.",
+    "Younger Ultimate Warfare bracket placeholders resolved using winners of scored semifinal games B1 and B2.",
+    "Output is a complete replacement seed, not an append to existing data. Do not run current DROP TABLE migration against a populated database."
+  ]
+}

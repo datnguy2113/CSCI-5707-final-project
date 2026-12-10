@@ -1,0 +1,694 @@
+[
+  {
+    "tid": 1,
+    "name": "K1-T1-Lime Green"
+  },
+  {
+    "tid": 2,
+    "name": "Flowers K-1st-T2-Green"
+  },
+  {
+    "tid": 3,
+    "name": "K1-T3-Blue"
+  },
+  {
+    "tid": 4,
+    "name": "K1-T4-Red"
+  },
+  {
+    "tid": 5,
+    "name": "K1-T5-Black"
+  },
+  {
+    "tid": 6,
+    "name": "2nd-3rd-T1-Neon Bolts"
+  },
+  {
+    "tid": 7,
+    "name": "2nd-3rd-T2-Grey"
+  },
+  {
+    "tid": 8,
+    "name": "2nd-3rd-T3-Hunter Green (Mean Green)"
+  },
+  {
+    "tid": 9,
+    "name": "2nd-3rd-T4-Light Blue"
+  },
+  {
+    "tid": 10,
+    "name": "2nd-3rd-T5-White"
+  },
+  {
+    "tid": 11,
+    "name": "2nd-3rd-T6-Purple"
+  },
+  {
+    "tid": 12,
+    "name": "2nd-3rd-T7-Orange"
+  },
+  {
+    "tid": 13,
+    "name": "2nd-3rd-T8-Yellow"
+  },
+  {
+    "tid": 14,
+    "name": "Girls 4th-5th-T1-Pink"
+  },
+  {
+    "tid": 15,
+    "name": "Girls 4th-5th-T2-Purple"
+  },
+  {
+    "tid": 16,
+    "name": "Girls 4th-5th-T3-Red"
+  },
+  {
+    "tid": 17,
+    "name": "Girls 6th-8th-T1-Black"
+  },
+  {
+    "tid": 18,
+    "name": "Girls 6th-8th-T2-Lime Green"
+  },
+  {
+    "tid": 19,
+    "name": "Girls 6th-8th-T3-Orange"
+  },
+  {
+    "tid": 20,
+    "name": "MN GRIND (8U)"
+  },
+  {
+    "tid": 21,
+    "name": "SF Sharks (8U)"
+  },
+  {
+    "tid": 22,
+    "name": "ETS (8U)"
+  },
+  {
+    "tid": 23,
+    "name": "SF Sharks (12U)"
+  },
+  {
+    "tid": 24,
+    "name": "GRIND 701 (12U)"
+  },
+  {
+    "tid": 25,
+    "name": "MN GRIND (12U)"
+  },
+  {
+    "tid": 26,
+    "name": "MN ICE (12U)"
+  },
+  {
+    "tid": 27,
+    "name": "MN GO GET IT (12U)"
+  },
+  {
+    "tid": 28,
+    "name": "Jsizzles (12U)"
+  },
+  {
+    "tid": 29,
+    "name": "MN GO GET IT (14U)"
+  },
+  {
+    "tid": 30,
+    "name": "Iowa Savages (14U)"
+  },
+  {
+    "tid": 31,
+    "name": "Showtime (14U)"
+  },
+  {
+    "tid": 32,
+    "name": "MFA Made (14U)"
+  },
+  {
+    "tid": 33,
+    "name": "MN ICE (14U)"
+  },
+  {
+    "tid": 34,
+    "name": "SF Sharks (14U)"
+  },
+  {
+    "tid": 35,
+    "name": "MN Phenom (14U)"
+  },
+  {
+    "tid": 36,
+    "name": "GRIND 701 (14U)"
+  },
+  {
+    "tid": 37,
+    "name": "MN GRIND (14U)"
+  },
+  {
+    "tid": 38,
+    "name": "612 Promise (14U)"
+  },
+  {
+    "tid": 39,
+    "name": "MN GRIND (10U)"
+  },
+  {
+    "tid": 40,
+    "name": "MN ICE (10U)"
+  },
+  {
+    "tid": 41,
+    "name": "ETS (10U)"
+  },
+  {
+    "tid": 42,
+    "name": "612 Promise (10U)"
+  },
+  {
+    "tid": 43,
+    "name": "MN Hitmen (10U)"
+  },
+  {
+    "tid": 44,
+    "name": "SF Sharks (10U)"
+  },
+  {
+    "tid": 45,
+    "name": "GRIND 701 (10U)"
+  },
+  {
+    "tid": 46,
+    "name": "MN GRIND PREP (10U)"
+  },
+  {
+    "tid": 47,
+    "name": "GRIND Seniors (18U)"
+  },
+  {
+    "tid": 48,
+    "name": "Sanford Sports (18U)"
+  },
+  {
+    "tid": 49,
+    "name": "C4 Athletics (18U)"
+  },
+  {
+    "tid": 50,
+    "name": "MN GO GET IT (18U)"
+  },
+  {
+    "tid": 51,
+    "name": "MN GRIND GOLD (18U)"
+  },
+  {
+    "tid": 52,
+    "name": "Air Raid (18U)"
+  },
+  {
+    "tid": 53,
+    "name": "GRIND 701-Nitro (18U)"
+  },
+  {
+    "tid": 54,
+    "name": "MN GRIND BLACK (18U)"
+  },
+  {
+    "tid": 55,
+    "name": "E7 United (18U)"
+  },
+  {
+    "tid": 56,
+    "name": "MN Elite Gold (18U)"
+  },
+  {
+    "tid": 57,
+    "name": "GRIND 701-Octane (18U)"
+  },
+  {
+    "tid": 58,
+    "name": "MN ICE (18U)"
+  },
+  {
+    "tid": 59,
+    "name": "MN Elite Black (18U)"
+  },
+  {
+    "tid": 60,
+    "name": "MFA Made (18U)"
+  },
+  {
+    "tid": 61,
+    "name": "Wisconsin Bombers (18U)"
+  },
+  {
+    "tid": 62,
+    "name": "SF Sharks-White (18U)"
+  },
+  {
+    "tid": 63,
+    "name": "Iowa Savages (18U)"
+  },
+  {
+    "tid": 64,
+    "name": "Next Level Athletes (18U)"
+  },
+  {
+    "tid": 65,
+    "name": "MN GRIND (15U)"
+  },
+  {
+    "tid": 66,
+    "name": "Sanford Sports - Red (15U)"
+  },
+  {
+    "tid": 67,
+    "name": "MN GO GET IT (15U)"
+  },
+  {
+    "tid": 68,
+    "name": "MFA Made (15U)"
+  },
+  {
+    "tid": 69,
+    "name": "SF Sharks (15U)"
+  },
+  {
+    "tid": 70,
+    "name": "MN ICE (15U)"
+  },
+  {
+    "tid": 71,
+    "name": "Sanford Sports - Black (15U)"
+  },
+  {
+    "tid": 72,
+    "name": "GRIND 701 (15U)"
+  },
+  {
+    "tid": 73,
+    "name": "Showtime (15U)"
+  },
+  {
+    "tid": 74,
+    "name": "Superstars (15U)"
+  },
+  {
+    "tid": 75,
+    "name": "MN Elite (15U)"
+  },
+  {
+    "tid": 76,
+    "name": "E7 United (15U)"
+  },
+  {
+    "tid": 77,
+    "name": "Iowa Savages (14U - Girls)"
+  },
+  {
+    "tid": 78,
+    "name": "SF Sharks (14U - Girls)"
+  },
+  {
+    "tid": 79,
+    "name": "MN GRIND (14U - Girls)"
+  },
+  {
+    "tid": 80,
+    "name": "SF Sharks (12U - Girls)"
+  },
+  {
+    "tid": 81,
+    "name": "MN GRIND (12U - Girls)"
+  },
+  {
+    "tid": 82,
+    "name": "Iowa Savages (12U - Girls)"
+  },
+  {
+    "tid": 83,
+    "name": "Iowa Flex (10U)"
+  },
+  {
+    "tid": 84,
+    "name": "Apex Air (10U)"
+  },
+  {
+    "tid": 85,
+    "name": "Nebraska Redwolves (10U)"
+  },
+  {
+    "tid": 86,
+    "name": "Level Up (10U)"
+  },
+  {
+    "tid": 87,
+    "name": "Wisco Boyz (8U)"
+  },
+  {
+    "tid": 88,
+    "name": "Midwest Beast Mode (8U)"
+  },
+  {
+    "tid": 89,
+    "name": "Iowa Flex Black (12U)"
+  },
+  {
+    "tid": 90,
+    "name": "Iowa Flex White (12U)"
+  },
+  {
+    "tid": 91,
+    "name": "Apex Air (12U)"
+  },
+  {
+    "tid": 92,
+    "name": "Level Up (12U)"
+  },
+  {
+    "tid": 93,
+    "name": "Nebraska Redwolves (12U)"
+  },
+  {
+    "tid": 94,
+    "name": "Level Up (14U)"
+  },
+  {
+    "tid": 95,
+    "name": "Paramount Elite (14U)"
+  },
+  {
+    "tid": 96,
+    "name": "Nebraska Redwolves (14U)"
+  },
+  {
+    "tid": 97,
+    "name": "Iowa Flex White (14U)"
+  },
+  {
+    "tid": 98,
+    "name": "Iowa Flex Black (14U)"
+  },
+  {
+    "tid": 99,
+    "name": "Midwest Beast Mode (14U)"
+  },
+  {
+    "tid": 100,
+    "name": "Apex Air (14U)"
+  },
+  {
+    "tid": 101,
+    "name": "Wisco Boyz (14U)"
+  },
+  {
+    "tid": 102,
+    "name": "Iowa Flex (15U)"
+  },
+  {
+    "tid": 103,
+    "name": "Rip City Icon (15U)"
+  },
+  {
+    "tid": 104,
+    "name": "Iowa Flex (18U)"
+  },
+  {
+    "tid": 105,
+    "name": "Paramount Elite (18U)"
+  },
+  {
+    "tid": 106,
+    "name": "SF Sharks (18U)"
+  },
+  {
+    "tid": 107,
+    "name": "Level Up (18U)"
+  },
+  {
+    "tid": 108,
+    "name": "MN Grind (18U)"
+  },
+  {
+    "tid": 109,
+    "name": "Rip City Legends (18U)"
+  },
+  {
+    "tid": 110,
+    "name": "Midwest Beast Mode (18U)"
+  },
+  {
+    "tid": 111,
+    "name": "Lady Savages (12U - Girls)"
+  },
+  {
+    "tid": 112,
+    "name": "Iowa Savage (14U - Girls)"
+  },
+  {
+    "tid": 113,
+    "name": "Grind 10U White (10U)"
+  },
+  {
+    "tid": 114,
+    "name": "Minneapolis Kings Blue (10U)"
+  },
+  {
+    "tid": 115,
+    "name": "Grind 10U Black (10U)"
+  },
+  {
+    "tid": 116,
+    "name": "Minneapolis Kings Green (10U)"
+  },
+  {
+    "tid": 117,
+    "name": "Grind Prep (10U)"
+  },
+  {
+    "tid": 118,
+    "name": "Grind 8U White (10U)"
+  },
+  {
+    "tid": 119,
+    "name": "Jimmy Lee (10U)"
+  },
+  {
+    "tid": 120,
+    "name": "Iowa Flex (12U)"
+  },
+  {
+    "tid": 121,
+    "name": "Sanford Sports (12U)"
+  },
+  {
+    "tid": 122,
+    "name": "Wisco Elite (12U)"
+  },
+  {
+    "tid": 123,
+    "name": "Sanford Sports (10U)"
+  },
+  {
+    "tid": 124,
+    "name": "MN GRIND Travel (10U)"
+  },
+  {
+    "tid": 125,
+    "name": "Iowa Flex (14U)"
+  },
+  {
+    "tid": 126,
+    "name": "Wisco Elite (14U)"
+  },
+  {
+    "tid": 127,
+    "name": "MN Air Raid (18U)"
+  },
+  {
+    "tid": 128,
+    "name": "Wisco Elite (15U)"
+  },
+  {
+    "tid": 129,
+    "name": "MSP North (14U)"
+  },
+  {
+    "tid": 130,
+    "name": "Team Robinson (14U)"
+  },
+  {
+    "tid": 131,
+    "name": "Team GUTS (15U)"
+  },
+  {
+    "tid": 132,
+    "name": "TFP Flite Boyz (15U)"
+  },
+  {
+    "tid": 133,
+    "name": "TFP Flite Boyz (18U)"
+  },
+  {
+    "tid": 134,
+    "name": "812 Dreamerz (18U)"
+  },
+  {
+    "tid": 135,
+    "name": "4 Vert Boyz (18U)"
+  },
+  {
+    "tid": 136,
+    "name": "Team Robinson White (18U)"
+  },
+  {
+    "tid": 137,
+    "name": "Renegades (10U)"
+  },
+  {
+    "tid": 138,
+    "name": "Circle City Elite Black Panthers (10U)"
+  },
+  {
+    "tid": 139,
+    "name": "MSP North (12U)"
+  },
+  {
+    "tid": 140,
+    "name": "NWI Hawks (12U)"
+  },
+  {
+    "tid": 141,
+    "name": "Phenom Elite (8U)"
+  },
+  {
+    "tid": 142,
+    "name": "Energy (8U)"
+  },
+  {
+    "tid": 143,
+    "name": "Hitmen (10U)"
+  },
+  {
+    "tid": 144,
+    "name": "MPLS Kings Green (10U)"
+  },
+  {
+    "tid": 145,
+    "name": "MPLS Kings Blue (10U)"
+  },
+  {
+    "tid": 146,
+    "name": "Recruit Ready (10U)"
+  },
+  {
+    "tid": 147,
+    "name": "Jsizzles Elite (10U)"
+  },
+  {
+    "tid": 148,
+    "name": "Revolution (10U)"
+  },
+  {
+    "tid": 149,
+    "name": "QBFT Elite (12U)"
+  },
+  {
+    "tid": 150,
+    "name": "Hitmen (12U)"
+  },
+  {
+    "tid": 151,
+    "name": "Recruit Ready (12U)"
+  },
+  {
+    "tid": 152,
+    "name": "Revolution (12U)"
+  },
+  {
+    "tid": 153,
+    "name": "Hitmen (14U)"
+  },
+  {
+    "tid": 154,
+    "name": "NLA Chicago (14U)"
+  },
+  {
+    "tid": 155,
+    "name": "QBFT Elite (14U)"
+  },
+  {
+    "tid": 156,
+    "name": "Revolution (14U)"
+  },
+  {
+    "tid": 157,
+    "name": "Next Level Athletes (14U)"
+  },
+  {
+    "tid": 158,
+    "name": "Recruit Ready (15U)"
+  },
+  {
+    "tid": 159,
+    "name": "Hitmen (15U)"
+  },
+  {
+    "tid": 160,
+    "name": "Revolution (15U)"
+  },
+  {
+    "tid": 161,
+    "name": "Revolution (18U)"
+  },
+  {
+    "tid": 162,
+    "name": "MN Elite (18U)"
+  },
+  {
+    "tid": 163,
+    "name": "Recruit Ready (18U)"
+  },
+  {
+    "tid": 164,
+    "name": "MFA Made West (18U)"
+  },
+  {
+    "tid": 165,
+    "name": "NLA Chicago (18U)"
+  },
+  {
+    "tid": 166,
+    "name": "MFA Made North (18U)"
+  },
+  {
+    "tid": 167,
+    "name": "Jack Boyz (18U)"
+  },
+  {
+    "tid": 168,
+    "name": "Hitmen (18U)"
+  },
+  {
+    "tid": 169,
+    "name": "Chippewa Valley (18U)"
+  },
+  {
+    "tid": 170,
+    "name": "Kansas City Heat (Girls Varsity)"
+  },
+  {
+    "tid": 171,
+    "name": "Midwest Beast Mode (Girls Varsity)"
+  },
+  {
+    "tid": 172,
+    "name": "Minnesota Motion (Girls Varsity)"
+  },
+  {
+    "tid": 173,
+    "name": "MN Grind (Girls Varsity)"
+  }
+]
