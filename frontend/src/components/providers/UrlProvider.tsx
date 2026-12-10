@@ -8,7 +8,9 @@ type UrlProviderType = {
 const UrlProvider = ({children} : UrlProviderType) => {
     const api_url = import.meta.env.VITE_API_URL;
     const urls: UrlList = {
-        tournamentURL: api_url + "/tournament/all"
+        tournamentURL: api_url + "/tournament",
+        allTournamentsURL: api_url + "/tournament/all",
+        
     }
 
     return (
