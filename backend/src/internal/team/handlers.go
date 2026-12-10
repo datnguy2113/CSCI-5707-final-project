@@ -18,6 +18,28 @@ func NewHandler(service TeamService) *Handler {
 	}
 }
 
+func (h *Handler) GetTeamsByTournamentId(w http.ResponseWriter, r *http.Request) {
+	query := r.URL.Query()
+	tourid, err := strconv.ParseInt(query.Get("tourid"), 10, 64)
+	if err != nil {
+		fmt.Println("Error in handler")
+		fmt.Println(err)
+	}
+	teams, err := h.service.getTeamsByTournamentId(tourid)
+	if err != nil {
+		fmt.Println("Error in handler")
+	}
+	teamsResponse := TeamsResponse{
+		Teams: teams,
+	}
+	jsonBody, err := json.Marshal(&teamsResponse)
+	if err != nil {
+		fmt.Println("Error happens handler layer")
+		fmt.Println(err)
+	}
+	w.Write(jsonBody)
+}
+
 func (h *Handler) GetTeamById(w http.ResponseWriter, r *http.Request) {
 	id, err := strconv.ParseInt(r.PathValue("tid"), 10, 64)
 	if err != nil {
