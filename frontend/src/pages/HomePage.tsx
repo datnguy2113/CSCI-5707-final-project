@@ -9,7 +9,7 @@ const HomePage = () => {
     const urlList = useContext(UrlContext) as UrlList
 
     useEffect(() => {
-        fetchTournaments(urlList.tournamentURL)
+        fetchTournaments(urlList.allTournamentsURL)
         .then(tournaments => setTournaments(tournaments))
     }, [])
     
