@@ -1,6 +1,4 @@
-import { useContext } from "react";
 import { Link } from "react-router";
-import UrlContext from "../../../contexts/UrlContexts";
 
 export type Tournament = {
     tourid: number,
