@@ -46,6 +46,60 @@ func (r *Repository) createGame(req CreateGameRequest) (int64, error){
 	return id, err
 }
 
+func (r *Repository) getGamesByTournamentId(tourid int64) ([]GameRecord, error) {
+	var records []GameRecord
+	rows, err := r.db.Query(context.Background(), `
+		SELECT G.gamdId, 
+			   G.date, 
+			   T1.name, 
+			   S1.score, 
+			   T2.name, 
+			   S2.score,
+			   G.field, 
+			   G.referee, 
+			   T1.tid = G.home_team_id AS is_home
+		FROM Games G, Teams T1, Teams T2, Stats S1, Stats S2
+		WHERE G.tourid = ($1) AND 
+		G.home_team_id = T1.tid AND
+		G.away_team_id = T2.tid AND
+		S1.tid = T1.tid AND
+		S2.tid = T2.tid 
+		ORDER BY G.date DESC
+	`, tourid);
+	if err != nil {
+		fmt.Println("Error in repo layer")
+		fmt.Println(err)
+	}
+	for rows.Next() {
+		var record GameRecord
+		var isActualHome bool
+		err := rows.Scan(
+			&record.GameId,
+			&record.Date,
+			&record.HomeTeamName,
+			&record.HomeTeamScore,
+			&record.AwayTeamName,
+			&record.AwayTeamScore,
+			&record.Field,
+			&record.Referee,
+			&isActualHome)
+		if err != nil {
+			fmt.Println("Error in repo layer")
+			fmt.Println(err)
+		}
+		if !isActualHome {
+			homeTeam := record.AwayTeamName
+			homeScore := record.AwayTeamScore
+			record.AwayTeamName = record.HomeTeamName
+			record.AwayTeamScore = record.HomeTeamScore
+			record.HomeTeamName = homeTeam
+			record.HomeTeamScore = homeScore
+		}
+		records = append(records, record)
+	}
+	return records, err
+}
+
 func (r *Repository) getGameStatsByTeamId(teamId int64) ([]GameStat,error) {
 	gameStats := []GameStat{}
 	rows, err := r.db.Query(context.Background(),`
