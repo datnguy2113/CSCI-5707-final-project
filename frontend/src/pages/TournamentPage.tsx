@@ -56,7 +56,8 @@ const TournamentPage = () => {
                         }
                         onClick={() => {
                             setState("games");
-                            handleUrlChange("games")
+                            handleUrlChange("games");
+                            setTeams(null);
                         }}
                     >
                         Games
