@@ -16,6 +16,6 @@ type CreateGameResponse struct {
 	GameId int64 `json:"gameId"`
 }
 
-type GetGameRecordsByTeamIdResponse struct {
+type GameRecordsResponse struct {
 	GameRecords []GameRecord `json:"game_records"`
 }
