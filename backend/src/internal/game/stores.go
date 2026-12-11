@@ -49,7 +49,7 @@ func (r *Repository) createGame(req CreateGameRequest) (int64, error){
 func (r *Repository) getGamesByTournamentId(tourid int64) ([]GameRecord, error) {
 	var records []GameRecord
 	rows, err := r.db.Query(context.Background(), `
-		SELECT G.gamdId, 
+		SELECT G.gameid, 
 			   G.date, 
 			   T1.name, 
 			   S1.score, 
@@ -62,9 +62,10 @@ func (r *Repository) getGamesByTournamentId(tourid int64) ([]GameRecord, error) 
 		WHERE G.tourid = ($1) AND 
 		G.home_team_id = T1.tid AND
 		G.away_team_id = T2.tid AND
+		S1.gameid = G.gameid AND
+		S2.gameid = G.gameid AND
 		S1.tid = T1.tid AND
 		S2.tid = T2.tid 
-		ORDER BY G.date DESC
 	`, tourid);
 	if err != nil {
 		fmt.Println("Error in repo layer")
