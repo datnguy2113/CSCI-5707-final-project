@@ -18,20 +18,20 @@ func NewHandler(s GameService) *Handler {
 	}
 }
 
-func (h *Handler) GetGameRecordsByTeamId(w http.ResponseWriter, r *http.Request) {
+func (h *Handler) GetGameRecordsByTournamentId(w http.ResponseWriter, r *http.Request) {
 	query := r.URL.Query()
-	teamId, err := strconv.ParseInt(query.Get("teamId"), 10, 64)
+	teamId, err := strconv.ParseInt(query.Get("tourid"), 10, 64)
 	if err != nil {
 		fmt.Println("Error in handler layer")
 		fmt.Println(err)
 		return
 	}
-	records, err := h.Service.getGameRecordsByTeamId(teamId)
+	records, err := h.Service.getGameRecordsByTournamentId(teamId)
 	if err != nil {
 		fmt.Println("Error in handler layer")
 		return
 	}
-	response := &GetGameRecordsByTeamIdResponse{
+	response := &GameRecordsResponse{
 		GameRecords: records,
 	}
 	jsonResponse, err := json.Marshal(response)

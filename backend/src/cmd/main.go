@@ -55,7 +55,7 @@ func main() {
 	mux.HandleFunc("GET /team", teamHandler.GetTeamsByTournamentId)
 	mux.HandleFunc("GET /team/{tid}", teamHandler.GetTeamById)
 
-	mux.HandleFunc("GET /game", gameHandler.GetGameRecordsByTeamId)
+	mux.HandleFunc("GET /game", gameHandler.GetGameRecordsByTournamentId)
 	mux.HandleFunc("GET /game/{gameId}", gameHandler.GetGameById)
 	mux.HandleFunc("POST /game", gameHandler.CreateGame)
 
