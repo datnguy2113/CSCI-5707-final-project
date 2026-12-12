@@ -100,36 +100,5 @@ func (r *Repository) getGamesByTournamentId(tourid int64) ([]GameRecord, error) 
 	return records, err
 }
 
-func (r *Repository) getGameStatsByTeamId(teamId int64) ([]GameStat,error) {
-	gameStats := []GameStat{}
-	rows, err := r.db.Query(context.Background(),`
-		SELECT G.gameid, T.tid, G.date, T.name, S.score, G.field, G.referee, G.home_team_id = T.tid AS is_home
-		FROM Games G, Stats S, Teams T
-		WHERE (G.home_team_id = ($1) OR 
-			  G.away_team_id = ($1)) AND 
-			  S.gameid = G.gameid AND  
-			  S.tid = T.tid 
-	`, teamId)
-	if err != nil {
-		fmt.Println("Error in repo layer")
-		fmt.Println(err)
-	}
-	for rows.Next() {
-		var gameStat GameStat
-		err := rows.Scan(&gameStat.GameId,
-		&gameStat.TeamdId,
-		&gameStat.Date,
-		&gameStat.TeamName,
-		&gameStat.Score,
-		&gameStat.Field,
-		&gameStat.Referee,
-		&gameStat.IsHome,
-		)
-		if err != nil {
-			fmt.Println("Error in repo layer")
-			fmt.Println(err)
-		}
-		gameStats = append(gameStats, gameStat)
-	}
-	return gameStats, err
-}
+
+
