@@ -4,18 +4,89 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/jackc/pgx/v5"
+	"github.com/jackc/pgx/v5/pgxpool"
 )
 
 type Repository struct {
-	db *pgx.Conn
+	db *pgxpool.Pool
 }
 
-func NewRepository(db *pgx.Conn) *Repository {
+func NewRepository(db *pgxpool.Pool) *Repository {
 	return &Repository{
 		db: db,
 	}
 }
+
+func (r *Repository) getAvgScoreByTeamId(id int64) (float64, error) {
+	var avgScore float64
+	err := r.db.QueryRow(context.Background(), `
+		SELECT AVG (S.score)
+		FROM Stat S
+		WHERE S.tid = ($1)
+	`, id).Scan(&avgScore);
+	if err != nil {
+		fmt.Println("Error in repo layer")
+		fmt.Println(err)
+	}
+	return avgScore, err
+}
+
+func (r *Repository) getScoreByTeamIdAndTournamentId(tid int64, tourid int64) ([]Score, error){
+	var scores []Score
+	rows, err := r.db.Query(context.Background(), `
+		SELECT T.tid, T.name, S.score
+		FROM Stats S, Games G, Teams T
+		WHERE S.tid = ($1) AND
+		G.tourid = ($2) AND
+		S.gameid = G.gameid AND
+		T.tid = ($1)
+	`, tid, tourid)
+	if err != nil {
+		fmt.Println("Error in repo layer")
+		fmt.Println(err)
+	}
+	for rows.Next() {
+		var score Score
+		err = rows.Scan(&score.Tid, &score.Name, &score.Score)
+		if err != nil {
+			fmt.Println("Error in repo layer")
+			fmt.Println(err)
+		}
+		scores = append(scores, score)
+	}
+	return scores, err
+}
+
+func (r *Repository) getAvgScoreByTournamentId(id int64) ([]AvgScore, error) {
+	var avgScores []AvgScore
+	rows, err := r.db.Query(context.Background(), `
+		SELECT T.tid, T.name, AVG (S.score) AS avg_score
+		FROM Stats S, Teams T, Games G, Registers R
+		WHERE G.tourid = ($1) AND
+		R.tourid = ($1) AND
+		R.tid = T.tid AND
+		(G.home_team_id = T.tid OR G.away_team_id = T.tid) AND
+		G.gameid = S.gameid AND
+		S.tid = T.tid AND
+		S.score > -1
+		GROUP BY T.tid
+	`, id)
+	if err != nil {
+		fmt.Println("Error in repo layer")
+		fmt.Println(err)
+	}
+	for rows.Next() {
+		var avgScore AvgScore
+		err := rows.Scan(&avgScore.Tid, &avgScore.Name, &avgScore.AvgScore)
+		if err != nil {
+			fmt.Println("Error in repo layer")
+			fmt.Println(err)
+		}
+		avgScores = append(avgScores, avgScore)
+	}
+	return avgScores, err
+}
+
 
 func (r *Repository) getStatsByGameId(gameId int64) ([]Stat, error){
 	var stats []Stat
