@@ -45,6 +45,50 @@ func (r *Repository) createGame(req CreateGameRequest) (int64, error){
 	return id, err
 }
 
+func (r *Repository) getWinningGamesByTeamIdAndTournamentId(tid int64, tourid int64) ([]GameRecord, error) {
+	var records []GameRecord
+	rows, err := r.db.Query(context.Background(), `
+		SELECT G.gameid, G.date, T1.name, S1.score, T2.name, S2.score, G.field, G.refereee
+		FROM Games G, Stats S1, Stats S2, Teams T1, Teams T1
+		WHERE G.tourid = ($2) AND
+		G.home_team_id = ($1)
+		S1.gameid = G.gameid AND
+		S2.gameid = G.gameid AND
+		S1.tid = ($1) AND
+		S2.tid <> ($1) AND
+		S1.score > S2.score
+		UNION
+		SELECT G.gameid, G.date, T1.name, S1.score, T2.name, S2.score, G.field, G.refereee
+		FROM Games G, Stats S1, Stats S2, Teams T1, Teams T2
+		WHERE G.tourid = ($2) AND
+		G.away_team_id = ($1)
+		S1.gameid = G.gameid AND
+		S2.gameid = G.gameid AND
+		S1.tid = ($1) AND
+		S2.tid <> ($1) AND
+		S1.score > S2.score
+	`, tid, tourid)
+	if err != nil {
+		fmt.Println("Error in repo layer")
+		fmt.Println(err)
+	}
+	for rows.Next() {
+		var record GameRecord
+		err = rows.Scan(
+			&record.GameId, 
+			&record.Date,
+			&record.HomeTeamName,
+			&record.HomeTeamScore,
+			&record.AwayTeamName,
+			&record.AwayTeamScore,
+			&record.Field,
+			&record.Referee,
+		)
+		records = append(records, record)
+	}
+	return records, err
+} 
+
 func (r *Repository) getGamesByTournamentId(tourid int64) ([]GameRecord, error) {
 	var records []GameRecord
 	rows, err := r.db.Query(context.Background(), `
