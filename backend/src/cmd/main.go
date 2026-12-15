@@ -62,11 +62,13 @@ func main() {
 	mux.HandleFunc("GET /team/{tid}", teamHandler.GetTeamById)
 
 	mux.HandleFunc("GET /game", gameHandler.GetGameRecordsByTournamentId)
+	mux.HandleFunc("GET /game/team/{tid}", gameHandler.GetGamesPlayedByTeamIdInTournamentId)
 	mux.HandleFunc("GET /game/{gameId}", gameHandler.GetGameById)
 	mux.HandleFunc("POST /game", gameHandler.CreateGame)
 
 	mux.HandleFunc("GET /stat/score/avg", statHandler.GetAvgScoresByTournamentId)
 	mux.HandleFunc("GET /stat/score", statHandler.GetScoreByTeamIdAndTournamentId)
+	mux.HandleFunc("GET /stat/standing", statHandler.GetStandingByTeamIdAndTournamentId)
 
 	fmt.Printf("Server listen on port: %d\n", PORT)
 	http.ListenAndServe(fmt.Sprintf(":%d", PORT), middlewares.CorsMiddleware(mux))
