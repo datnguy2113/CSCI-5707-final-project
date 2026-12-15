@@ -1,11 +1,14 @@
 package stat
 
+import "fmt"
+
 
 type StatService interface {
 	getStatsByGameId(gameId int64) ([]Stat, error)
 	getStatsByTeamId(gameId int64) ([]Stat, error)
 	getAvgScoresByTournamentId(id int64) ([]AvgScore, error)
 	getScoreByTeamIdAndTournamentId(tid int64, tourid int64) ([]Score, error)
+	getWinLossByTeamIdInTournamentId(tid int64, tourid int64) (WinLoss, error)
 }
 
 type Service struct {
@@ -32,4 +35,19 @@ func (s *Service) getAvgScoresByTournamentId(id int64) ([]AvgScore, error) {
 
 func (s *Service) getScoreByTeamIdAndTournamentId(tid int64, tourid int64) ([]Score, error) {
 	return s.repo.getScoreByTeamIdAndTournamentId(tid, tourid)
+}
+
+func (s *Service) getWinLossByTeamIdInTournamentId(tid int64, tourid int64) (WinLoss, error) {
+	wins, err := s.repo.getNumberOfWinsByTeamIdInTournamentId(tid, tourid)
+	if err != nil {
+		fmt.Println("Error in service layer")
+	}
+	numGame, err := s.repo.getNumberOfGamesPlayedByTeamInTournament(tid, tourid)
+	if err != nil {
+		fmt.Println("Error in service layer")
+	}
+	return WinLoss{
+		wins: wins,
+		losses: numGame - wins,
+	}, err
 }
