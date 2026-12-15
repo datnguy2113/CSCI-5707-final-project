@@ -6,6 +6,7 @@ type GameService interface {
 	getGameById(id int64) (Game, error)
 	createGame(req CreateGameRequest) (int64, error)
 	getGameRecordsByTournamentId(id int64) ([]GameRecord, error)
+	getGamesPlayedByTeamIdInTournamentId(id int64, tourid int64) ([]GameRecord, error)
 }
 
 type Service struct {
@@ -28,5 +29,9 @@ func (s *Service) createGame(req CreateGameRequest) (int64, error) {
 
 func (s *Service) getGameRecordsByTournamentId(id int64) ([]GameRecord, error) {
 	return s.repo.getGamesByTournamentId(id)
+}
+
+func (s *Service) getGamesPlayedByTeamIdInTournamentId(id int64, tourid int64) ([]GameRecord, error) {
+	return s.repo.getGamesPlayedByTeamIdInTournamentId(id, tourid)
 }
 
