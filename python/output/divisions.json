@@ -1,0 +1,77 @@
+[
+  {
+    "divid": 1,
+    "min_age": 5,
+    "max_age": 7
+  },
+  {
+    "divid": 2,
+    "min_age": 7,
+    "max_age": 9
+  },
+  {
+    "divid": 3,
+    "min_age": 9,
+    "max_age": 11
+  },
+  {
+    "divid": 4,
+    "min_age": 11,
+    "max_age": 14
+  },
+  {
+    "divid": 5,
+    "min_age": null,
+    "max_age": 8
+  },
+  {
+    "divid": 6,
+    "min_age": null,
+    "max_age": 12
+  },
+  {
+    "divid": 7,
+    "min_age": null,
+    "max_age": 14
+  },
+  {
+    "divid": 8,
+    "min_age": null,
+    "max_age": 10
+  },
+  {
+    "divid": 9,
+    "min_age": null,
+    "max_age": 18
+  },
+  {
+    "divid": 10,
+    "min_age": null,
+    "max_age": 15
+  },
+  {
+    "divid": 11,
+    "min_age": null,
+    "max_age": 14
+  },
+  {
+    "divid": 12,
+    "min_age": null,
+    "max_age": 12
+  },
+  {
+    "divid": 13,
+    "min_age": null,
+    "max_age": 15
+  },
+  {
+    "divid": 14,
+    "min_age": null,
+    "max_age": 12
+  },
+  {
+    "divid": 15,
+    "min_age": null,
+    "max_age": null
+  }
+]

@@ -1,0 +1,5882 @@
+[
+  {
+    "gameid": 1,
+    "tid": 6,
+    "score": 13
+  },
+  {
+    "gameid": 1,
+    "tid": 13,
+    "score": 18
+  },
+  {
+    "gameid": 2,
+    "tid": 7,
+    "score": 19
+  },
+  {
+    "gameid": 2,
+    "tid": 12,
+    "score": 0
+  },
+  {
+    "gameid": 3,
+    "tid": 8,
+    "score": 0
+  },
+  {
+    "gameid": 3,
+    "tid": 11,
+    "score": 6
+  },
+  {
+    "gameid": 4,
+    "tid": 9,
+    "score": 19
+  },
+  {
+    "gameid": 4,
+    "tid": 10,
+    "score": 0
+  },
+  {
+    "gameid": 5,
+    "tid": 6,
+    "score": 12
+  },
+  {
+    "gameid": 5,
+    "tid": 12,
+    "score": 14
+  },
+  {
+    "gameid": 6,
+    "tid": 13,
+    "score": 22
+  },
+  {
+    "gameid": 6,
+    "tid": 11,
+    "score": 16
+  },
+  {
+    "gameid": 7,
+    "tid": 7,
+    "score": 16
+  },
+  {
+    "gameid": 7,
+    "tid": 10,
+    "score": 0
+  },
+  {
+    "gameid": 8,
+    "tid": 8,
+    "score": 0
+  },
+  {
+    "gameid": 8,
+    "tid": 9,
+    "score": 20
+  },
+  {
+    "gameid": 9,
+    "tid": 2,
+    "score": 8
+  },
+  {
+    "gameid": 9,
+    "tid": 5,
+    "score": 6
+  },
+  {
+    "gameid": 10,
+    "tid": 3,
+    "score": 7
+  },
+  {
+    "gameid": 10,
+    "tid": 4,
+    "score": 7
+  },
+  {
+    "gameid": 11,
+    "tid": 14,
+    "score": 20
+  },
+  {
+    "gameid": 11,
+    "tid": 15,
+    "score": 7
+  },
+  {
+    "gameid": 12,
+    "tid": 17,
+    "score": 20
+  },
+  {
+    "gameid": 12,
+    "tid": 18,
+    "score": 8
+  },
+  {
+    "gameid": 13,
+    "tid": 1,
+    "score": 20
+  },
+  {
+    "gameid": 13,
+    "tid": 5,
+    "score": 6
+  },
+  {
+    "gameid": 14,
+    "tid": 2,
+    "score": 23
+  },
+  {
+    "gameid": 14,
+    "tid": 3,
+    "score": 7
+  },
+  {
+    "gameid": 15,
+    "tid": 14,
+    "score": 18
+  },
+  {
+    "gameid": 15,
+    "tid": 16,
+    "score": 19
+  },
+  {
+    "gameid": 16,
+    "tid": 17,
+    "score": 19
+  },
+  {
+    "gameid": 16,
+    "tid": 19,
+    "score": 12
+  },
+  {
+    "gameid": 17,
+    "tid": 1,
+    "score": 16
+  },
+  {
+    "gameid": 17,
+    "tid": 4,
+    "score": 16
+  },
+  {
+    "gameid": 18,
+    "tid": 15,
+    "score": 0
+  },
+  {
+    "gameid": 18,
+    "tid": 16,
+    "score": 14
+  },
+  {
+    "gameid": 19,
+    "tid": 18,
+    "score": 20
+  },
+  {
+    "gameid": 19,
+    "tid": 19,
+    "score": 6
+  },
+  {
+    "gameid": 20,
+    "tid": 6,
+    "score": 12
+  },
+  {
+    "gameid": 20,
+    "tid": 11,
+    "score": 12
+  },
+  {
+    "gameid": 21,
+    "tid": 12,
+    "score": 6
+  },
+  {
+    "gameid": 21,
+    "tid": 10,
+    "score": 12
+  },
+  {
+    "gameid": 22,
+    "tid": 13,
+    "score": 6
+  },
+  {
+    "gameid": 22,
+    "tid": 9,
+    "score": 12
+  },
+  {
+    "gameid": 23,
+    "tid": 7,
+    "score": 20
+  },
+  {
+    "gameid": 23,
+    "tid": 8,
+    "score": 12
+  },
+  {
+    "gameid": 24,
+    "tid": 6,
+    "score": 14
+  },
+  {
+    "gameid": 24,
+    "tid": 10,
+    "score": 12
+  },
+  {
+    "gameid": 25,
+    "tid": 11,
+    "score": 12
+  },
+  {
+    "gameid": 25,
+    "tid": 9,
+    "score": 16
+  },
+  {
+    "gameid": 26,
+    "tid": 12,
+    "score": 8
+  },
+  {
+    "gameid": 26,
+    "tid": 8,
+    "score": 6
+  },
+  {
+    "gameid": 27,
+    "tid": 13,
+    "score": 13
+  },
+  {
+    "gameid": 27,
+    "tid": 7,
+    "score": 12
+  },
+  {
+    "gameid": 28,
+    "tid": 4,
+    "score": 12
+  },
+  {
+    "gameid": 28,
+    "tid": 5,
+    "score": 8
+  },
+  {
+    "gameid": 29,
+    "tid": 14,
+    "score": 0
+  },
+  {
+    "gameid": 29,
+    "tid": 16,
+    "score": 18
+  },
+  {
+    "gameid": 30,
+    "tid": 17,
+    "score": 14
+  },
+  {
+    "gameid": 30,
+    "tid": 19,
+    "score": 6
+  },
+  {
+    "gameid": 31,
+    "tid": 5,
+    "score": 14
+  },
+  {
+    "gameid": 31,
+    "tid": 3,
+    "score": 0
+  },
+  {
+    "gameid": 32,
+    "tid": 1,
+    "score": 0
+  },
+  {
+    "gameid": 32,
+    "tid": 2,
+    "score": 12
+  },
+  {
+    "gameid": 33,
+    "tid": 14,
+    "score": 6
+  },
+  {
+    "gameid": 33,
+    "tid": 15,
+    "score": 12
+  },
+  {
+    "gameid": 34,
+    "tid": 17,
+    "score": 13
+  },
+  {
+    "gameid": 34,
+    "tid": 18,
+    "score": 14
+  },
+  {
+    "gameid": 35,
+    "tid": 4,
+    "score": 12
+  },
+  {
+    "gameid": 35,
+    "tid": 2,
+    "score": 0
+  },
+  {
+    "gameid": 36,
+    "tid": 1,
+    "score": 6
+  },
+  {
+    "gameid": 36,
+    "tid": 3,
+    "score": 0
+  },
+  {
+    "gameid": 37,
+    "tid": 15,
+    "score": 6
+  },
+  {
+    "gameid": 37,
+    "tid": 16,
+    "score": 20
+  },
+  {
+    "gameid": 38,
+    "tid": 18,
+    "score": 22
+  },
+  {
+    "gameid": 38,
+    "tid": 19,
+    "score": 6
+  },
+  {
+    "gameid": 39,
+    "tid": 6,
+    "score": 13
+  },
+  {
+    "gameid": 39,
+    "tid": 9,
+    "score": 22
+  },
+  {
+    "gameid": 40,
+    "tid": 10,
+    "score": 7
+  },
+  {
+    "gameid": 40,
+    "tid": 8,
+    "score": 19
+  },
+  {
+    "gameid": 41,
+    "tid": 11,
+    "score": 12
+  },
+  {
+    "gameid": 41,
+    "tid": 7,
+    "score": 14
+  },
+  {
+    "gameid": 42,
+    "tid": 12,
+    "score": 6
+  },
+  {
+    "gameid": 42,
+    "tid": 13,
+    "score": 21
+  },
+  {
+    "gameid": 43,
+    "tid": 6,
+    "score": 6
+  },
+  {
+    "gameid": 43,
+    "tid": 7,
+    "score": 12
+  },
+  {
+    "gameid": 44,
+    "tid": 8,
+    "score": 12
+  },
+  {
+    "gameid": 44,
+    "tid": 13,
+    "score": 20
+  },
+  {
+    "gameid": 45,
+    "tid": 9,
+    "score": 14
+  },
+  {
+    "gameid": 45,
+    "tid": 12,
+    "score": 6
+  },
+  {
+    "gameid": 46,
+    "tid": 10,
+    "score": 0
+  },
+  {
+    "gameid": 46,
+    "tid": 11,
+    "score": 7
+  },
+  {
+    "gameid": 47,
+    "tid": 6,
+    "score": 12
+  },
+  {
+    "gameid": 47,
+    "tid": 8,
+    "score": 14
+  },
+  {
+    "gameid": 48,
+    "tid": 9,
+    "score": 18
+  },
+  {
+    "gameid": 48,
+    "tid": 7,
+    "score": 19
+  },
+  {
+    "gameid": 49,
+    "tid": 10,
+    "score": 6
+  },
+  {
+    "gameid": 49,
+    "tid": 13,
+    "score": 19
+  },
+  {
+    "gameid": 50,
+    "tid": 11,
+    "score": 28
+  },
+  {
+    "gameid": 50,
+    "tid": 12,
+    "score": 20
+  },
+  {
+    "gameid": 51,
+    "tid": 3,
+    "score": 0
+  },
+  {
+    "gameid": 51,
+    "tid": 4,
+    "score": 19
+  },
+  {
+    "gameid": 52,
+    "tid": 1,
+    "score": 6
+  },
+  {
+    "gameid": 52,
+    "tid": 2,
+    "score": 19
+  },
+  {
+    "gameid": 53,
+    "tid": 2,
+    "score": 6
+  },
+  {
+    "gameid": 53,
+    "tid": 5,
+    "score": 8
+  },
+  {
+    "gameid": 54,
+    "tid": 1,
+    "score": 7
+  },
+  {
+    "gameid": 54,
+    "tid": 3,
+    "score": 8
+  },
+  {
+    "gameid": 55,
+    "tid": 14,
+    "score": 6
+  },
+  {
+    "gameid": 55,
+    "tid": 16,
+    "score": 18
+  },
+  {
+    "gameid": 56,
+    "tid": 17,
+    "score": 13
+  },
+  {
+    "gameid": 56,
+    "tid": 19,
+    "score": 13
+  },
+  {
+    "gameid": 57,
+    "tid": 1,
+    "score": 0
+  },
+  {
+    "gameid": 57,
+    "tid": 4,
+    "score": 12
+  },
+  {
+    "gameid": 58,
+    "tid": 5,
+    "score": 26
+  },
+  {
+    "gameid": 58,
+    "tid": 3,
+    "score": 20
+  },
+  {
+    "gameid": 59,
+    "tid": 14,
+    "score": 7
+  },
+  {
+    "gameid": 59,
+    "tid": 15,
+    "score": 0
+  },
+  {
+    "gameid": 60,
+    "tid": 17,
+    "score": 18
+  },
+  {
+    "gameid": 60,
+    "tid": 18,
+    "score": 23
+  },
+  {
+    "gameid": 61,
+    "tid": 1,
+    "score": 14
+  },
+  {
+    "gameid": 61,
+    "tid": 5,
+    "score": 28
+  },
+  {
+    "gameid": 62,
+    "tid": 4,
+    "score": 12
+  },
+  {
+    "gameid": 62,
+    "tid": 2,
+    "score": 14
+  },
+  {
+    "gameid": 63,
+    "tid": 15,
+    "score": 0
+  },
+  {
+    "gameid": 63,
+    "tid": 16,
+    "score": 7
+  },
+  {
+    "gameid": 64,
+    "tid": 18,
+    "score": 32
+  },
+  {
+    "gameid": 64,
+    "tid": 19,
+    "score": 16
+  },
+  {
+    "gameid": 65,
+    "tid": 4,
+    "score": 6
+  },
+  {
+    "gameid": 65,
+    "tid": 5,
+    "score": 24
+  },
+  {
+    "gameid": 66,
+    "tid": 2,
+    "score": 19
+  },
+  {
+    "gameid": 66,
+    "tid": 3,
+    "score": 6
+  },
+  {
+    "gameid": 67,
+    "tid": 7,
+    "score": 23
+  },
+  {
+    "gameid": 67,
+    "tid": 8,
+    "score": 12
+  },
+  {
+    "gameid": 68,
+    "tid": 9,
+    "score": 18
+  },
+  {
+    "gameid": 68,
+    "tid": 10,
+    "score": 12
+  },
+  {
+    "gameid": 69,
+    "tid": 11,
+    "score": 12
+  },
+  {
+    "gameid": 69,
+    "tid": 12,
+    "score": 6
+  },
+  {
+    "gameid": 70,
+    "tid": 13,
+    "score": 19
+  },
+  {
+    "gameid": 70,
+    "tid": 6,
+    "score": 14
+  },
+  {
+    "gameid": 71,
+    "tid": 17,
+    "score": 34
+  },
+  {
+    "gameid": 71,
+    "tid": 19,
+    "score": 14
+  },
+  {
+    "gameid": 72,
+    "tid": 13,
+    "score": 13
+  },
+  {
+    "gameid": 72,
+    "tid": 7,
+    "score": 12
+  },
+  {
+    "gameid": 73,
+    "tid": 11,
+    "score": 12
+  },
+  {
+    "gameid": 73,
+    "tid": 9,
+    "score": 20
+  },
+  {
+    "gameid": 74,
+    "tid": 18,
+    "score": 18
+  },
+  {
+    "gameid": 74,
+    "tid": 17,
+    "score": 27
+  },
+  {
+    "gameid": 75,
+    "tid": 14,
+    "score": 7
+  },
+  {
+    "gameid": 75,
+    "tid": 15,
+    "score": 0
+  },
+  {
+    "gameid": 76,
+    "tid": 1,
+    "score": 16
+  },
+  {
+    "gameid": 76,
+    "tid": 3,
+    "score": 12
+  },
+  {
+    "gameid": 77,
+    "tid": 13,
+    "score": 7
+  },
+  {
+    "gameid": 77,
+    "tid": 9,
+    "score": 18
+  },
+  {
+    "gameid": 78,
+    "tid": 4,
+    "score": 6
+  },
+  {
+    "gameid": 78,
+    "tid": 5,
+    "score": 8
+  },
+  {
+    "gameid": 79,
+    "tid": 2,
+    "score": 14
+  },
+  {
+    "gameid": 79,
+    "tid": 1,
+    "score": 6
+  },
+  {
+    "gameid": 80,
+    "tid": 16,
+    "score": 18
+  },
+  {
+    "gameid": 80,
+    "tid": 14,
+    "score": 12
+  },
+  {
+    "gameid": 81,
+    "tid": 2,
+    "score": 12
+  },
+  {
+    "gameid": 81,
+    "tid": 5,
+    "score": 18
+  },
+  {
+    "gameid": 82,
+    "tid": 22,
+    "score": 6
+  },
+  {
+    "gameid": 82,
+    "tid": 21,
+    "score": 13
+  },
+  {
+    "gameid": 83,
+    "tid": 20,
+    "score": 22
+  },
+  {
+    "gameid": 83,
+    "tid": 22,
+    "score": 0
+  },
+  {
+    "gameid": 84,
+    "tid": 21,
+    "score": 7
+  },
+  {
+    "gameid": 84,
+    "tid": 20,
+    "score": 14
+  },
+  {
+    "gameid": 85,
+    "tid": 21,
+    "score": 22
+  },
+  {
+    "gameid": 85,
+    "tid": 22,
+    "score": 0
+  },
+  {
+    "gameid": 86,
+    "tid": 20,
+    "score": 6
+  },
+  {
+    "gameid": 86,
+    "tid": 21,
+    "score": 13
+  },
+  {
+    "gameid": 87,
+    "tid": 27,
+    "score": 9
+  },
+  {
+    "gameid": 87,
+    "tid": 25,
+    "score": 15
+  },
+  {
+    "gameid": 88,
+    "tid": 24,
+    "score": 0
+  },
+  {
+    "gameid": 88,
+    "tid": 23,
+    "score": 7
+  },
+  {
+    "gameid": 89,
+    "tid": 28,
+    "score": 7
+  },
+  {
+    "gameid": 89,
+    "tid": 26,
+    "score": 8
+  },
+  {
+    "gameid": 90,
+    "tid": 25,
+    "score": 14
+  },
+  {
+    "gameid": 90,
+    "tid": 24,
+    "score": 18
+  },
+  {
+    "gameid": 91,
+    "tid": 27,
+    "score": 16
+  },
+  {
+    "gameid": 91,
+    "tid": 28,
+    "score": 7
+  },
+  {
+    "gameid": 92,
+    "tid": 23,
+    "score": 10
+  },
+  {
+    "gameid": 92,
+    "tid": 26,
+    "score": 8
+  },
+  {
+    "gameid": 93,
+    "tid": 28,
+    "score": 7
+  },
+  {
+    "gameid": 93,
+    "tid": 25,
+    "score": 17
+  },
+  {
+    "gameid": 94,
+    "tid": 26,
+    "score": 14
+  },
+  {
+    "gameid": 94,
+    "tid": 24,
+    "score": 22
+  },
+  {
+    "gameid": 95,
+    "tid": 23,
+    "score": 30
+  },
+  {
+    "gameid": 95,
+    "tid": 27,
+    "score": 0
+  },
+  {
+    "gameid": 96,
+    "tid": 26,
+    "score": 24
+  },
+  {
+    "gameid": 96,
+    "tid": 27,
+    "score": 7
+  },
+  {
+    "gameid": 97,
+    "tid": 25,
+    "score": 13
+  },
+  {
+    "gameid": 97,
+    "tid": 28,
+    "score": 7
+  },
+  {
+    "gameid": 98,
+    "tid": 26,
+    "score": 0
+  },
+  {
+    "gameid": 98,
+    "tid": 23,
+    "score": 30
+  },
+  {
+    "gameid": 99,
+    "tid": 25,
+    "score": 16
+  },
+  {
+    "gameid": 99,
+    "tid": 24,
+    "score": 14
+  },
+  {
+    "gameid": 100,
+    "tid": 23,
+    "score": 25
+  },
+  {
+    "gameid": 100,
+    "tid": 25,
+    "score": 6
+  },
+  {
+    "gameid": 101,
+    "tid": 32,
+    "score": 0
+  },
+  {
+    "gameid": 101,
+    "tid": 29,
+    "score": 23
+  },
+  {
+    "gameid": 102,
+    "tid": 30,
+    "score": 24
+  },
+  {
+    "gameid": 102,
+    "tid": 33,
+    "score": 7
+  },
+  {
+    "gameid": 103,
+    "tid": 37,
+    "score": 7
+  },
+  {
+    "gameid": 103,
+    "tid": 38,
+    "score": 6
+  },
+  {
+    "gameid": 104,
+    "tid": 36,
+    "score": 12
+  },
+  {
+    "gameid": 104,
+    "tid": 35,
+    "score": 19
+  },
+  {
+    "gameid": 105,
+    "tid": 31,
+    "score": 17
+  },
+  {
+    "gameid": 105,
+    "tid": 32,
+    "score": 12
+  },
+  {
+    "gameid": 106,
+    "tid": 29,
+    "score": 29
+  },
+  {
+    "gameid": 106,
+    "tid": 33,
+    "score": 6
+  },
+  {
+    "gameid": 107,
+    "tid": 34,
+    "score": 26
+  },
+  {
+    "gameid": 107,
+    "tid": 37,
+    "score": 6
+  },
+  {
+    "gameid": 108,
+    "tid": 38,
+    "score": 13
+  },
+  {
+    "gameid": 108,
+    "tid": 35,
+    "score": 23
+  },
+  {
+    "gameid": 109,
+    "tid": 30,
+    "score": 15
+  },
+  {
+    "gameid": 109,
+    "tid": 31,
+    "score": 15
+  },
+  {
+    "gameid": 110,
+    "tid": 33,
+    "score": 6
+  },
+  {
+    "gameid": 110,
+    "tid": 32,
+    "score": 16
+  },
+  {
+    "gameid": 111,
+    "tid": 36,
+    "score": 14
+  },
+  {
+    "gameid": 111,
+    "tid": 34,
+    "score": 18
+  },
+  {
+    "gameid": 112,
+    "tid": 35,
+    "score": 21
+  },
+  {
+    "gameid": 112,
+    "tid": 37,
+    "score": 6
+  },
+  {
+    "gameid": 113,
+    "tid": 30,
+    "score": 12
+  },
+  {
+    "gameid": 113,
+    "tid": 29,
+    "score": 18
+  },
+  {
+    "gameid": 114,
+    "tid": 36,
+    "score": 29
+  },
+  {
+    "gameid": 114,
+    "tid": 38,
+    "score": 3
+  },
+  {
+    "gameid": 115,
+    "tid": 34,
+    "score": 28
+  },
+  {
+    "gameid": 115,
+    "tid": 31,
+    "score": 0
+  },
+  {
+    "gameid": 116,
+    "tid": 37,
+    "score": 7
+  },
+  {
+    "gameid": 116,
+    "tid": 38,
+    "score": 9
+  },
+  {
+    "gameid": 117,
+    "tid": 32,
+    "score": 16
+  },
+  {
+    "gameid": 117,
+    "tid": 33,
+    "score": 12
+  },
+  {
+    "gameid": 118,
+    "tid": 30,
+    "score": 23
+  },
+  {
+    "gameid": 118,
+    "tid": 31,
+    "score": 14
+  },
+  {
+    "gameid": 119,
+    "tid": 35,
+    "score": 17
+  },
+  {
+    "gameid": 119,
+    "tid": 36,
+    "score": 26
+  },
+  {
+    "gameid": 120,
+    "tid": 34,
+    "score": 21
+  },
+  {
+    "gameid": 120,
+    "tid": 38,
+    "score": 7
+  },
+  {
+    "gameid": 121,
+    "tid": 32,
+    "score": 0
+  },
+  {
+    "gameid": 121,
+    "tid": 29,
+    "score": 31
+  },
+  {
+    "gameid": 122,
+    "tid": 34,
+    "score": 26
+  },
+  {
+    "gameid": 122,
+    "tid": 30,
+    "score": 8
+  },
+  {
+    "gameid": 123,
+    "tid": 36,
+    "score": 20
+  },
+  {
+    "gameid": 123,
+    "tid": 29,
+    "score": 19
+  },
+  {
+    "gameid": 124,
+    "tid": 34,
+    "score": 16
+  },
+  {
+    "gameid": 124,
+    "tid": 36,
+    "score": 13
+  },
+  {
+    "gameid": 125,
+    "tid": 39,
+    "score": 7
+  },
+  {
+    "gameid": 125,
+    "tid": 41,
+    "score": 6
+  },
+  {
+    "gameid": 126,
+    "tid": 40,
+    "score": 0
+  },
+  {
+    "gameid": 126,
+    "tid": 42,
+    "score": 0
+  },
+  {
+    "gameid": 127,
+    "tid": 45,
+    "score": 0
+  },
+  {
+    "gameid": 127,
+    "tid": 44,
+    "score": 13
+  },
+  {
+    "gameid": 128,
+    "tid": 46,
+    "score": 0
+  },
+  {
+    "gameid": 128,
+    "tid": 43,
+    "score": 7
+  },
+  {
+    "gameid": 129,
+    "tid": 41,
+    "score": 6
+  },
+  {
+    "gameid": 129,
+    "tid": 40,
+    "score": 16
+  },
+  {
+    "gameid": 130,
+    "tid": 39,
+    "score": 16
+  },
+  {
+    "gameid": 130,
+    "tid": 42,
+    "score": 7
+  },
+  {
+    "gameid": 131,
+    "tid": 44,
+    "score": 7
+  },
+  {
+    "gameid": 131,
+    "tid": 46,
+    "score": 0
+  },
+  {
+    "gameid": 132,
+    "tid": 45,
+    "score": 0
+  },
+  {
+    "gameid": 132,
+    "tid": 43,
+    "score": 8
+  },
+  {
+    "gameid": 133,
+    "tid": 42,
+    "score": 7
+  },
+  {
+    "gameid": 133,
+    "tid": 41,
+    "score": 10
+  },
+  {
+    "gameid": 134,
+    "tid": 39,
+    "score": 6
+  },
+  {
+    "gameid": 134,
+    "tid": 40,
+    "score": 3
+  },
+  {
+    "gameid": 135,
+    "tid": 43,
+    "score": 9
+  },
+  {
+    "gameid": 135,
+    "tid": 44,
+    "score": 0
+  },
+  {
+    "gameid": 136,
+    "tid": 45,
+    "score": 7
+  },
+  {
+    "gameid": 136,
+    "tid": 46,
+    "score": 0
+  },
+  {
+    "gameid": 137,
+    "tid": 43,
+    "score": 7
+  },
+  {
+    "gameid": 137,
+    "tid": 46,
+    "score": 0
+  },
+  {
+    "gameid": 138,
+    "tid": 40,
+    "score": 32
+  },
+  {
+    "gameid": 138,
+    "tid": 41,
+    "score": 0
+  },
+  {
+    "gameid": 139,
+    "tid": 44,
+    "score": 14
+  },
+  {
+    "gameid": 139,
+    "tid": 45,
+    "score": 9
+  },
+  {
+    "gameid": 140,
+    "tid": 39,
+    "score": 21
+  },
+  {
+    "gameid": 140,
+    "tid": 42,
+    "score": 7
+  },
+  {
+    "gameid": 141,
+    "tid": 43,
+    "score": 16
+  },
+  {
+    "gameid": 141,
+    "tid": 40,
+    "score": 9
+  },
+  {
+    "gameid": 142,
+    "tid": 44,
+    "score": 7
+  },
+  {
+    "gameid": 142,
+    "tid": 39,
+    "score": 13
+  },
+  {
+    "gameid": 143,
+    "tid": 43,
+    "score": 9
+  },
+  {
+    "gameid": 143,
+    "tid": 39,
+    "score": 6
+  },
+  {
+    "gameid": 144,
+    "tid": 59,
+    "score": 15
+  },
+  {
+    "gameid": 144,
+    "tid": 58,
+    "score": 17
+  },
+  {
+    "gameid": 145,
+    "tid": 47,
+    "score": 23
+  },
+  {
+    "gameid": 145,
+    "tid": 60,
+    "score": 6
+  },
+  {
+    "gameid": 146,
+    "tid": 47,
+    "score": 22
+  },
+  {
+    "gameid": 146,
+    "tid": 49,
+    "score": 0
+  },
+  {
+    "gameid": 147,
+    "tid": 48,
+    "score": 21
+  },
+  {
+    "gameid": 147,
+    "tid": 58,
+    "score": 3
+  },
+  {
+    "gameid": 148,
+    "tid": 48,
+    "score": 6
+  },
+  {
+    "gameid": 148,
+    "tid": 47,
+    "score": 26
+  },
+  {
+    "gameid": 149,
+    "tid": 58,
+    "score": 15
+  },
+  {
+    "gameid": 149,
+    "tid": 60,
+    "score": 3
+  },
+  {
+    "gameid": 150,
+    "tid": 49,
+    "score": 17
+  },
+  {
+    "gameid": 150,
+    "tid": 48,
+    "score": 20
+  },
+  {
+    "gameid": 151,
+    "tid": 60,
+    "score": 16
+  },
+  {
+    "gameid": 151,
+    "tid": 59,
+    "score": 19
+  },
+  {
+    "gameid": 152,
+    "tid": 50,
+    "score": 6
+  },
+  {
+    "gameid": 152,
+    "tid": 52,
+    "score": 16
+  },
+  {
+    "gameid": 153,
+    "tid": 49,
+    "score": 26
+  },
+  {
+    "gameid": 153,
+    "tid": 59,
+    "score": 8
+  },
+  {
+    "gameid": 154,
+    "tid": 52,
+    "score": 13
+  },
+  {
+    "gameid": 154,
+    "tid": 51,
+    "score": 17
+  },
+  {
+    "gameid": 155,
+    "tid": 50,
+    "score": 15
+  },
+  {
+    "gameid": 155,
+    "tid": 53,
+    "score": 6
+  },
+  {
+    "gameid": 156,
+    "tid": 51,
+    "score": 18
+  },
+  {
+    "gameid": 156,
+    "tid": 53,
+    "score": 12
+  },
+  {
+    "gameid": 157,
+    "tid": 53,
+    "score": 7
+  },
+  {
+    "gameid": 157,
+    "tid": 52,
+    "score": 7
+  },
+  {
+    "gameid": 158,
+    "tid": 50,
+    "score": 16
+  },
+  {
+    "gameid": 158,
+    "tid": 51,
+    "score": 15
+  },
+  {
+    "gameid": 159,
+    "tid": 57,
+    "score": 6
+  },
+  {
+    "gameid": 159,
+    "tid": 56,
+    "score": 13
+  },
+  {
+    "gameid": 160,
+    "tid": 54,
+    "score": 18
+  },
+  {
+    "gameid": 160,
+    "tid": 55,
+    "score": 20
+  },
+  {
+    "gameid": 161,
+    "tid": 56,
+    "score": 6
+  },
+  {
+    "gameid": 161,
+    "tid": 54,
+    "score": 29
+  },
+  {
+    "gameid": 162,
+    "tid": 57,
+    "score": 6
+  },
+  {
+    "gameid": 162,
+    "tid": 55,
+    "score": 26
+  },
+  {
+    "gameid": 163,
+    "tid": 55,
+    "score": 15
+  },
+  {
+    "gameid": 163,
+    "tid": 56,
+    "score": 20
+  },
+  {
+    "gameid": 164,
+    "tid": 57,
+    "score": 8
+  },
+  {
+    "gameid": 164,
+    "tid": 54,
+    "score": 23
+  },
+  {
+    "gameid": 165,
+    "tid": 62,
+    "score": 27
+  },
+  {
+    "gameid": 165,
+    "tid": 64,
+    "score": 14
+  },
+  {
+    "gameid": 166,
+    "tid": 61,
+    "score": 26
+  },
+  {
+    "gameid": 166,
+    "tid": 63,
+    "score": 0
+  },
+  {
+    "gameid": 167,
+    "tid": 64,
+    "score": 14
+  },
+  {
+    "gameid": 167,
+    "tid": 61,
+    "score": 21
+  },
+  {
+    "gameid": 168,
+    "tid": 62,
+    "score": 21
+  },
+  {
+    "gameid": 168,
+    "tid": 63,
+    "score": 12
+  },
+  {
+    "gameid": 169,
+    "tid": 63,
+    "score": 23
+  },
+  {
+    "gameid": 169,
+    "tid": 64,
+    "score": 22
+  },
+  {
+    "gameid": 170,
+    "tid": 62,
+    "score": 21
+  },
+  {
+    "gameid": 170,
+    "tid": 61,
+    "score": 21
+  },
+  {
+    "gameid": 171,
+    "tid": 53,
+    "score": 26
+  },
+  {
+    "gameid": 171,
+    "tid": 64,
+    "score": 20
+  },
+  {
+    "gameid": 172,
+    "tid": 51,
+    "score": 34
+  },
+  {
+    "gameid": 172,
+    "tid": 48,
+    "score": 6
+  },
+  {
+    "gameid": 173,
+    "tid": 50,
+    "score": 0
+  },
+  {
+    "gameid": 173,
+    "tid": 49,
+    "score": 33
+  },
+  {
+    "gameid": 174,
+    "tid": 58,
+    "score": 8
+  },
+  {
+    "gameid": 174,
+    "tid": 52,
+    "score": 15
+  },
+  {
+    "gameid": 175,
+    "tid": 60,
+    "score": 7
+  },
+  {
+    "gameid": 175,
+    "tid": 57,
+    "score": 0
+  },
+  {
+    "gameid": 176,
+    "tid": 55,
+    "score": 6
+  },
+  {
+    "gameid": 176,
+    "tid": 59,
+    "score": 17
+  },
+  {
+    "gameid": 177,
+    "tid": 54,
+    "score": 12
+  },
+  {
+    "gameid": 177,
+    "tid": 63,
+    "score": 20
+  },
+  {
+    "gameid": 178,
+    "tid": 62,
+    "score": 30
+  },
+  {
+    "gameid": 178,
+    "tid": 56,
+    "score": 0
+  },
+  {
+    "gameid": 179,
+    "tid": 47,
+    "score": 24
+  },
+  {
+    "gameid": 179,
+    "tid": 53,
+    "score": 8
+  },
+  {
+    "gameid": 180,
+    "tid": 49,
+    "score": 20
+  },
+  {
+    "gameid": 180,
+    "tid": 52,
+    "score": 16
+  },
+  {
+    "gameid": 181,
+    "tid": 61,
+    "score": 21
+  },
+  {
+    "gameid": 181,
+    "tid": 60,
+    "score": 18
+  },
+  {
+    "gameid": 182,
+    "tid": 63,
+    "score": 12
+  },
+  {
+    "gameid": 182,
+    "tid": 62,
+    "score": 25
+  },
+  {
+    "gameid": 183,
+    "tid": 47,
+    "score": 27
+  },
+  {
+    "gameid": 183,
+    "tid": 51,
+    "score": 13
+  },
+  {
+    "gameid": 184,
+    "tid": 61,
+    "score": 21
+  },
+  {
+    "gameid": 184,
+    "tid": 59,
+    "score": 14
+  },
+  {
+    "gameid": 185,
+    "tid": 47,
+    "score": 13
+  },
+  {
+    "gameid": 185,
+    "tid": 49,
+    "score": 14
+  },
+  {
+    "gameid": 186,
+    "tid": 61,
+    "score": 20
+  },
+  {
+    "gameid": 186,
+    "tid": 62,
+    "score": 25
+  },
+  {
+    "gameid": 187,
+    "tid": 49,
+    "score": 12
+  },
+  {
+    "gameid": 187,
+    "tid": 62,
+    "score": 30
+  },
+  {
+    "gameid": 188,
+    "tid": 65,
+    "score": 7
+  },
+  {
+    "gameid": 188,
+    "tid": 68,
+    "score": 0
+  },
+  {
+    "gameid": 189,
+    "tid": 66,
+    "score": 20
+  },
+  {
+    "gameid": 189,
+    "tid": 67,
+    "score": 13
+  },
+  {
+    "gameid": 190,
+    "tid": 69,
+    "score": 26
+  },
+  {
+    "gameid": 190,
+    "tid": 72,
+    "score": 0
+  },
+  {
+    "gameid": 191,
+    "tid": 71,
+    "score": 7
+  },
+  {
+    "gameid": 191,
+    "tid": 70,
+    "score": 11
+  },
+  {
+    "gameid": 192,
+    "tid": 73,
+    "score": 12
+  },
+  {
+    "gameid": 192,
+    "tid": 75,
+    "score": 14
+  },
+  {
+    "gameid": 193,
+    "tid": 76,
+    "score": 0
+  },
+  {
+    "gameid": 193,
+    "tid": 74,
+    "score": 16
+  },
+  {
+    "gameid": 194,
+    "tid": 68,
+    "score": 0
+  },
+  {
+    "gameid": 194,
+    "tid": 66,
+    "score": 7
+  },
+  {
+    "gameid": 195,
+    "tid": 65,
+    "score": 21
+  },
+  {
+    "gameid": 195,
+    "tid": 67,
+    "score": 20
+  },
+  {
+    "gameid": 196,
+    "tid": 72,
+    "score": 14
+  },
+  {
+    "gameid": 196,
+    "tid": 71,
+    "score": 29
+  },
+  {
+    "gameid": 197,
+    "tid": 69,
+    "score": 14
+  },
+  {
+    "gameid": 197,
+    "tid": 70,
+    "score": 14
+  },
+  {
+    "gameid": 198,
+    "tid": 75,
+    "score": 24
+  },
+  {
+    "gameid": 198,
+    "tid": 76,
+    "score": 0
+  },
+  {
+    "gameid": 199,
+    "tid": 73,
+    "score": 18
+  },
+  {
+    "gameid": 199,
+    "tid": 74,
+    "score": 6
+  },
+  {
+    "gameid": 200,
+    "tid": 67,
+    "score": 7
+  },
+  {
+    "gameid": 200,
+    "tid": 68,
+    "score": 0
+  },
+  {
+    "gameid": 201,
+    "tid": 65,
+    "score": 20
+  },
+  {
+    "gameid": 201,
+    "tid": 66,
+    "score": 0
+  },
+  {
+    "gameid": 202,
+    "tid": 70,
+    "score": 16
+  },
+  {
+    "gameid": 202,
+    "tid": 72,
+    "score": 13
+  },
+  {
+    "gameid": 203,
+    "tid": 69,
+    "score": 18
+  },
+  {
+    "gameid": 203,
+    "tid": 71,
+    "score": 10
+  },
+  {
+    "gameid": 204,
+    "tid": 74,
+    "score": 26
+  },
+  {
+    "gameid": 204,
+    "tid": 75,
+    "score": 7
+  },
+  {
+    "gameid": 205,
+    "tid": 73,
+    "score": 26
+  },
+  {
+    "gameid": 205,
+    "tid": 76,
+    "score": 6
+  },
+  {
+    "gameid": 206,
+    "tid": 71,
+    "score": 26
+  },
+  {
+    "gameid": 206,
+    "tid": 67,
+    "score": 14
+  },
+  {
+    "gameid": 207,
+    "tid": 74,
+    "score": 15
+  },
+  {
+    "gameid": 207,
+    "tid": 76,
+    "score": 14
+  },
+  {
+    "gameid": 208,
+    "tid": 75,
+    "score": 7
+  },
+  {
+    "gameid": 208,
+    "tid": 68,
+    "score": 0
+  },
+  {
+    "gameid": 209,
+    "tid": 66,
+    "score": 22
+  },
+  {
+    "gameid": 209,
+    "tid": 72,
+    "score": 26
+  },
+  {
+    "gameid": 210,
+    "tid": 65,
+    "score": 26
+  },
+  {
+    "gameid": 210,
+    "tid": 71,
+    "score": 27
+  },
+  {
+    "gameid": 211,
+    "tid": 70,
+    "score": 22
+  },
+  {
+    "gameid": 211,
+    "tid": 74,
+    "score": 8
+  },
+  {
+    "gameid": 212,
+    "tid": 69,
+    "score": 13
+  },
+  {
+    "gameid": 212,
+    "tid": 75,
+    "score": 15
+  },
+  {
+    "gameid": 213,
+    "tid": 73,
+    "score": 34
+  },
+  {
+    "gameid": 213,
+    "tid": 72,
+    "score": 13
+  },
+  {
+    "gameid": 214,
+    "tid": 71,
+    "score": 13
+  },
+  {
+    "gameid": 214,
+    "tid": 70,
+    "score": 16
+  },
+  {
+    "gameid": 215,
+    "tid": 75,
+    "score": 26
+  },
+  {
+    "gameid": 215,
+    "tid": 73,
+    "score": 32
+  },
+  {
+    "gameid": 216,
+    "tid": 70,
+    "score": 27
+  },
+  {
+    "gameid": 216,
+    "tid": 73,
+    "score": 22
+  },
+  {
+    "gameid": 217,
+    "tid": 78,
+    "score": 13
+  },
+  {
+    "gameid": 217,
+    "tid": 77,
+    "score": 20
+  },
+  {
+    "gameid": 218,
+    "tid": 79,
+    "score": 14
+  },
+  {
+    "gameid": 218,
+    "tid": 78,
+    "score": 14
+  },
+  {
+    "gameid": 219,
+    "tid": 77,
+    "score": 28
+  },
+  {
+    "gameid": 219,
+    "tid": 79,
+    "score": 12
+  },
+  {
+    "gameid": 220,
+    "tid": 78,
+    "score": 30
+  },
+  {
+    "gameid": 220,
+    "tid": 79,
+    "score": 0
+  },
+  {
+    "gameid": 221,
+    "tid": 77,
+    "score": 21
+  },
+  {
+    "gameid": 221,
+    "tid": 78,
+    "score": 13
+  },
+  {
+    "gameid": 222,
+    "tid": 81,
+    "score": 0
+  },
+  {
+    "gameid": 222,
+    "tid": 80,
+    "score": 27
+  },
+  {
+    "gameid": 223,
+    "tid": 80,
+    "score": 12
+  },
+  {
+    "gameid": 223,
+    "tid": 82,
+    "score": 6
+  },
+  {
+    "gameid": 224,
+    "tid": 82,
+    "score": 6
+  },
+  {
+    "gameid": 224,
+    "tid": 81,
+    "score": 21
+  },
+  {
+    "gameid": 225,
+    "tid": 81,
+    "score": 0
+  },
+  {
+    "gameid": 225,
+    "tid": 82,
+    "score": 7
+  },
+  {
+    "gameid": 226,
+    "tid": 80,
+    "score": 34
+  },
+  {
+    "gameid": 226,
+    "tid": 82,
+    "score": 0
+  },
+  {
+    "gameid": 227,
+    "tid": 44,
+    "score": 22
+  },
+  {
+    "gameid": 227,
+    "tid": 86,
+    "score": 7
+  },
+  {
+    "gameid": 228,
+    "tid": 84,
+    "score": 10
+  },
+  {
+    "gameid": 228,
+    "tid": 85,
+    "score": 3
+  },
+  {
+    "gameid": 229,
+    "tid": 83,
+    "score": 0
+  },
+  {
+    "gameid": 229,
+    "tid": 39,
+    "score": 18
+  },
+  {
+    "gameid": 230,
+    "tid": 86,
+    "score": 0
+  },
+  {
+    "gameid": 230,
+    "tid": 84,
+    "score": 7
+  },
+  {
+    "gameid": 231,
+    "tid": 44,
+    "score": 7
+  },
+  {
+    "gameid": 231,
+    "tid": 83,
+    "score": 13
+  },
+  {
+    "gameid": 232,
+    "tid": 85,
+    "score": 0
+  },
+  {
+    "gameid": 232,
+    "tid": 39,
+    "score": 17
+  },
+  {
+    "gameid": 233,
+    "tid": 83,
+    "score": 7
+  },
+  {
+    "gameid": 233,
+    "tid": 86,
+    "score": 0
+  },
+  {
+    "gameid": 234,
+    "tid": 39,
+    "score": 30
+  },
+  {
+    "gameid": 234,
+    "tid": 84,
+    "score": 7
+  },
+  {
+    "gameid": 235,
+    "tid": 85,
+    "score": 9
+  },
+  {
+    "gameid": 235,
+    "tid": 44,
+    "score": 13
+  },
+  {
+    "gameid": 236,
+    "tid": 84,
+    "score": 10
+  },
+  {
+    "gameid": 236,
+    "tid": 85,
+    "score": 0
+  },
+  {
+    "gameid": 237,
+    "tid": 83,
+    "score": 42
+  },
+  {
+    "gameid": 237,
+    "tid": 86,
+    "score": 6
+  },
+  {
+    "gameid": 238,
+    "tid": 84,
+    "score": 0
+  },
+  {
+    "gameid": 238,
+    "tid": 39,
+    "score": 24
+  },
+  {
+    "gameid": 239,
+    "tid": 83,
+    "score": 20
+  },
+  {
+    "gameid": 239,
+    "tid": 44,
+    "score": 0
+  },
+  {
+    "gameid": 240,
+    "tid": 39,
+    "score": 19
+  },
+  {
+    "gameid": 240,
+    "tid": 83,
+    "score": 6
+  },
+  {
+    "gameid": 241,
+    "tid": 87,
+    "score": 25
+  },
+  {
+    "gameid": 241,
+    "tid": 20,
+    "score": 6
+  },
+  {
+    "gameid": 242,
+    "tid": 88,
+    "score": 14
+  },
+  {
+    "gameid": 242,
+    "tid": 21,
+    "score": 7
+  },
+  {
+    "gameid": 243,
+    "tid": 20,
+    "score": 8
+  },
+  {
+    "gameid": 243,
+    "tid": 88,
+    "score": 17
+  },
+  {
+    "gameid": 244,
+    "tid": 87,
+    "score": 14
+  },
+  {
+    "gameid": 244,
+    "tid": 21,
+    "score": 15
+  },
+  {
+    "gameid": 245,
+    "tid": 21,
+    "score": 16
+  },
+  {
+    "gameid": 245,
+    "tid": 20,
+    "score": 6
+  },
+  {
+    "gameid": 246,
+    "tid": 87,
+    "score": 20
+  },
+  {
+    "gameid": 246,
+    "tid": 88,
+    "score": 7
+  },
+  {
+    "gameid": 247,
+    "tid": 87,
+    "score": 15
+  },
+  {
+    "gameid": 247,
+    "tid": 20,
+    "score": 0
+  },
+  {
+    "gameid": 248,
+    "tid": 21,
+    "score": 6
+  },
+  {
+    "gameid": 248,
+    "tid": 88,
+    "score": 7
+  },
+  {
+    "gameid": 249,
+    "tid": 87,
+    "score": 12
+  },
+  {
+    "gameid": 249,
+    "tid": 88,
+    "score": 15
+  },
+  {
+    "gameid": 250,
+    "tid": 92,
+    "score": 6
+  },
+  {
+    "gameid": 250,
+    "tid": 89,
+    "score": 22
+  },
+  {
+    "gameid": 251,
+    "tid": 23,
+    "score": 24
+  },
+  {
+    "gameid": 251,
+    "tid": 91,
+    "score": 0
+  },
+  {
+    "gameid": 252,
+    "tid": 25,
+    "score": 27
+  },
+  {
+    "gameid": 252,
+    "tid": 93,
+    "score": 0
+  },
+  {
+    "gameid": 253,
+    "tid": 90,
+    "score": 13
+  },
+  {
+    "gameid": 253,
+    "tid": 92,
+    "score": 6
+  },
+  {
+    "gameid": 254,
+    "tid": 89,
+    "score": 14
+  },
+  {
+    "gameid": 254,
+    "tid": 25,
+    "score": 12
+  },
+  {
+    "gameid": 255,
+    "tid": 91,
+    "score": 27
+  },
+  {
+    "gameid": 255,
+    "tid": 93,
+    "score": 6
+  },
+  {
+    "gameid": 256,
+    "tid": 23,
+    "score": 30
+  },
+  {
+    "gameid": 256,
+    "tid": 90,
+    "score": 3
+  },
+  {
+    "gameid": 257,
+    "tid": 25,
+    "score": 20
+  },
+  {
+    "gameid": 257,
+    "tid": 92,
+    "score": 7
+  },
+  {
+    "gameid": 258,
+    "tid": 91,
+    "score": 6
+  },
+  {
+    "gameid": 258,
+    "tid": 89,
+    "score": 26
+  },
+  {
+    "gameid": 259,
+    "tid": 23,
+    "score": 28
+  },
+  {
+    "gameid": 259,
+    "tid": 93,
+    "score": 0
+  },
+  {
+    "gameid": 260,
+    "tid": 90,
+    "score": 6
+  },
+  {
+    "gameid": 260,
+    "tid": 91,
+    "score": 7
+  },
+  {
+    "gameid": 261,
+    "tid": 89,
+    "score": 38
+  },
+  {
+    "gameid": 261,
+    "tid": 93,
+    "score": 3
+  },
+  {
+    "gameid": 262,
+    "tid": 25,
+    "score": 18
+  },
+  {
+    "gameid": 262,
+    "tid": 92,
+    "score": 19
+  },
+  {
+    "gameid": 263,
+    "tid": 23,
+    "score": 20
+  },
+  {
+    "gameid": 263,
+    "tid": 91,
+    "score": 0
+  },
+  {
+    "gameid": 264,
+    "tid": 89,
+    "score": 32
+  },
+  {
+    "gameid": 264,
+    "tid": 92,
+    "score": 0
+  },
+  {
+    "gameid": 265,
+    "tid": 23,
+    "score": 20
+  },
+  {
+    "gameid": 265,
+    "tid": 89,
+    "score": 23
+  },
+  {
+    "gameid": 266,
+    "tid": 97,
+    "score": 14
+  },
+  {
+    "gameid": 266,
+    "tid": 94,
+    "score": 27
+  },
+  {
+    "gameid": 267,
+    "tid": 96,
+    "score": 0
+  },
+  {
+    "gameid": 267,
+    "tid": 34,
+    "score": 34
+  },
+  {
+    "gameid": 268,
+    "tid": 98,
+    "score": 17
+  },
+  {
+    "gameid": 268,
+    "tid": 37,
+    "score": 0
+  },
+  {
+    "gameid": 269,
+    "tid": 99,
+    "score": 21
+  },
+  {
+    "gameid": 269,
+    "tid": 101,
+    "score": 13
+  },
+  {
+    "gameid": 270,
+    "tid": 95,
+    "score": 31
+  },
+  {
+    "gameid": 270,
+    "tid": 97,
+    "score": 14
+  },
+  {
+    "gameid": 271,
+    "tid": 94,
+    "score": 28
+  },
+  {
+    "gameid": 271,
+    "tid": 34,
+    "score": 24
+  },
+  {
+    "gameid": 272,
+    "tid": 100,
+    "score": 6
+  },
+  {
+    "gameid": 272,
+    "tid": 98,
+    "score": 28
+  },
+  {
+    "gameid": 273,
+    "tid": 37,
+    "score": 16
+  },
+  {
+    "gameid": 273,
+    "tid": 101,
+    "score": 3
+  },
+  {
+    "gameid": 274,
+    "tid": 96,
+    "score": 15
+  },
+  {
+    "gameid": 274,
+    "tid": 95,
+    "score": 14
+  },
+  {
+    "gameid": 275,
+    "tid": 34,
+    "score": 21
+  },
+  {
+    "gameid": 275,
+    "tid": 97,
+    "score": 18
+  },
+  {
+    "gameid": 276,
+    "tid": 99,
+    "score": 28
+  },
+  {
+    "gameid": 276,
+    "tid": 100,
+    "score": 12
+  },
+  {
+    "gameid": 277,
+    "tid": 101,
+    "score": 0
+  },
+  {
+    "gameid": 277,
+    "tid": 98,
+    "score": 52
+  },
+  {
+    "gameid": 278,
+    "tid": 96,
+    "score": 7
+  },
+  {
+    "gameid": 278,
+    "tid": 94,
+    "score": 30
+  },
+  {
+    "gameid": 279,
+    "tid": 99,
+    "score": 9
+  },
+  {
+    "gameid": 279,
+    "tid": 37,
+    "score": 3
+  },
+  {
+    "gameid": 280,
+    "tid": 100,
+    "score": 12
+  },
+  {
+    "gameid": 280,
+    "tid": 95,
+    "score": 22
+  },
+  {
+    "gameid": 281,
+    "tid": 100,
+    "score": 21
+  },
+  {
+    "gameid": 281,
+    "tid": 97,
+    "score": 22
+  },
+  {
+    "gameid": 282,
+    "tid": 96,
+    "score": 18
+  },
+  {
+    "gameid": 282,
+    "tid": 101,
+    "score": 16
+  },
+  {
+    "gameid": 283,
+    "tid": 34,
+    "score": 14
+  },
+  {
+    "gameid": 283,
+    "tid": 95,
+    "score": 7
+  },
+  {
+    "gameid": 284,
+    "tid": 99,
+    "score": 12
+  },
+  {
+    "gameid": 284,
+    "tid": 37,
+    "score": 13
+  },
+  {
+    "gameid": 285,
+    "tid": 98,
+    "score": 47
+  },
+  {
+    "gameid": 285,
+    "tid": 97,
+    "score": 0
+  },
+  {
+    "gameid": 286,
+    "tid": 96,
+    "score": 0
+  },
+  {
+    "gameid": 286,
+    "tid": 94,
+    "score": 29
+  },
+  {
+    "gameid": 287,
+    "tid": 98,
+    "score": 20
+  },
+  {
+    "gameid": 287,
+    "tid": 34,
+    "score": 13
+  },
+  {
+    "gameid": 288,
+    "tid": 37,
+    "score": 14
+  },
+  {
+    "gameid": 288,
+    "tid": 94,
+    "score": 29
+  },
+  {
+    "gameid": 289,
+    "tid": 98,
+    "score": 14
+  },
+  {
+    "gameid": 289,
+    "tid": 94,
+    "score": 17
+  },
+  {
+    "gameid": 290,
+    "tid": 74,
+    "score": 21
+  },
+  {
+    "gameid": 290,
+    "tid": 69,
+    "score": 16
+  },
+  {
+    "gameid": 291,
+    "tid": 76,
+    "score": 3
+  },
+  {
+    "gameid": 291,
+    "tid": 102,
+    "score": 20
+  },
+  {
+    "gameid": 292,
+    "tid": 65,
+    "score": 15
+  },
+  {
+    "gameid": 292,
+    "tid": 103,
+    "score": 18
+  },
+  {
+    "gameid": 293,
+    "tid": 69,
+    "score": 27
+  },
+  {
+    "gameid": 293,
+    "tid": 76,
+    "score": 12
+  },
+  {
+    "gameid": 294,
+    "tid": 74,
+    "score": 6
+  },
+  {
+    "gameid": 294,
+    "tid": 65,
+    "score": 14
+  },
+  {
+    "gameid": 295,
+    "tid": 102,
+    "score": 15
+  },
+  {
+    "gameid": 295,
+    "tid": 103,
+    "score": 14
+  },
+  {
+    "gameid": 296,
+    "tid": 65,
+    "score": 9
+  },
+  {
+    "gameid": 296,
+    "tid": 69,
+    "score": 7
+  },
+  {
+    "gameid": 297,
+    "tid": 103,
+    "score": 20
+  },
+  {
+    "gameid": 297,
+    "tid": 76,
+    "score": 16
+  },
+  {
+    "gameid": 298,
+    "tid": 102,
+    "score": 20
+  },
+  {
+    "gameid": 298,
+    "tid": 74,
+    "score": 7
+  },
+  {
+    "gameid": 299,
+    "tid": 74,
+    "score": 14
+  },
+  {
+    "gameid": 299,
+    "tid": 69,
+    "score": 26
+  },
+  {
+    "gameid": 300,
+    "tid": 65,
+    "score": 20
+  },
+  {
+    "gameid": 300,
+    "tid": 76,
+    "score": 7
+  },
+  {
+    "gameid": 301,
+    "tid": 69,
+    "score": 17
+  },
+  {
+    "gameid": 301,
+    "tid": 102,
+    "score": 8
+  },
+  {
+    "gameid": 302,
+    "tid": 65,
+    "score": 13
+  },
+  {
+    "gameid": 302,
+    "tid": 103,
+    "score": 21
+  },
+  {
+    "gameid": 303,
+    "tid": 69,
+    "score": 10
+  },
+  {
+    "gameid": 303,
+    "tid": 103,
+    "score": 0
+  },
+  {
+    "gameid": 304,
+    "tid": 55,
+    "score": 13
+  },
+  {
+    "gameid": 304,
+    "tid": 105,
+    "score": 35
+  },
+  {
+    "gameid": 305,
+    "tid": 108,
+    "score": 27
+  },
+  {
+    "gameid": 305,
+    "tid": 110,
+    "score": 0
+  },
+  {
+    "gameid": 306,
+    "tid": 108,
+    "score": 15
+  },
+  {
+    "gameid": 306,
+    "tid": 107,
+    "score": 22
+  },
+  {
+    "gameid": 307,
+    "tid": 109,
+    "score": 28
+  },
+  {
+    "gameid": 307,
+    "tid": 110,
+    "score": 0
+  },
+  {
+    "gameid": 308,
+    "tid": 106,
+    "score": 18
+  },
+  {
+    "gameid": 308,
+    "tid": 55,
+    "score": 3
+  },
+  {
+    "gameid": 309,
+    "tid": 104,
+    "score": 15
+  },
+  {
+    "gameid": 309,
+    "tid": 105,
+    "score": 12
+  },
+  {
+    "gameid": 310,
+    "tid": 104,
+    "score": 22
+  },
+  {
+    "gameid": 310,
+    "tid": 106,
+    "score": 20
+  },
+  {
+    "gameid": 311,
+    "tid": 107,
+    "score": 12
+  },
+  {
+    "gameid": 311,
+    "tid": 109,
+    "score": 6
+  },
+  {
+    "gameid": 312,
+    "tid": 105,
+    "score": 12
+  },
+  {
+    "gameid": 312,
+    "tid": 106,
+    "score": 6
+  },
+  {
+    "gameid": 313,
+    "tid": 104,
+    "score": 8
+  },
+  {
+    "gameid": 313,
+    "tid": 55,
+    "score": 3
+  },
+  {
+    "gameid": 314,
+    "tid": 110,
+    "score": 6
+  },
+  {
+    "gameid": 314,
+    "tid": 107,
+    "score": 0
+  },
+  {
+    "gameid": 315,
+    "tid": 108,
+    "score": 18
+  },
+  {
+    "gameid": 315,
+    "tid": 109,
+    "score": 15
+  },
+  {
+    "gameid": 316,
+    "tid": 104,
+    "score": 20
+  },
+  {
+    "gameid": 316,
+    "tid": 55,
+    "score": 19
+  },
+  {
+    "gameid": 317,
+    "tid": 108,
+    "score": 19
+  },
+  {
+    "gameid": 317,
+    "tid": 109,
+    "score": 21
+  },
+  {
+    "gameid": 318,
+    "tid": 105,
+    "score": 14
+  },
+  {
+    "gameid": 318,
+    "tid": 106,
+    "score": 17
+  },
+  {
+    "gameid": 319,
+    "tid": 107,
+    "score": 20
+  },
+  {
+    "gameid": 319,
+    "tid": 110,
+    "score": 18
+  },
+  {
+    "gameid": 320,
+    "tid": 104,
+    "score": 16
+  },
+  {
+    "gameid": 320,
+    "tid": 109,
+    "score": 18
+  },
+  {
+    "gameid": 321,
+    "tid": 106,
+    "score": 29
+  },
+  {
+    "gameid": 321,
+    "tid": 107,
+    "score": 14
+  },
+  {
+    "gameid": 322,
+    "tid": 109,
+    "score": 19
+  },
+  {
+    "gameid": 322,
+    "tid": 106,
+    "score": 33
+  },
+  {
+    "gameid": 323,
+    "tid": 111,
+    "score": 0
+  },
+  {
+    "gameid": 323,
+    "tid": 80,
+    "score": 28
+  },
+  {
+    "gameid": 324,
+    "tid": 81,
+    "score": 12
+  },
+  {
+    "gameid": 324,
+    "tid": 111,
+    "score": 6
+  },
+  {
+    "gameid": 325,
+    "tid": 80,
+    "score": 43
+  },
+  {
+    "gameid": 325,
+    "tid": 81,
+    "score": 0
+  },
+  {
+    "gameid": 326,
+    "tid": 81,
+    "score": 6
+  },
+  {
+    "gameid": 326,
+    "tid": 111,
+    "score": 26
+  },
+  {
+    "gameid": 327,
+    "tid": 80,
+    "score": 28
+  },
+  {
+    "gameid": 327,
+    "tid": 111,
+    "score": 0
+  },
+  {
+    "gameid": 328,
+    "tid": 78,
+    "score": 20
+  },
+  {
+    "gameid": 328,
+    "tid": 79,
+    "score": 9
+  },
+  {
+    "gameid": 329,
+    "tid": 79,
+    "score": 9
+  },
+  {
+    "gameid": 329,
+    "tid": 112,
+    "score": 28
+  },
+  {
+    "gameid": 330,
+    "tid": 112,
+    "score": 27
+  },
+  {
+    "gameid": 330,
+    "tid": 78,
+    "score": 34
+  },
+  {
+    "gameid": 331,
+    "tid": 112,
+    "score": 13
+  },
+  {
+    "gameid": 331,
+    "tid": 79,
+    "score": 9
+  },
+  {
+    "gameid": 332,
+    "tid": 78,
+    "score": 19
+  },
+  {
+    "gameid": 332,
+    "tid": 112,
+    "score": 7
+  },
+  {
+    "gameid": 333,
+    "tid": 113,
+    "score": 7
+  },
+  {
+    "gameid": 333,
+    "tid": 115,
+    "score": 6
+  },
+  {
+    "gameid": 334,
+    "tid": 42,
+    "score": 7
+  },
+  {
+    "gameid": 334,
+    "tid": 114,
+    "score": 7
+  },
+  {
+    "gameid": 335,
+    "tid": 116,
+    "score": 22
+  },
+  {
+    "gameid": 335,
+    "tid": 119,
+    "score": 0
+  },
+  {
+    "gameid": 336,
+    "tid": 118,
+    "score": 12
+  },
+  {
+    "gameid": 336,
+    "tid": 117,
+    "score": 22
+  },
+  {
+    "gameid": 337,
+    "tid": 115,
+    "score": 6
+  },
+  {
+    "gameid": 337,
+    "tid": 42,
+    "score": 20
+  },
+  {
+    "gameid": 338,
+    "tid": 113,
+    "score": 22
+  },
+  {
+    "gameid": 338,
+    "tid": 114,
+    "score": 0
+  },
+  {
+    "gameid": 339,
+    "tid": 119,
+    "score": 6
+  },
+  {
+    "gameid": 339,
+    "tid": 118,
+    "score": 13
+  },
+  {
+    "gameid": 340,
+    "tid": 116,
+    "score": 24
+  },
+  {
+    "gameid": 340,
+    "tid": 117,
+    "score": 8
+  },
+  {
+    "gameid": 341,
+    "tid": 114,
+    "score": 20
+  },
+  {
+    "gameid": 341,
+    "tid": 115,
+    "score": 0
+  },
+  {
+    "gameid": 342,
+    "tid": 113,
+    "score": 6
+  },
+  {
+    "gameid": 342,
+    "tid": 42,
+    "score": 16
+  },
+  {
+    "gameid": 343,
+    "tid": 117,
+    "score": 12
+  },
+  {
+    "gameid": 343,
+    "tid": 119,
+    "score": 6
+  },
+  {
+    "gameid": 344,
+    "tid": 116,
+    "score": 22
+  },
+  {
+    "gameid": 344,
+    "tid": 118,
+    "score": 0
+  },
+  {
+    "gameid": 345,
+    "tid": 116,
+    "score": 22
+  },
+  {
+    "gameid": 345,
+    "tid": 115,
+    "score": 9
+  },
+  {
+    "gameid": 346,
+    "tid": 113,
+    "score": 14
+  },
+  {
+    "gameid": 346,
+    "tid": 114,
+    "score": 6
+  },
+  {
+    "gameid": 347,
+    "tid": 117,
+    "score": 23
+  },
+  {
+    "gameid": 347,
+    "tid": 118,
+    "score": 7
+  },
+  {
+    "gameid": 348,
+    "tid": 42,
+    "score": 26
+  },
+  {
+    "gameid": 348,
+    "tid": 119,
+    "score": 0
+  },
+  {
+    "gameid": 349,
+    "tid": 116,
+    "score": 0
+  },
+  {
+    "gameid": 349,
+    "tid": 113,
+    "score": 14
+  },
+  {
+    "gameid": 350,
+    "tid": 117,
+    "score": 14
+  },
+  {
+    "gameid": 350,
+    "tid": 42,
+    "score": 12
+  },
+  {
+    "gameid": 351,
+    "tid": 113,
+    "score": 7
+  },
+  {
+    "gameid": 351,
+    "tid": 117,
+    "score": 7
+  },
+  {
+    "gameid": 352,
+    "tid": 25,
+    "score": 12
+  },
+  {
+    "gameid": 352,
+    "tid": 121,
+    "score": 13
+  },
+  {
+    "gameid": 353,
+    "tid": 122,
+    "score": 0
+  },
+  {
+    "gameid": 353,
+    "tid": 120,
+    "score": 41
+  },
+  {
+    "gameid": 354,
+    "tid": 121,
+    "score": 33
+  },
+  {
+    "gameid": 354,
+    "tid": 122,
+    "score": 0
+  },
+  {
+    "gameid": 355,
+    "tid": 25,
+    "score": 6
+  },
+  {
+    "gameid": 355,
+    "tid": 120,
+    "score": 29
+  },
+  {
+    "gameid": 356,
+    "tid": 120,
+    "score": 34
+  },
+  {
+    "gameid": 356,
+    "tid": 121,
+    "score": 7
+  },
+  {
+    "gameid": 357,
+    "tid": 25,
+    "score": 20
+  },
+  {
+    "gameid": 357,
+    "tid": 122,
+    "score": 0
+  },
+  {
+    "gameid": 358,
+    "tid": 120,
+    "score": 31
+  },
+  {
+    "gameid": 358,
+    "tid": 122,
+    "score": 0
+  },
+  {
+    "gameid": 359,
+    "tid": 121,
+    "score": 28
+  },
+  {
+    "gameid": 359,
+    "tid": 25,
+    "score": 22
+  },
+  {
+    "gameid": 360,
+    "tid": 120,
+    "score": 23
+  },
+  {
+    "gameid": 360,
+    "tid": 121,
+    "score": 20
+  },
+  {
+    "gameid": 361,
+    "tid": 123,
+    "score": 6
+  },
+  {
+    "gameid": 361,
+    "tid": 124,
+    "score": 6
+  },
+  {
+    "gameid": 362,
+    "tid": 83,
+    "score": 7
+  },
+  {
+    "gameid": 362,
+    "tid": 46,
+    "score": 0
+  },
+  {
+    "gameid": 363,
+    "tid": 124,
+    "score": 6
+  },
+  {
+    "gameid": 363,
+    "tid": 83,
+    "score": 3
+  },
+  {
+    "gameid": 364,
+    "tid": 123,
+    "score": 13
+  },
+  {
+    "gameid": 364,
+    "tid": 46,
+    "score": 12
+  },
+  {
+    "gameid": 365,
+    "tid": 46,
+    "score": 7
+  },
+  {
+    "gameid": 365,
+    "tid": 124,
+    "score": 8
+  },
+  {
+    "gameid": 366,
+    "tid": 123,
+    "score": 16
+  },
+  {
+    "gameid": 366,
+    "tid": 83,
+    "score": 3
+  },
+  {
+    "gameid": 367,
+    "tid": 123,
+    "score": 14
+  },
+  {
+    "gameid": 367,
+    "tid": 46,
+    "score": 0
+  },
+  {
+    "gameid": 368,
+    "tid": 124,
+    "score": 7
+  },
+  {
+    "gameid": 368,
+    "tid": 83,
+    "score": 8
+  },
+  {
+    "gameid": 369,
+    "tid": 123,
+    "score": 21
+  },
+  {
+    "gameid": 369,
+    "tid": 83,
+    "score": 0
+  },
+  {
+    "gameid": 370,
+    "tid": 31,
+    "score": 27
+  },
+  {
+    "gameid": 370,
+    "tid": 125,
+    "score": 14
+  },
+  {
+    "gameid": 371,
+    "tid": 126,
+    "score": 3
+  },
+  {
+    "gameid": 371,
+    "tid": 32,
+    "score": 10
+  },
+  {
+    "gameid": 372,
+    "tid": 125,
+    "score": 14
+  },
+  {
+    "gameid": 372,
+    "tid": 126,
+    "score": 8
+  },
+  {
+    "gameid": 373,
+    "tid": 31,
+    "score": 12
+  },
+  {
+    "gameid": 373,
+    "tid": 32,
+    "score": 12
+  },
+  {
+    "gameid": 374,
+    "tid": 32,
+    "score": 20
+  },
+  {
+    "gameid": 374,
+    "tid": 125,
+    "score": 20
+  },
+  {
+    "gameid": 375,
+    "tid": 31,
+    "score": 6
+  },
+  {
+    "gameid": 375,
+    "tid": 126,
+    "score": 6
+  },
+  {
+    "gameid": 376,
+    "tid": 31,
+    "score": 21
+  },
+  {
+    "gameid": 376,
+    "tid": 126,
+    "score": 0
+  },
+  {
+    "gameid": 377,
+    "tid": 32,
+    "score": 16
+  },
+  {
+    "gameid": 377,
+    "tid": 125,
+    "score": 6
+  },
+  {
+    "gameid": 378,
+    "tid": 31,
+    "score": 12
+  },
+  {
+    "gameid": 378,
+    "tid": 32,
+    "score": 18
+  },
+  {
+    "gameid": 379,
+    "tid": 64,
+    "score": 9
+  },
+  {
+    "gameid": 379,
+    "tid": 127,
+    "score": 6
+  },
+  {
+    "gameid": 380,
+    "tid": 104,
+    "score": 24
+  },
+  {
+    "gameid": 380,
+    "tid": 60,
+    "score": 9
+  },
+  {
+    "gameid": 381,
+    "tid": 127,
+    "score": 6
+  },
+  {
+    "gameid": 381,
+    "tid": 104,
+    "score": 7
+  },
+  {
+    "gameid": 382,
+    "tid": 64,
+    "score": 19
+  },
+  {
+    "gameid": 382,
+    "tid": 60,
+    "score": 22
+  },
+  {
+    "gameid": 383,
+    "tid": 60,
+    "score": 22
+  },
+  {
+    "gameid": 383,
+    "tid": 127,
+    "score": 9
+  },
+  {
+    "gameid": 384,
+    "tid": 64,
+    "score": 13
+  },
+  {
+    "gameid": 384,
+    "tid": 104,
+    "score": 0
+  },
+  {
+    "gameid": 385,
+    "tid": 60,
+    "score": 8
+  },
+  {
+    "gameid": 385,
+    "tid": 127,
+    "score": 7
+  },
+  {
+    "gameid": 386,
+    "tid": 64,
+    "score": 6
+  },
+  {
+    "gameid": 386,
+    "tid": 104,
+    "score": 21
+  },
+  {
+    "gameid": 387,
+    "tid": 60,
+    "score": 10
+  },
+  {
+    "gameid": 387,
+    "tid": 104,
+    "score": 12
+  },
+  {
+    "gameid": 388,
+    "tid": 68,
+    "score": 31
+  },
+  {
+    "gameid": 388,
+    "tid": 102,
+    "score": 13
+  },
+  {
+    "gameid": 389,
+    "tid": 73,
+    "score": 22
+  },
+  {
+    "gameid": 389,
+    "tid": 128,
+    "score": 16
+  },
+  {
+    "gameid": 390,
+    "tid": 102,
+    "score": 6
+  },
+  {
+    "gameid": 390,
+    "tid": 73,
+    "score": 20
+  },
+  {
+    "gameid": 391,
+    "tid": 68,
+    "score": 14
+  },
+  {
+    "gameid": 391,
+    "tid": 128,
+    "score": 18
+  },
+  {
+    "gameid": 392,
+    "tid": 128,
+    "score": 6
+  },
+  {
+    "gameid": 392,
+    "tid": 102,
+    "score": 13
+  },
+  {
+    "gameid": 393,
+    "tid": 68,
+    "score": 12
+  },
+  {
+    "gameid": 393,
+    "tid": 73,
+    "score": 14
+  },
+  {
+    "gameid": 394,
+    "tid": 73,
+    "score": 14
+  },
+  {
+    "gameid": 394,
+    "tid": 102,
+    "score": 13
+  },
+  {
+    "gameid": 395,
+    "tid": 68,
+    "score": 15
+  },
+  {
+    "gameid": 395,
+    "tid": 128,
+    "score": 14
+  },
+  {
+    "gameid": 396,
+    "tid": 73,
+    "score": 14
+  },
+  {
+    "gameid": 396,
+    "tid": 68,
+    "score": 6
+  },
+  {
+    "gameid": 397,
+    "tid": 65,
+    "score": 20
+  },
+  {
+    "gameid": 397,
+    "tid": 37,
+    "score": 7
+  },
+  {
+    "gameid": 398,
+    "tid": 132,
+    "score": 18
+  },
+  {
+    "gameid": 398,
+    "tid": 131,
+    "score": 12
+  },
+  {
+    "gameid": 399,
+    "tid": 131,
+    "score": 23
+  },
+  {
+    "gameid": 399,
+    "tid": 130,
+    "score": 0
+  },
+  {
+    "gameid": 400,
+    "tid": 65,
+    "score": 14
+  },
+  {
+    "gameid": 400,
+    "tid": 132,
+    "score": 7
+  },
+  {
+    "gameid": 401,
+    "tid": 132,
+    "score": 13
+  },
+  {
+    "gameid": 401,
+    "tid": 129,
+    "score": 22
+  },
+  {
+    "gameid": 402,
+    "tid": 131,
+    "score": 19
+  },
+  {
+    "gameid": 402,
+    "tid": 65,
+    "score": 19
+  },
+  {
+    "gameid": 403,
+    "tid": 131,
+    "score": 9
+  },
+  {
+    "gameid": 403,
+    "tid": 132,
+    "score": 10
+  },
+  {
+    "gameid": 404,
+    "tid": 65,
+    "score": 18
+  },
+  {
+    "gameid": 404,
+    "tid": 132,
+    "score": 13
+  },
+  {
+    "gameid": 405,
+    "tid": 134,
+    "score": 9
+  },
+  {
+    "gameid": 405,
+    "tid": 133,
+    "score": 22
+  },
+  {
+    "gameid": 406,
+    "tid": 136,
+    "score": 6
+  },
+  {
+    "gameid": 406,
+    "tid": 135,
+    "score": 23
+  },
+  {
+    "gameid": 407,
+    "tid": 51,
+    "score": 14
+  },
+  {
+    "gameid": 407,
+    "tid": 134,
+    "score": 18
+  },
+  {
+    "gameid": 408,
+    "tid": 54,
+    "score": 28
+  },
+  {
+    "gameid": 408,
+    "tid": 136,
+    "score": 13
+  },
+  {
+    "gameid": 409,
+    "tid": 133,
+    "score": 27
+  },
+  {
+    "gameid": 409,
+    "tid": 51,
+    "score": 12
+  },
+  {
+    "gameid": 410,
+    "tid": 135,
+    "score": 28
+  },
+  {
+    "gameid": 410,
+    "tid": 54,
+    "score": 14
+  },
+  {
+    "gameid": 411,
+    "tid": 134,
+    "score": 20
+  },
+  {
+    "gameid": 411,
+    "tid": 136,
+    "score": 12
+  },
+  {
+    "gameid": 412,
+    "tid": 51,
+    "score": 19
+  },
+  {
+    "gameid": 412,
+    "tid": 135,
+    "score": 27
+  },
+  {
+    "gameid": 413,
+    "tid": 133,
+    "score": 33
+  },
+  {
+    "gameid": 413,
+    "tid": 54,
+    "score": 9
+  },
+  {
+    "gameid": 414,
+    "tid": 134,
+    "score": 13
+  },
+  {
+    "gameid": 414,
+    "tid": 51,
+    "score": 31
+  },
+  {
+    "gameid": 415,
+    "tid": 54,
+    "score": 3
+  },
+  {
+    "gameid": 415,
+    "tid": 136,
+    "score": 4
+  },
+  {
+    "gameid": 416,
+    "tid": 51,
+    "score": 21
+  },
+  {
+    "gameid": 416,
+    "tid": 133,
+    "score": 20
+  },
+  {
+    "gameid": 417,
+    "tid": 136,
+    "score": 3
+  },
+  {
+    "gameid": 417,
+    "tid": 135,
+    "score": 9
+  },
+  {
+    "gameid": 418,
+    "tid": 51,
+    "score": 6
+  },
+  {
+    "gameid": 418,
+    "tid": 135,
+    "score": 9
+  },
+  {
+    "gameid": 419,
+    "tid": 129,
+    "score": 31
+  },
+  {
+    "gameid": 419,
+    "tid": 130,
+    "score": 9
+  },
+  {
+    "gameid": 420,
+    "tid": 37,
+    "score": 3
+  },
+  {
+    "gameid": 420,
+    "tid": 129,
+    "score": 20
+  },
+  {
+    "gameid": 421,
+    "tid": 130,
+    "score": 0
+  },
+  {
+    "gameid": 421,
+    "tid": 37,
+    "score": 14
+  },
+  {
+    "gameid": 422,
+    "tid": 37,
+    "score": 7
+  },
+  {
+    "gameid": 422,
+    "tid": 130,
+    "score": 0
+  },
+  {
+    "gameid": 423,
+    "tid": 129,
+    "score": 28
+  },
+  {
+    "gameid": 423,
+    "tid": 37,
+    "score": 6
+  },
+  {
+    "gameid": 424,
+    "tid": 39,
+    "score": 12
+  },
+  {
+    "gameid": 424,
+    "tid": 137,
+    "score": 0
+  },
+  {
+    "gameid": 425,
+    "tid": 138,
+    "score": 3
+  },
+  {
+    "gameid": 425,
+    "tid": 140,
+    "score": 3
+  },
+  {
+    "gameid": 426,
+    "tid": 39,
+    "score": 20
+  },
+  {
+    "gameid": 426,
+    "tid": 138,
+    "score": 0
+  },
+  {
+    "gameid": 427,
+    "tid": 137,
+    "score": 0
+  },
+  {
+    "gameid": 427,
+    "tid": 139,
+    "score": 40
+  },
+  {
+    "gameid": 428,
+    "tid": 39,
+    "score": 6
+  },
+  {
+    "gameid": 428,
+    "tid": 25,
+    "score": 14
+  },
+  {
+    "gameid": 429,
+    "tid": 138,
+    "score": 0
+  },
+  {
+    "gameid": 429,
+    "tid": 137,
+    "score": 6
+  },
+  {
+    "gameid": 430,
+    "tid": 137,
+    "score": 3
+  },
+  {
+    "gameid": 430,
+    "tid": 138,
+    "score": 6
+  },
+  {
+    "gameid": 431,
+    "tid": 39,
+    "score": 14
+  },
+  {
+    "gameid": 431,
+    "tid": 138,
+    "score": 0
+  },
+  {
+    "gameid": 432,
+    "tid": 25,
+    "score": 0
+  },
+  {
+    "gameid": 432,
+    "tid": 139,
+    "score": 36
+  },
+  {
+    "gameid": 433,
+    "tid": 25,
+    "score": 26
+  },
+  {
+    "gameid": 433,
+    "tid": 140,
+    "score": 0
+  },
+  {
+    "gameid": 434,
+    "tid": 140,
+    "score": 0
+  },
+  {
+    "gameid": 434,
+    "tid": 139,
+    "score": 42
+  },
+  {
+    "gameid": 435,
+    "tid": 25,
+    "score": 31
+  },
+  {
+    "gameid": 435,
+    "tid": 140,
+    "score": 0
+  },
+  {
+    "gameid": 436,
+    "tid": 139,
+    "score": 33
+  },
+  {
+    "gameid": 436,
+    "tid": 25,
+    "score": 8
+  },
+  {
+    "gameid": 437,
+    "tid": 20,
+    "score": 14
+  },
+  {
+    "gameid": 437,
+    "tid": 88,
+    "score": 6
+  },
+  {
+    "gameid": 438,
+    "tid": 141,
+    "score": 28
+  },
+  {
+    "gameid": 438,
+    "tid": 142,
+    "score": 0
+  },
+  {
+    "gameid": 439,
+    "tid": 20,
+    "score": 19
+  },
+  {
+    "gameid": 439,
+    "tid": 142,
+    "score": 6
+  },
+  {
+    "gameid": 440,
+    "tid": 88,
+    "score": 0
+  },
+  {
+    "gameid": 440,
+    "tid": 141,
+    "score": 20
+  },
+  {
+    "gameid": 441,
+    "tid": 142,
+    "score": 0
+  },
+  {
+    "gameid": 441,
+    "tid": 88,
+    "score": 13
+  },
+  {
+    "gameid": 442,
+    "tid": 20,
+    "score": 0
+  },
+  {
+    "gameid": 442,
+    "tid": 141,
+    "score": 13
+  },
+  {
+    "gameid": 443,
+    "tid": 20,
+    "score": 6
+  },
+  {
+    "gameid": 443,
+    "tid": 88,
+    "score": 0
+  },
+  {
+    "gameid": 444,
+    "tid": 141,
+    "score": 28
+  },
+  {
+    "gameid": 444,
+    "tid": 142,
+    "score": 0
+  },
+  {
+    "gameid": 445,
+    "tid": 141,
+    "score": 14
+  },
+  {
+    "gameid": 445,
+    "tid": 20,
+    "score": 6
+  },
+  {
+    "gameid": 446,
+    "tid": 46,
+    "score": 0
+  },
+  {
+    "gameid": 446,
+    "tid": 143,
+    "score": 33
+  },
+  {
+    "gameid": 447,
+    "tid": 147,
+    "score": 17
+  },
+  {
+    "gameid": 447,
+    "tid": 144,
+    "score": 7
+  },
+  {
+    "gameid": 448,
+    "tid": 146,
+    "score": 9
+  },
+  {
+    "gameid": 448,
+    "tid": 148,
+    "score": 0
+  },
+  {
+    "gameid": 449,
+    "tid": 145,
+    "score": 0
+  },
+  {
+    "gameid": 449,
+    "tid": 40,
+    "score": 6
+  },
+  {
+    "gameid": 450,
+    "tid": 83,
+    "score": 14
+  },
+  {
+    "gameid": 450,
+    "tid": 46,
+    "score": 6
+  },
+  {
+    "gameid": 451,
+    "tid": 143,
+    "score": 12
+  },
+  {
+    "gameid": 451,
+    "tid": 147,
+    "score": 0
+  },
+  {
+    "gameid": 452,
+    "tid": 40,
+    "score": 3
+  },
+  {
+    "gameid": 452,
+    "tid": 83,
+    "score": 6
+  },
+  {
+    "gameid": 453,
+    "tid": 148,
+    "score": 0
+  },
+  {
+    "gameid": 453,
+    "tid": 145,
+    "score": 15
+  },
+  {
+    "gameid": 454,
+    "tid": 146,
+    "score": 0
+  },
+  {
+    "gameid": 454,
+    "tid": 39,
+    "score": 9
+  },
+  {
+    "gameid": 455,
+    "tid": 144,
+    "score": 6
+  },
+  {
+    "gameid": 455,
+    "tid": 146,
+    "score": 0
+  },
+  {
+    "gameid": 456,
+    "tid": 39,
+    "score": 15
+  },
+  {
+    "gameid": 456,
+    "tid": 147,
+    "score": 0
+  },
+  {
+    "gameid": 457,
+    "tid": 148,
+    "score": 7
+  },
+  {
+    "gameid": 457,
+    "tid": 46,
+    "score": 6
+  },
+  {
+    "gameid": 458,
+    "tid": 40,
+    "score": 9
+  },
+  {
+    "gameid": 458,
+    "tid": 143,
+    "score": 18
+  },
+  {
+    "gameid": 459,
+    "tid": 145,
+    "score": 3
+  },
+  {
+    "gameid": 459,
+    "tid": 83,
+    "score": 10
+  },
+  {
+    "gameid": 460,
+    "tid": 39,
+    "score": 6
+  },
+  {
+    "gameid": 460,
+    "tid": 144,
+    "score": 6
+  },
+  {
+    "gameid": 461,
+    "tid": 147,
+    "score": 25
+  },
+  {
+    "gameid": 461,
+    "tid": 148,
+    "score": 0
+  },
+  {
+    "gameid": 462,
+    "tid": 40,
+    "score": 7
+  },
+  {
+    "gameid": 462,
+    "tid": 46,
+    "score": 0
+  },
+  {
+    "gameid": 463,
+    "tid": 144,
+    "score": 9
+  },
+  {
+    "gameid": 463,
+    "tid": 145,
+    "score": 6
+  },
+  {
+    "gameid": 464,
+    "tid": 39,
+    "score": 13
+  },
+  {
+    "gameid": 464,
+    "tid": 146,
+    "score": 12
+  },
+  {
+    "gameid": 465,
+    "tid": 143,
+    "score": 19
+  },
+  {
+    "gameid": 465,
+    "tid": 147,
+    "score": 0
+  },
+  {
+    "gameid": 466,
+    "tid": 40,
+    "score": 3
+  },
+  {
+    "gameid": 466,
+    "tid": 83,
+    "score": 0
+  },
+  {
+    "gameid": 467,
+    "tid": 143,
+    "score": 13
+  },
+  {
+    "gameid": 467,
+    "tid": 144,
+    "score": 6
+  },
+  {
+    "gameid": 468,
+    "tid": 39,
+    "score": 15
+  },
+  {
+    "gameid": 468,
+    "tid": 40,
+    "score": 0
+  },
+  {
+    "gameid": 469,
+    "tid": 143,
+    "score": 19
+  },
+  {
+    "gameid": 469,
+    "tid": 39,
+    "score": 3
+  },
+  {
+    "gameid": 470,
+    "tid": 89,
+    "score": 22
+  },
+  {
+    "gameid": 470,
+    "tid": 26,
+    "score": 0
+  },
+  {
+    "gameid": 471,
+    "tid": 150,
+    "score": 3
+  },
+  {
+    "gameid": 471,
+    "tid": 149,
+    "score": 13
+  },
+  {
+    "gameid": 472,
+    "tid": 152,
+    "score": 3
+  },
+  {
+    "gameid": 472,
+    "tid": 151,
+    "score": 17
+  },
+  {
+    "gameid": 473,
+    "tid": 90,
+    "score": 0
+  },
+  {
+    "gameid": 473,
+    "tid": 25,
+    "score": 26
+  },
+  {
+    "gameid": 474,
+    "tid": 26,
+    "score": 6
+  },
+  {
+    "gameid": 474,
+    "tid": 150,
+    "score": 12
+  },
+  {
+    "gameid": 475,
+    "tid": 89,
+    "score": 0
+  },
+  {
+    "gameid": 475,
+    "tid": 149,
+    "score": 9
+  },
+  {
+    "gameid": 476,
+    "tid": 151,
+    "score": 20
+  },
+  {
+    "gameid": 476,
+    "tid": 90,
+    "score": 12
+  },
+  {
+    "gameid": 477,
+    "tid": 152,
+    "score": 6
+  },
+  {
+    "gameid": 477,
+    "tid": 25,
+    "score": 25
+  },
+  {
+    "gameid": 478,
+    "tid": 149,
+    "score": 13
+  },
+  {
+    "gameid": 478,
+    "tid": 26,
+    "score": 12
+  },
+  {
+    "gameid": 479,
+    "tid": 89,
+    "score": 13
+  },
+  {
+    "gameid": 479,
+    "tid": 150,
+    "score": 0
+  },
+  {
+    "gameid": 480,
+    "tid": 25,
+    "score": 12
+  },
+  {
+    "gameid": 480,
+    "tid": 151,
+    "score": 15
+  },
+  {
+    "gameid": 481,
+    "tid": 152,
+    "score": 0
+  },
+  {
+    "gameid": 481,
+    "tid": 90,
+    "score": 17
+  },
+  {
+    "gameid": 482,
+    "tid": 151,
+    "score": 7
+  },
+  {
+    "gameid": 482,
+    "tid": 152,
+    "score": 3
+  },
+  {
+    "gameid": 483,
+    "tid": 89,
+    "score": 16
+  },
+  {
+    "gameid": 483,
+    "tid": 90,
+    "score": 0
+  },
+  {
+    "gameid": 484,
+    "tid": 25,
+    "score": 0
+  },
+  {
+    "gameid": 484,
+    "tid": 150,
+    "score": 22
+  },
+  {
+    "gameid": 485,
+    "tid": 149,
+    "score": 18
+  },
+  {
+    "gameid": 485,
+    "tid": 26,
+    "score": 3
+  },
+  {
+    "gameid": 486,
+    "tid": 151,
+    "score": 0
+  },
+  {
+    "gameid": 486,
+    "tid": 89,
+    "score": 28
+  },
+  {
+    "gameid": 487,
+    "tid": 150,
+    "score": 15
+  },
+  {
+    "gameid": 487,
+    "tid": 149,
+    "score": 12
+  },
+  {
+    "gameid": 488,
+    "tid": 89,
+    "score": 14
+  },
+  {
+    "gameid": 488,
+    "tid": 150,
+    "score": 6
+  },
+  {
+    "gameid": 489,
+    "tid": 154,
+    "score": 6
+  },
+  {
+    "gameid": 489,
+    "tid": 153,
+    "score": 8
+  },
+  {
+    "gameid": 490,
+    "tid": 31,
+    "score": 12
+  },
+  {
+    "gameid": 490,
+    "tid": 153,
+    "score": 12
+  },
+  {
+    "gameid": 491,
+    "tid": 98,
+    "score": 21
+  },
+  {
+    "gameid": 491,
+    "tid": 154,
+    "score": 14
+  },
+  {
+    "gameid": 492,
+    "tid": 153,
+    "score": 0
+  },
+  {
+    "gameid": 492,
+    "tid": 98,
+    "score": 0
+  },
+  {
+    "gameid": 493,
+    "tid": 31,
+    "score": 0
+  },
+  {
+    "gameid": 493,
+    "tid": 154,
+    "score": 6
+  },
+  {
+    "gameid": 494,
+    "tid": 31,
+    "score": 7
+  },
+  {
+    "gameid": 494,
+    "tid": 98,
+    "score": 24
+  },
+  {
+    "gameid": 495,
+    "tid": 33,
+    "score": 6
+  },
+  {
+    "gameid": 495,
+    "tid": 32,
+    "score": 6
+  },
+  {
+    "gameid": 496,
+    "tid": 37,
+    "score": 21
+  },
+  {
+    "gameid": 496,
+    "tid": 157,
+    "score": 13
+  },
+  {
+    "gameid": 497,
+    "tid": 97,
+    "score": 8
+  },
+  {
+    "gameid": 497,
+    "tid": 31,
+    "score": 29
+  },
+  {
+    "gameid": 498,
+    "tid": 33,
+    "score": 25
+  },
+  {
+    "gameid": 498,
+    "tid": 97,
+    "score": 6
+  },
+  {
+    "gameid": 499,
+    "tid": 32,
+    "score": 20
+  },
+  {
+    "gameid": 499,
+    "tid": 37,
+    "score": 14
+  },
+  {
+    "gameid": 500,
+    "tid": 32,
+    "score": 0
+  },
+  {
+    "gameid": 500,
+    "tid": 155,
+    "score": 21
+  },
+  {
+    "gameid": 501,
+    "tid": 157,
+    "score": 9
+  },
+  {
+    "gameid": 501,
+    "tid": 33,
+    "score": 8
+  },
+  {
+    "gameid": 502,
+    "tid": 155,
+    "score": 26
+  },
+  {
+    "gameid": 502,
+    "tid": 156,
+    "score": 9
+  },
+  {
+    "gameid": 503,
+    "tid": 97,
+    "score": 15
+  },
+  {
+    "gameid": 503,
+    "tid": 157,
+    "score": 17
+  },
+  {
+    "gameid": 504,
+    "tid": 37,
+    "score": 3
+  },
+  {
+    "gameid": 504,
+    "tid": 155,
+    "score": 16
+  },
+  {
+    "gameid": 505,
+    "tid": 32,
+    "score": 12
+  },
+  {
+    "gameid": 505,
+    "tid": 156,
+    "score": 21
+  },
+  {
+    "gameid": 506,
+    "tid": 156,
+    "score": 12
+  },
+  {
+    "gameid": 506,
+    "tid": 37,
+    "score": 14
+  },
+  {
+    "gameid": 507,
+    "tid": 32,
+    "score": 13
+  },
+  {
+    "gameid": 507,
+    "tid": 97,
+    "score": 8
+  },
+  {
+    "gameid": 508,
+    "tid": 31,
+    "score": 14
+  },
+  {
+    "gameid": 508,
+    "tid": 156,
+    "score": 11
+  },
+  {
+    "gameid": 509,
+    "tid": 33,
+    "score": 0
+  },
+  {
+    "gameid": 509,
+    "tid": 154,
+    "score": 15
+  },
+  {
+    "gameid": 510,
+    "tid": 153,
+    "score": 6
+  },
+  {
+    "gameid": 510,
+    "tid": 37,
+    "score": 9
+  },
+  {
+    "gameid": 511,
+    "tid": 155,
+    "score": 29
+  },
+  {
+    "gameid": 511,
+    "tid": 32,
+    "score": 0
+  },
+  {
+    "gameid": 512,
+    "tid": 98,
+    "score": 22
+  },
+  {
+    "gameid": 512,
+    "tid": 31,
+    "score": 0
+  },
+  {
+    "gameid": 513,
+    "tid": 157,
+    "score": 0
+  },
+  {
+    "gameid": 513,
+    "tid": 154,
+    "score": 29
+  },
+  {
+    "gameid": 514,
+    "tid": 155,
+    "score": 30
+  },
+  {
+    "gameid": 514,
+    "tid": 37,
+    "score": 9
+  },
+  {
+    "gameid": 515,
+    "tid": 98,
+    "score": 12
+  },
+  {
+    "gameid": 515,
+    "tid": 154,
+    "score": 3
+  },
+  {
+    "gameid": 516,
+    "tid": 155,
+    "score": 7
+  },
+  {
+    "gameid": 516,
+    "tid": 98,
+    "score": 17
+  },
+  {
+    "gameid": 517,
+    "tid": 68,
+    "score": 0
+  },
+  {
+    "gameid": 517,
+    "tid": 75,
+    "score": 6
+  },
+  {
+    "gameid": 518,
+    "tid": 160,
+    "score": 0
+  },
+  {
+    "gameid": 518,
+    "tid": 73,
+    "score": 18
+  },
+  {
+    "gameid": 519,
+    "tid": 102,
+    "score": 8
+  },
+  {
+    "gameid": 519,
+    "tid": 76,
+    "score": 9
+  },
+  {
+    "gameid": 520,
+    "tid": 75,
+    "score": 6
+  },
+  {
+    "gameid": 520,
+    "tid": 73,
+    "score": 13
+  },
+  {
+    "gameid": 521,
+    "tid": 160,
+    "score": 15
+  },
+  {
+    "gameid": 521,
+    "tid": 75,
+    "score": 18
+  },
+  {
+    "gameid": 522,
+    "tid": 158,
+    "score": 10
+  },
+  {
+    "gameid": 522,
+    "tid": 76,
+    "score": 0
+  },
+  {
+    "gameid": 523,
+    "tid": 73,
+    "score": 24
+  },
+  {
+    "gameid": 523,
+    "tid": 102,
+    "score": 12
+  },
+  {
+    "gameid": 524,
+    "tid": 76,
+    "score": 6
+  },
+  {
+    "gameid": 524,
+    "tid": 159,
+    "score": 6
+  },
+  {
+    "gameid": 525,
+    "tid": 158,
+    "score": 18
+  },
+  {
+    "gameid": 525,
+    "tid": 68,
+    "score": 3
+  },
+  {
+    "gameid": 526,
+    "tid": 70,
+    "score": 44
+  },
+  {
+    "gameid": 526,
+    "tid": 160,
+    "score": 0
+  },
+  {
+    "gameid": 527,
+    "tid": 159,
+    "score": 12
+  },
+  {
+    "gameid": 527,
+    "tid": 158,
+    "score": 13
+  },
+  {
+    "gameid": 528,
+    "tid": 65,
+    "score": 6
+  },
+  {
+    "gameid": 528,
+    "tid": 102,
+    "score": 6
+  },
+  {
+    "gameid": 529,
+    "tid": 159,
+    "score": 12
+  },
+  {
+    "gameid": 529,
+    "tid": 65,
+    "score": 16
+  },
+  {
+    "gameid": 530,
+    "tid": 68,
+    "score": 8
+  },
+  {
+    "gameid": 530,
+    "tid": 70,
+    "score": 20
+  },
+  {
+    "gameid": 531,
+    "tid": 65,
+    "score": 16
+  },
+  {
+    "gameid": 531,
+    "tid": 70,
+    "score": 18
+  },
+  {
+    "gameid": 532,
+    "tid": 102,
+    "score": 27
+  },
+  {
+    "gameid": 532,
+    "tid": 160,
+    "score": 6
+  },
+  {
+    "gameid": 533,
+    "tid": 159,
+    "score": 13
+  },
+  {
+    "gameid": 533,
+    "tid": 68,
+    "score": 7
+  },
+  {
+    "gameid": 534,
+    "tid": 75,
+    "score": 6
+  },
+  {
+    "gameid": 534,
+    "tid": 65,
+    "score": 23
+  },
+  {
+    "gameid": 535,
+    "tid": 158,
+    "score": 18
+  },
+  {
+    "gameid": 535,
+    "tid": 76,
+    "score": 6
+  },
+  {
+    "gameid": 536,
+    "tid": 70,
+    "score": 3
+  },
+  {
+    "gameid": 536,
+    "tid": 102,
+    "score": 22
+  },
+  {
+    "gameid": 537,
+    "tid": 159,
+    "score": 12
+  },
+  {
+    "gameid": 537,
+    "tid": 73,
+    "score": 16
+  },
+  {
+    "gameid": 538,
+    "tid": 102,
+    "score": 18
+  },
+  {
+    "gameid": 538,
+    "tid": 65,
+    "score": 31
+  },
+  {
+    "gameid": 539,
+    "tid": 158,
+    "score": 0
+  },
+  {
+    "gameid": 539,
+    "tid": 73,
+    "score": 17
+  },
+  {
+    "gameid": 540,
+    "tid": 65,
+    "score": 19
+  },
+  {
+    "gameid": 540,
+    "tid": 73,
+    "score": 0
+  },
+  {
+    "gameid": 541,
+    "tid": 167,
+    "score": 0
+  },
+  {
+    "gameid": 541,
+    "tid": 166,
+    "score": 20
+  },
+  {
+    "gameid": 542,
+    "tid": 165,
+    "score": 6
+  },
+  {
+    "gameid": 542,
+    "tid": 64,
+    "score": 9
+  },
+  {
+    "gameid": 543,
+    "tid": 64,
+    "score": 15
+  },
+  {
+    "gameid": 543,
+    "tid": 167,
+    "score": 12
+  },
+  {
+    "gameid": 544,
+    "tid": 166,
+    "score": 0
+  },
+  {
+    "gameid": 544,
+    "tid": 165,
+    "score": 20
+  },
+  {
+    "gameid": 545,
+    "tid": 162,
+    "score": 9
+  },
+  {
+    "gameid": 545,
+    "tid": 58,
+    "score": 9
+  },
+  {
+    "gameid": 546,
+    "tid": 161,
+    "score": 6
+  },
+  {
+    "gameid": 546,
+    "tid": 51,
+    "score": 30
+  },
+  {
+    "gameid": 547,
+    "tid": 167,
+    "score": 12
+  },
+  {
+    "gameid": 547,
+    "tid": 165,
+    "score": 16
+  },
+  {
+    "gameid": 548,
+    "tid": 64,
+    "score": 15
+  },
+  {
+    "gameid": 548,
+    "tid": 166,
+    "score": 6
+  },
+  {
+    "gameid": 549,
+    "tid": 51,
+    "score": 20
+  },
+  {
+    "gameid": 549,
+    "tid": 162,
+    "score": 6
+  },
+  {
+    "gameid": 550,
+    "tid": 58,
+    "score": 18
+  },
+  {
+    "gameid": 550,
+    "tid": 161,
+    "score": 15
+  },
+  {
+    "gameid": 551,
+    "tid": 162,
+    "score": 6
+  },
+  {
+    "gameid": 551,
+    "tid": 161,
+    "score": 12
+  },
+  {
+    "gameid": 552,
+    "tid": 51,
+    "score": 22
+  },
+  {
+    "gameid": 552,
+    "tid": 58,
+    "score": 18
+  },
+  {
+    "gameid": 553,
+    "tid": 164,
+    "score": 11
+  },
+  {
+    "gameid": 553,
+    "tid": 127,
+    "score": 14
+  },
+  {
+    "gameid": 554,
+    "tid": 163,
+    "score": 12
+  },
+  {
+    "gameid": 554,
+    "tid": 54,
+    "score": 7
+  },
+  {
+    "gameid": 555,
+    "tid": 54,
+    "score": 13
+  },
+  {
+    "gameid": 555,
+    "tid": 164,
+    "score": 18
+  },
+  {
+    "gameid": 556,
+    "tid": 127,
+    "score": 14
+  },
+  {
+    "gameid": 556,
+    "tid": 163,
+    "score": 14
+  },
+  {
+    "gameid": 557,
+    "tid": 168,
+    "score": 22
+  },
+  {
+    "gameid": 557,
+    "tid": 104,
+    "score": 19
+  },
+  {
+    "gameid": 558,
+    "tid": 55,
+    "score": 26
+  },
+  {
+    "gameid": 558,
+    "tid": 169,
+    "score": 13
+  },
+  {
+    "gameid": 559,
+    "tid": 164,
+    "score": 12
+  },
+  {
+    "gameid": 559,
+    "tid": 163,
+    "score": 13
+  },
+  {
+    "gameid": 560,
+    "tid": 54,
+    "score": 14
+  },
+  {
+    "gameid": 560,
+    "tid": 127,
+    "score": 6
+  },
+  {
+    "gameid": 561,
+    "tid": 168,
+    "score": 18
+  },
+  {
+    "gameid": 561,
+    "tid": 55,
+    "score": 0
+  },
+  {
+    "gameid": 562,
+    "tid": 169,
+    "score": 6
+  },
+  {
+    "gameid": 562,
+    "tid": 104,
+    "score": 21
+  },
+  {
+    "gameid": 563,
+    "tid": 169,
+    "score": 7
+  },
+  {
+    "gameid": 563,
+    "tid": 168,
+    "score": 18
+  },
+  {
+    "gameid": 564,
+    "tid": 104,
+    "score": 21
+  },
+  {
+    "gameid": 564,
+    "tid": 55,
+    "score": 3
+  },
+  {
+    "gameid": 565,
+    "tid": 51,
+    "score": 13
+  },
+  {
+    "gameid": 565,
+    "tid": 167,
+    "score": 6
+  },
+  {
+    "gameid": 566,
+    "tid": 127,
+    "score": 19
+  },
+  {
+    "gameid": 566,
+    "tid": 164,
+    "score": 6
+  },
+  {
+    "gameid": 567,
+    "tid": 163,
+    "score": 13
+  },
+  {
+    "gameid": 567,
+    "tid": 54,
+    "score": 19
+  },
+  {
+    "gameid": 568,
+    "tid": 104,
+    "score": 11
+  },
+  {
+    "gameid": 568,
+    "tid": 166,
+    "score": 18
+  },
+  {
+    "gameid": 569,
+    "tid": 168,
+    "score": 32
+  },
+  {
+    "gameid": 569,
+    "tid": 169,
+    "score": 0
+  },
+  {
+    "gameid": 570,
+    "tid": 58,
+    "score": 12
+  },
+  {
+    "gameid": 570,
+    "tid": 161,
+    "score": 16
+  },
+  {
+    "gameid": 571,
+    "tid": 64,
+    "score": 0
+  },
+  {
+    "gameid": 571,
+    "tid": 162,
+    "score": 16
+  },
+  {
+    "gameid": 572,
+    "tid": 165,
+    "score": 12
+  },
+  {
+    "gameid": 572,
+    "tid": 55,
+    "score": 6
+  },
+  {
+    "gameid": 573,
+    "tid": 51,
+    "score": 22
+  },
+  {
+    "gameid": 573,
+    "tid": 127,
+    "score": 14
+  },
+  {
+    "gameid": 574,
+    "tid": 54,
+    "score": 13
+  },
+  {
+    "gameid": 574,
+    "tid": 166,
+    "score": 19
+  },
+  {
+    "gameid": 575,
+    "tid": 168,
+    "score": 30
+  },
+  {
+    "gameid": 575,
+    "tid": 161,
+    "score": 0
+  },
+  {
+    "gameid": 576,
+    "tid": 162,
+    "score": 13
+  },
+  {
+    "gameid": 576,
+    "tid": 165,
+    "score": 12
+  },
+  {
+    "gameid": 577,
+    "tid": 51,
+    "score": 28
+  },
+  {
+    "gameid": 577,
+    "tid": 166,
+    "score": 20
+  },
+  {
+    "gameid": 578,
+    "tid": 168,
+    "score": 12
+  },
+  {
+    "gameid": 578,
+    "tid": 162,
+    "score": 15
+  },
+  {
+    "gameid": 579,
+    "tid": 51,
+    "score": 20
+  },
+  {
+    "gameid": 579,
+    "tid": 162,
+    "score": 13
+  },
+  {
+    "gameid": 580,
+    "tid": 172,
+    "score": 6
+  },
+  {
+    "gameid": 580,
+    "tid": 173,
+    "score": 6
+  },
+  {
+    "gameid": 581,
+    "tid": 171,
+    "score": 26
+  },
+  {
+    "gameid": 581,
+    "tid": 172,
+    "score": 6
+  },
+  {
+    "gameid": 582,
+    "tid": 173,
+    "score": 0
+  },
+  {
+    "gameid": 582,
+    "tid": 170,
+    "score": 28
+  },
+  {
+    "gameid": 583,
+    "tid": 171,
+    "score": 18
+  },
+  {
+    "gameid": 583,
+    "tid": 173,
+    "score": 0
+  },
+  {
+    "gameid": 584,
+    "tid": 170,
+    "score": 37
+  },
+  {
+    "gameid": 584,
+    "tid": 172,
+    "score": 6
+  },
+  {
+    "gameid": 585,
+    "tid": 171,
+    "score": 0
+  },
+  {
+    "gameid": 585,
+    "tid": 170,
+    "score": 26
+  },
+  {
+    "gameid": 586,
+    "tid": 170,
+    "score": 26
+  },
+  {
+    "gameid": 586,
+    "tid": 173,
+    "score": 6
+  },
+  {
+    "gameid": 587,
+    "tid": 171,
+    "score": 18
+  },
+  {
+    "gameid": 587,
+    "tid": 172,
+    "score": 20
+  },
+  {
+    "gameid": 588,
+    "tid": 170,
+    "score": 34
+  },
+  {
+    "gameid": 588,
+    "tid": 172,
+    "score": 0
+  }
+]
