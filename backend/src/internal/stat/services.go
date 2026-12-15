@@ -8,7 +8,7 @@ type StatService interface {
 	getStatsByTeamId(gameId int64) ([]Stat, error)
 	getAvgScoresByTournamentId(id int64) ([]AvgScore, error)
 	getScoreByTeamIdAndTournamentId(tid int64, tourid int64) ([]Score, error)
-	getWinLossByTeamIdInTournamentId(tid int64, tourid int64) (WinLoss, error)
+	getStandingByTeamIdInTournamentId(tid int64, tourid int64) (Standing, error)
 }
 
 type Service struct {
@@ -37,7 +37,7 @@ func (s *Service) getScoreByTeamIdAndTournamentId(tid int64, tourid int64) ([]Sc
 	return s.repo.getScoreByTeamIdAndTournamentId(tid, tourid)
 }
 
-func (s *Service) getWinLossByTeamIdInTournamentId(tid int64, tourid int64) (WinLoss, error) {
+func (s *Service) getStandingByTeamIdInTournamentId(tid int64, tourid int64) (Standing, error) {
 	wins, err := s.repo.getNumberOfWinsByTeamIdInTournamentId(tid, tourid)
 	if err != nil {
 		fmt.Println("Error in service layer")
@@ -46,8 +46,8 @@ func (s *Service) getWinLossByTeamIdInTournamentId(tid int64, tourid int64) (Win
 	if err != nil {
 		fmt.Println("Error in service layer")
 	}
-	return WinLoss{
-		wins: wins,
-		losses: numGame - wins,
+	return Standing{
+		Wins: wins,
+		Losses: numGame - wins,
 	}, err
 }
