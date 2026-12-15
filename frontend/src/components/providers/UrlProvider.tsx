@@ -11,7 +11,8 @@ const UrlProvider = ({children} : UrlProviderType) => {
         tournamentURL: api_url + "/tournament",
         allTournamentsURL: api_url + "/tournament/all",
         teamURL: api_url + "/team",
-        gameURL: api_url + "/game"
+        gameURL: api_url + "/game",
+        statURL: api_url + "/stat"
     }
 
     return (
