@@ -14,10 +14,10 @@ const StandingInfor = ({tid, tourid}: StandingInforType) => {
     const standing = useStanding(tid, tourid);
     
     return (
-        <div>
-            <p>{standing && standing.wins}</p>
+        <div className="font-bold flex gap-1 text-2xl">
+            <p>{standing && `(${standing.wins}`}</p>
             <p>-</p>
-            <p>{standing && standing.losses}</p>
+            <p>{standing && `${standing.losses})`}</p>
         </div>
     );
 };
