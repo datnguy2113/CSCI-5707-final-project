@@ -1,0 +1,5882 @@
+[
+  {
+    "gameid": 1,
+    "field": 1,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 6,
+    "away_team_id": 13
+  },
+  {
+    "gameid": 2,
+    "field": 2,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 7,
+    "away_team_id": 12
+  },
+  {
+    "gameid": 3,
+    "field": 3,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 8,
+    "away_team_id": 11
+  },
+  {
+    "gameid": 4,
+    "field": 4,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 9,
+    "away_team_id": 10
+  },
+  {
+    "gameid": 5,
+    "field": 1,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 6,
+    "away_team_id": 12
+  },
+  {
+    "gameid": 6,
+    "field": 2,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 13,
+    "away_team_id": 11
+  },
+  {
+    "gameid": 7,
+    "field": 3,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 7,
+    "away_team_id": 10
+  },
+  {
+    "gameid": 8,
+    "field": 4,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 8,
+    "away_team_id": 9
+  },
+  {
+    "gameid": 9,
+    "field": 1,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 2,
+    "away_team_id": 5
+  },
+  {
+    "gameid": 10,
+    "field": 2,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 3,
+    "away_team_id": 4
+  },
+  {
+    "gameid": 11,
+    "field": 3,
+    "referee": null,
+    "divid": 3,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 14,
+    "away_team_id": 15
+  },
+  {
+    "gameid": 12,
+    "field": 4,
+    "referee": null,
+    "divid": 4,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 17,
+    "away_team_id": 18
+  },
+  {
+    "gameid": 13,
+    "field": 1,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 1,
+    "away_team_id": 5
+  },
+  {
+    "gameid": 14,
+    "field": 2,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 2,
+    "away_team_id": 3
+  },
+  {
+    "gameid": 15,
+    "field": 3,
+    "referee": null,
+    "divid": 3,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 14,
+    "away_team_id": 16
+  },
+  {
+    "gameid": 16,
+    "field": 4,
+    "referee": null,
+    "divid": 4,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 17,
+    "away_team_id": 19
+  },
+  {
+    "gameid": 17,
+    "field": 1,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 1,
+    "away_team_id": 4
+  },
+  {
+    "gameid": 18,
+    "field": 2,
+    "referee": null,
+    "divid": 3,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 15,
+    "away_team_id": 16
+  },
+  {
+    "gameid": 19,
+    "field": 3,
+    "referee": null,
+    "divid": 4,
+    "date": "2026-08-29",
+    "tourid": 1,
+    "home_team_id": 18,
+    "away_team_id": 19
+  },
+  {
+    "gameid": 20,
+    "field": 1,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 6,
+    "away_team_id": 11
+  },
+  {
+    "gameid": 21,
+    "field": 2,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 12,
+    "away_team_id": 10
+  },
+  {
+    "gameid": 22,
+    "field": 3,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 13,
+    "away_team_id": 9
+  },
+  {
+    "gameid": 23,
+    "field": 4,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 7,
+    "away_team_id": 8
+  },
+  {
+    "gameid": 24,
+    "field": 1,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 6,
+    "away_team_id": 10
+  },
+  {
+    "gameid": 25,
+    "field": 2,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 11,
+    "away_team_id": 9
+  },
+  {
+    "gameid": 26,
+    "field": 3,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 12,
+    "away_team_id": 8
+  },
+  {
+    "gameid": 27,
+    "field": 4,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 13,
+    "away_team_id": 7
+  },
+  {
+    "gameid": 28,
+    "field": 1,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 4,
+    "away_team_id": 5
+  },
+  {
+    "gameid": 29,
+    "field": 2,
+    "referee": null,
+    "divid": 3,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 14,
+    "away_team_id": 16
+  },
+  {
+    "gameid": 30,
+    "field": 3,
+    "referee": null,
+    "divid": 4,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 17,
+    "away_team_id": 19
+  },
+  {
+    "gameid": 31,
+    "field": 1,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 5,
+    "away_team_id": 3
+  },
+  {
+    "gameid": 32,
+    "field": 2,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 1,
+    "away_team_id": 2
+  },
+  {
+    "gameid": 33,
+    "field": 3,
+    "referee": null,
+    "divid": 3,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 14,
+    "away_team_id": 15
+  },
+  {
+    "gameid": 34,
+    "field": 4,
+    "referee": null,
+    "divid": 4,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 17,
+    "away_team_id": 18
+  },
+  {
+    "gameid": 35,
+    "field": 1,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 4,
+    "away_team_id": 2
+  },
+  {
+    "gameid": 36,
+    "field": 2,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 1,
+    "away_team_id": 3
+  },
+  {
+    "gameid": 37,
+    "field": 3,
+    "referee": null,
+    "divid": 3,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 15,
+    "away_team_id": 16
+  },
+  {
+    "gameid": 38,
+    "field": 4,
+    "referee": null,
+    "divid": 4,
+    "date": "2026-09-12",
+    "tourid": 1,
+    "home_team_id": 18,
+    "away_team_id": 19
+  },
+  {
+    "gameid": 39,
+    "field": 1,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 6,
+    "away_team_id": 9
+  },
+  {
+    "gameid": 40,
+    "field": 2,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 10,
+    "away_team_id": 8
+  },
+  {
+    "gameid": 41,
+    "field": 3,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 11,
+    "away_team_id": 7
+  },
+  {
+    "gameid": 42,
+    "field": 4,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 12,
+    "away_team_id": 13
+  },
+  {
+    "gameid": 43,
+    "field": 1,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 6,
+    "away_team_id": 7
+  },
+  {
+    "gameid": 44,
+    "field": 2,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 8,
+    "away_team_id": 13
+  },
+  {
+    "gameid": 45,
+    "field": 3,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 9,
+    "away_team_id": 12
+  },
+  {
+    "gameid": 46,
+    "field": 4,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 10,
+    "away_team_id": 11
+  },
+  {
+    "gameid": 47,
+    "field": 1,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 6,
+    "away_team_id": 8
+  },
+  {
+    "gameid": 48,
+    "field": 2,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 9,
+    "away_team_id": 7
+  },
+  {
+    "gameid": 49,
+    "field": 3,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 10,
+    "away_team_id": 13
+  },
+  {
+    "gameid": 50,
+    "field": 4,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 11,
+    "away_team_id": 12
+  },
+  {
+    "gameid": 51,
+    "field": 1,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 3,
+    "away_team_id": 4
+  },
+  {
+    "gameid": 52,
+    "field": 2,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 1,
+    "away_team_id": 2
+  },
+  {
+    "gameid": 53,
+    "field": 1,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 2,
+    "away_team_id": 5
+  },
+  {
+    "gameid": 54,
+    "field": 2,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 1,
+    "away_team_id": 3
+  },
+  {
+    "gameid": 55,
+    "field": 3,
+    "referee": null,
+    "divid": 3,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 14,
+    "away_team_id": 16
+  },
+  {
+    "gameid": 56,
+    "field": 4,
+    "referee": null,
+    "divid": 4,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 17,
+    "away_team_id": 19
+  },
+  {
+    "gameid": 57,
+    "field": 1,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 1,
+    "away_team_id": 4
+  },
+  {
+    "gameid": 58,
+    "field": 2,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 5,
+    "away_team_id": 3
+  },
+  {
+    "gameid": 59,
+    "field": 3,
+    "referee": null,
+    "divid": 3,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 14,
+    "away_team_id": 15
+  },
+  {
+    "gameid": 60,
+    "field": 4,
+    "referee": null,
+    "divid": 4,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 17,
+    "away_team_id": 18
+  },
+  {
+    "gameid": 61,
+    "field": 1,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 1,
+    "away_team_id": 5
+  },
+  {
+    "gameid": 62,
+    "field": 2,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 4,
+    "away_team_id": 2
+  },
+  {
+    "gameid": 63,
+    "field": 3,
+    "referee": null,
+    "divid": 3,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 15,
+    "away_team_id": 16
+  },
+  {
+    "gameid": 64,
+    "field": 4,
+    "referee": null,
+    "divid": 4,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 18,
+    "away_team_id": 19
+  },
+  {
+    "gameid": 65,
+    "field": 1,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 4,
+    "away_team_id": 5
+  },
+  {
+    "gameid": 66,
+    "field": 2,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-09-26",
+    "tourid": 1,
+    "home_team_id": 2,
+    "away_team_id": 3
+  },
+  {
+    "gameid": 67,
+    "field": null,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-10-03",
+    "tourid": 1,
+    "home_team_id": 7,
+    "away_team_id": 8
+  },
+  {
+    "gameid": 68,
+    "field": null,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-10-03",
+    "tourid": 1,
+    "home_team_id": 9,
+    "away_team_id": 10
+  },
+  {
+    "gameid": 69,
+    "field": null,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-10-03",
+    "tourid": 1,
+    "home_team_id": 11,
+    "away_team_id": 12
+  },
+  {
+    "gameid": 70,
+    "field": null,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-10-03",
+    "tourid": 1,
+    "home_team_id": 13,
+    "away_team_id": 6
+  },
+  {
+    "gameid": 71,
+    "field": null,
+    "referee": null,
+    "divid": 4,
+    "date": "2026-10-03",
+    "tourid": 1,
+    "home_team_id": 17,
+    "away_team_id": 19
+  },
+  {
+    "gameid": 72,
+    "field": null,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-10-03",
+    "tourid": 1,
+    "home_team_id": 13,
+    "away_team_id": 7
+  },
+  {
+    "gameid": 73,
+    "field": null,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-10-03",
+    "tourid": 1,
+    "home_team_id": 11,
+    "away_team_id": 9
+  },
+  {
+    "gameid": 74,
+    "field": null,
+    "referee": null,
+    "divid": 4,
+    "date": "2026-10-03",
+    "tourid": 1,
+    "home_team_id": 18,
+    "away_team_id": 17
+  },
+  {
+    "gameid": 75,
+    "field": null,
+    "referee": null,
+    "divid": 3,
+    "date": "2026-10-03",
+    "tourid": 1,
+    "home_team_id": 14,
+    "away_team_id": 15
+  },
+  {
+    "gameid": 76,
+    "field": null,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-10-03",
+    "tourid": 1,
+    "home_team_id": 1,
+    "away_team_id": 3
+  },
+  {
+    "gameid": 77,
+    "field": null,
+    "referee": null,
+    "divid": 2,
+    "date": "2026-10-03",
+    "tourid": 1,
+    "home_team_id": 13,
+    "away_team_id": 9
+  },
+  {
+    "gameid": 78,
+    "field": null,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-10-03",
+    "tourid": 1,
+    "home_team_id": 4,
+    "away_team_id": 5
+  },
+  {
+    "gameid": 79,
+    "field": null,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-10-03",
+    "tourid": 1,
+    "home_team_id": 2,
+    "away_team_id": 1
+  },
+  {
+    "gameid": 80,
+    "field": null,
+    "referee": null,
+    "divid": 3,
+    "date": "2026-10-03",
+    "tourid": 1,
+    "home_team_id": 16,
+    "away_team_id": 14
+  },
+  {
+    "gameid": 81,
+    "field": null,
+    "referee": null,
+    "divid": 1,
+    "date": "2026-10-03",
+    "tourid": 1,
+    "home_team_id": 2,
+    "away_team_id": 5
+  },
+  {
+    "gameid": 82,
+    "field": 172,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 22,
+    "away_team_id": 21
+  },
+  {
+    "gameid": 83,
+    "field": 171,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 20,
+    "away_team_id": 22
+  },
+  {
+    "gameid": 84,
+    "field": 172,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 21,
+    "away_team_id": 20
+  },
+  {
+    "gameid": 85,
+    "field": 171,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 21,
+    "away_team_id": 22
+  },
+  {
+    "gameid": 86,
+    "field": 172,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 20,
+    "away_team_id": 21
+  },
+  {
+    "gameid": 87,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 27,
+    "away_team_id": 25
+  },
+  {
+    "gameid": 88,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 24,
+    "away_team_id": 23
+  },
+  {
+    "gameid": 89,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 28,
+    "away_team_id": 26
+  },
+  {
+    "gameid": 90,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 25,
+    "away_team_id": 24
+  },
+  {
+    "gameid": 91,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 27,
+    "away_team_id": 28
+  },
+  {
+    "gameid": 92,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 23,
+    "away_team_id": 26
+  },
+  {
+    "gameid": 93,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 28,
+    "away_team_id": 25
+  },
+  {
+    "gameid": 94,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 26,
+    "away_team_id": 24
+  },
+  {
+    "gameid": 95,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 23,
+    "away_team_id": 27
+  },
+  {
+    "gameid": 96,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 26,
+    "away_team_id": 27
+  },
+  {
+    "gameid": 97,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 25,
+    "away_team_id": 28
+  },
+  {
+    "gameid": 98,
+    "field": 3,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 26,
+    "away_team_id": 23
+  },
+  {
+    "gameid": 99,
+    "field": 4,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 25,
+    "away_team_id": 24
+  },
+  {
+    "gameid": 100,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 23,
+    "away_team_id": 25
+  },
+  {
+    "gameid": 101,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 32,
+    "away_team_id": 29
+  },
+  {
+    "gameid": 102,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 30,
+    "away_team_id": 33
+  },
+  {
+    "gameid": 103,
+    "field": 3,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 37,
+    "away_team_id": 38
+  },
+  {
+    "gameid": 104,
+    "field": 4,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 36,
+    "away_team_id": 35
+  },
+  {
+    "gameid": 105,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 31,
+    "away_team_id": 32
+  },
+  {
+    "gameid": 106,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 29,
+    "away_team_id": 33
+  },
+  {
+    "gameid": 107,
+    "field": 3,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 34,
+    "away_team_id": 37
+  },
+  {
+    "gameid": 108,
+    "field": 4,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 38,
+    "away_team_id": 35
+  },
+  {
+    "gameid": 109,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 30,
+    "away_team_id": 31
+  },
+  {
+    "gameid": 110,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 33,
+    "away_team_id": 32
+  },
+  {
+    "gameid": 111,
+    "field": 3,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 36,
+    "away_team_id": 34
+  },
+  {
+    "gameid": 112,
+    "field": 4,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 35,
+    "away_team_id": 37
+  },
+  {
+    "gameid": 113,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 30,
+    "away_team_id": 29
+  },
+  {
+    "gameid": 114,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 36,
+    "away_team_id": 38
+  },
+  {
+    "gameid": 115,
+    "field": 3,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 34,
+    "away_team_id": 31
+  },
+  {
+    "gameid": 116,
+    "field": 5,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 37,
+    "away_team_id": 38
+  },
+  {
+    "gameid": 117,
+    "field": 6,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 32,
+    "away_team_id": 33
+  },
+  {
+    "gameid": 118,
+    "field": 4,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 30,
+    "away_team_id": 31
+  },
+  {
+    "gameid": 119,
+    "field": 5,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 35,
+    "away_team_id": 36
+  },
+  {
+    "gameid": 120,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 34,
+    "away_team_id": 38
+  },
+  {
+    "gameid": 121,
+    "field": 3,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 32,
+    "away_team_id": 29
+  },
+  {
+    "gameid": 122,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 34,
+    "away_team_id": 30
+  },
+  {
+    "gameid": 123,
+    "field": 3,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 36,
+    "away_team_id": 29
+  },
+  {
+    "gameid": 124,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 34,
+    "away_team_id": 36
+  },
+  {
+    "gameid": 125,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 39,
+    "away_team_id": 41
+  },
+  {
+    "gameid": 126,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 40,
+    "away_team_id": 42
+  },
+  {
+    "gameid": 127,
+    "field": 3,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 45,
+    "away_team_id": 44
+  },
+  {
+    "gameid": 128,
+    "field": 4,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 46,
+    "away_team_id": 43
+  },
+  {
+    "gameid": 129,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 41,
+    "away_team_id": 40
+  },
+  {
+    "gameid": 130,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 39,
+    "away_team_id": 42
+  },
+  {
+    "gameid": 131,
+    "field": 3,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 44,
+    "away_team_id": 46
+  },
+  {
+    "gameid": 132,
+    "field": 4,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 45,
+    "away_team_id": 43
+  },
+  {
+    "gameid": 133,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 42,
+    "away_team_id": 41
+  },
+  {
+    "gameid": 134,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 39,
+    "away_team_id": 40
+  },
+  {
+    "gameid": 135,
+    "field": 3,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 43,
+    "away_team_id": 44
+  },
+  {
+    "gameid": 136,
+    "field": 4,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 45,
+    "away_team_id": 46
+  },
+  {
+    "gameid": 137,
+    "field": 5,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 43,
+    "away_team_id": 46
+  },
+  {
+    "gameid": 138,
+    "field": 6,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 40,
+    "away_team_id": 41
+  },
+  {
+    "gameid": 139,
+    "field": 3,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 44,
+    "away_team_id": 45
+  },
+  {
+    "gameid": 140,
+    "field": 4,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 39,
+    "away_team_id": 42
+  },
+  {
+    "gameid": 141,
+    "field": 5,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 43,
+    "away_team_id": 40
+  },
+  {
+    "gameid": 142,
+    "field": 6,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 44,
+    "away_team_id": 39
+  },
+  {
+    "gameid": 143,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 43,
+    "away_team_id": 39
+  },
+  {
+    "gameid": 144,
+    "field": 5,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 59,
+    "away_team_id": 58
+  },
+  {
+    "gameid": 145,
+    "field": 6,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 47,
+    "away_team_id": 60
+  },
+  {
+    "gameid": 146,
+    "field": 6,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 47,
+    "away_team_id": 49
+  },
+  {
+    "gameid": 147,
+    "field": 5,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 48,
+    "away_team_id": 58
+  },
+  {
+    "gameid": 148,
+    "field": 6,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 48,
+    "away_team_id": 47
+  },
+  {
+    "gameid": 149,
+    "field": 5,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 58,
+    "away_team_id": 60
+  },
+  {
+    "gameid": 150,
+    "field": 5,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 49,
+    "away_team_id": 48
+  },
+  {
+    "gameid": 151,
+    "field": 6,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 60,
+    "away_team_id": 59
+  },
+  {
+    "gameid": 152,
+    "field": 6,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 50,
+    "away_team_id": 52
+  },
+  {
+    "gameid": 153,
+    "field": 5,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 49,
+    "away_team_id": 59
+  },
+  {
+    "gameid": 154,
+    "field": 5,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 52,
+    "away_team_id": 51
+  },
+  {
+    "gameid": 155,
+    "field": 6,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 50,
+    "away_team_id": 53
+  },
+  {
+    "gameid": 156,
+    "field": 4,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 51,
+    "away_team_id": 53
+  },
+  {
+    "gameid": 157,
+    "field": 5,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 53,
+    "away_team_id": 52
+  },
+  {
+    "gameid": 158,
+    "field": 6,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 50,
+    "away_team_id": 51
+  },
+  {
+    "gameid": 159,
+    "field": 3,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 57,
+    "away_team_id": 56
+  },
+  {
+    "gameid": 160,
+    "field": 4,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 54,
+    "away_team_id": 55
+  },
+  {
+    "gameid": 161,
+    "field": 5,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 56,
+    "away_team_id": 54
+  },
+  {
+    "gameid": 162,
+    "field": 6,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 57,
+    "away_team_id": 55
+  },
+  {
+    "gameid": 163,
+    "field": 3,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 55,
+    "away_team_id": 56
+  },
+  {
+    "gameid": 164,
+    "field": 4,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 57,
+    "away_team_id": 54
+  },
+  {
+    "gameid": 165,
+    "field": 5,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 62,
+    "away_team_id": 64
+  },
+  {
+    "gameid": 166,
+    "field": 6,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 61,
+    "away_team_id": 63
+  },
+  {
+    "gameid": 167,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 64,
+    "away_team_id": 61
+  },
+  {
+    "gameid": 168,
+    "field": 3,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 62,
+    "away_team_id": 63
+  },
+  {
+    "gameid": 169,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 63,
+    "away_team_id": 64
+  },
+  {
+    "gameid": 170,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 62,
+    "away_team_id": 61
+  },
+  {
+    "gameid": 171,
+    "field": 4,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 53,
+    "away_team_id": 64
+  },
+  {
+    "gameid": 172,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 51,
+    "away_team_id": 48
+  },
+  {
+    "gameid": 173,
+    "field": 3,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 50,
+    "away_team_id": 49
+  },
+  {
+    "gameid": 174,
+    "field": 4,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 58,
+    "away_team_id": 52
+  },
+  {
+    "gameid": 175,
+    "field": 5,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 60,
+    "away_team_id": 57
+  },
+  {
+    "gameid": 176,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 55,
+    "away_team_id": 59
+  },
+  {
+    "gameid": 177,
+    "field": 3,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 54,
+    "away_team_id": 63
+  },
+  {
+    "gameid": 178,
+    "field": 4,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 62,
+    "away_team_id": 56
+  },
+  {
+    "gameid": 179,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 47,
+    "away_team_id": 53
+  },
+  {
+    "gameid": 180,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 49,
+    "away_team_id": 52
+  },
+  {
+    "gameid": 181,
+    "field": 3,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 61,
+    "away_team_id": 60
+  },
+  {
+    "gameid": 182,
+    "field": 4,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 63,
+    "away_team_id": 62
+  },
+  {
+    "gameid": 183,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 47,
+    "away_team_id": 51
+  },
+  {
+    "gameid": 184,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 61,
+    "away_team_id": 59
+  },
+  {
+    "gameid": 185,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 47,
+    "away_team_id": 49
+  },
+  {
+    "gameid": 186,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 61,
+    "away_team_id": 62
+  },
+  {
+    "gameid": 187,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 49,
+    "away_team_id": 62
+  },
+  {
+    "gameid": 188,
+    "field": 5,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 65,
+    "away_team_id": 68
+  },
+  {
+    "gameid": 189,
+    "field": 6,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 66,
+    "away_team_id": 67
+  },
+  {
+    "gameid": 190,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 69,
+    "away_team_id": 72
+  },
+  {
+    "gameid": 191,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 71,
+    "away_team_id": 70
+  },
+  {
+    "gameid": 192,
+    "field": 3,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 73,
+    "away_team_id": 75
+  },
+  {
+    "gameid": 193,
+    "field": 4,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 76,
+    "away_team_id": 74
+  },
+  {
+    "gameid": 194,
+    "field": 5,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 68,
+    "away_team_id": 66
+  },
+  {
+    "gameid": 195,
+    "field": 6,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 65,
+    "away_team_id": 67
+  },
+  {
+    "gameid": 196,
+    "field": 3,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 72,
+    "away_team_id": 71
+  },
+  {
+    "gameid": 197,
+    "field": 4,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 69,
+    "away_team_id": 70
+  },
+  {
+    "gameid": 198,
+    "field": 5,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 75,
+    "away_team_id": 76
+  },
+  {
+    "gameid": 199,
+    "field": 6,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 73,
+    "away_team_id": 74
+  },
+  {
+    "gameid": 200,
+    "field": 3,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 67,
+    "away_team_id": 68
+  },
+  {
+    "gameid": 201,
+    "field": 4,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 65,
+    "away_team_id": 66
+  },
+  {
+    "gameid": 202,
+    "field": 4,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 70,
+    "away_team_id": 72
+  },
+  {
+    "gameid": 203,
+    "field": 5,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 69,
+    "away_team_id": 71
+  },
+  {
+    "gameid": 204,
+    "field": 3,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 74,
+    "away_team_id": 75
+  },
+  {
+    "gameid": 205,
+    "field": 4,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 73,
+    "away_team_id": 76
+  },
+  {
+    "gameid": 206,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 71,
+    "away_team_id": 67
+  },
+  {
+    "gameid": 207,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 74,
+    "away_team_id": 76
+  },
+  {
+    "gameid": 208,
+    "field": 3,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 75,
+    "away_team_id": 68
+  },
+  {
+    "gameid": 209,
+    "field": 4,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 66,
+    "away_team_id": 72
+  },
+  {
+    "gameid": 210,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 65,
+    "away_team_id": 71
+  },
+  {
+    "gameid": 211,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 70,
+    "away_team_id": 74
+  },
+  {
+    "gameid": 212,
+    "field": 6,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 69,
+    "away_team_id": 75
+  },
+  {
+    "gameid": 213,
+    "field": 5,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 73,
+    "away_team_id": 72
+  },
+  {
+    "gameid": 214,
+    "field": 6,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 71,
+    "away_team_id": 70
+  },
+  {
+    "gameid": 215,
+    "field": 5,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 75,
+    "away_team_id": 73
+  },
+  {
+    "gameid": 216,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-05-10",
+    "tourid": 2,
+    "home_team_id": 70,
+    "away_team_id": 73
+  },
+  {
+    "gameid": 217,
+    "field": 172,
+    "referee": null,
+    "divid": 11,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 78,
+    "away_team_id": 77
+  },
+  {
+    "gameid": 218,
+    "field": 172,
+    "referee": null,
+    "divid": 11,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 79,
+    "away_team_id": 78
+  },
+  {
+    "gameid": 219,
+    "field": 172,
+    "referee": null,
+    "divid": 11,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 77,
+    "away_team_id": 79
+  },
+  {
+    "gameid": 220,
+    "field": 172,
+    "referee": null,
+    "divid": 11,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 78,
+    "away_team_id": 79
+  },
+  {
+    "gameid": 221,
+    "field": 172,
+    "referee": null,
+    "divid": 11,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 77,
+    "away_team_id": 78
+  },
+  {
+    "gameid": 222,
+    "field": 171,
+    "referee": null,
+    "divid": 12,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 81,
+    "away_team_id": 80
+  },
+  {
+    "gameid": 223,
+    "field": 171,
+    "referee": null,
+    "divid": 12,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 80,
+    "away_team_id": 82
+  },
+  {
+    "gameid": 224,
+    "field": 171,
+    "referee": null,
+    "divid": 12,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 82,
+    "away_team_id": 81
+  },
+  {
+    "gameid": 225,
+    "field": 171,
+    "referee": null,
+    "divid": 12,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 81,
+    "away_team_id": 82
+  },
+  {
+    "gameid": 226,
+    "field": 171,
+    "referee": null,
+    "divid": 12,
+    "date": "2026-05-09",
+    "tourid": 2,
+    "home_team_id": 80,
+    "away_team_id": 82
+  },
+  {
+    "gameid": 227,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 44,
+    "away_team_id": 86
+  },
+  {
+    "gameid": 228,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 84,
+    "away_team_id": 85
+  },
+  {
+    "gameid": 229,
+    "field": 3,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 83,
+    "away_team_id": 39
+  },
+  {
+    "gameid": 230,
+    "field": 4,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 86,
+    "away_team_id": 84
+  },
+  {
+    "gameid": 231,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 44,
+    "away_team_id": 83
+  },
+  {
+    "gameid": 232,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 85,
+    "away_team_id": 39
+  },
+  {
+    "gameid": 233,
+    "field": 3,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 83,
+    "away_team_id": 86
+  },
+  {
+    "gameid": 234,
+    "field": 4,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 39,
+    "away_team_id": 84
+  },
+  {
+    "gameid": 235,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 85,
+    "away_team_id": 44
+  },
+  {
+    "gameid": 236,
+    "field": 3,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 84,
+    "away_team_id": 85
+  },
+  {
+    "gameid": 237,
+    "field": 4,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 83,
+    "away_team_id": 86
+  },
+  {
+    "gameid": 238,
+    "field": 3,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 84,
+    "away_team_id": 39
+  },
+  {
+    "gameid": 239,
+    "field": 4,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 83,
+    "away_team_id": 44
+  },
+  {
+    "gameid": 240,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 39,
+    "away_team_id": 83
+  },
+  {
+    "gameid": 241,
+    "field": 111,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 87,
+    "away_team_id": 20
+  },
+  {
+    "gameid": 242,
+    "field": 112,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 88,
+    "away_team_id": 21
+  },
+  {
+    "gameid": 243,
+    "field": 111,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 20,
+    "away_team_id": 88
+  },
+  {
+    "gameid": 244,
+    "field": 112,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 87,
+    "away_team_id": 21
+  },
+  {
+    "gameid": 245,
+    "field": 111,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 21,
+    "away_team_id": 20
+  },
+  {
+    "gameid": 246,
+    "field": 112,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 87,
+    "away_team_id": 88
+  },
+  {
+    "gameid": 247,
+    "field": 111,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 87,
+    "away_team_id": 20
+  },
+  {
+    "gameid": 248,
+    "field": 112,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 21,
+    "away_team_id": 88
+  },
+  {
+    "gameid": 249,
+    "field": 111,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 87,
+    "away_team_id": 88
+  },
+  {
+    "gameid": 250,
+    "field": 3,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 92,
+    "away_team_id": 89
+  },
+  {
+    "gameid": 251,
+    "field": 4,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 23,
+    "away_team_id": 91
+  },
+  {
+    "gameid": 252,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 25,
+    "away_team_id": 93
+  },
+  {
+    "gameid": 253,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 90,
+    "away_team_id": 92
+  },
+  {
+    "gameid": 254,
+    "field": 3,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 89,
+    "away_team_id": 25
+  },
+  {
+    "gameid": 255,
+    "field": 4,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 91,
+    "away_team_id": 93
+  },
+  {
+    "gameid": 256,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 23,
+    "away_team_id": 90
+  },
+  {
+    "gameid": 257,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 25,
+    "away_team_id": 92
+  },
+  {
+    "gameid": 258,
+    "field": 3,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 91,
+    "away_team_id": 89
+  },
+  {
+    "gameid": 259,
+    "field": 4,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 23,
+    "away_team_id": 93
+  },
+  {
+    "gameid": 260,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 90,
+    "away_team_id": 91
+  },
+  {
+    "gameid": 261,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 89,
+    "away_team_id": 93
+  },
+  {
+    "gameid": 262,
+    "field": 3,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 25,
+    "away_team_id": 92
+  },
+  {
+    "gameid": 263,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 23,
+    "away_team_id": 91
+  },
+  {
+    "gameid": 264,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 89,
+    "away_team_id": 92
+  },
+  {
+    "gameid": 265,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 23,
+    "away_team_id": 89
+  },
+  {
+    "gameid": 266,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 97,
+    "away_team_id": 94
+  },
+  {
+    "gameid": 267,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 96,
+    "away_team_id": 34
+  },
+  {
+    "gameid": 268,
+    "field": 3,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 98,
+    "away_team_id": 37
+  },
+  {
+    "gameid": 269,
+    "field": 4,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 99,
+    "away_team_id": 101
+  },
+  {
+    "gameid": 270,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 95,
+    "away_team_id": 97
+  },
+  {
+    "gameid": 271,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 94,
+    "away_team_id": 34
+  },
+  {
+    "gameid": 272,
+    "field": 3,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 100,
+    "away_team_id": 98
+  },
+  {
+    "gameid": 273,
+    "field": 4,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 37,
+    "away_team_id": 101
+  },
+  {
+    "gameid": 274,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 96,
+    "away_team_id": 95
+  },
+  {
+    "gameid": 275,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 34,
+    "away_team_id": 97
+  },
+  {
+    "gameid": 276,
+    "field": 3,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 99,
+    "away_team_id": 100
+  },
+  {
+    "gameid": 277,
+    "field": 4,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 101,
+    "away_team_id": 98
+  },
+  {
+    "gameid": 278,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 96,
+    "away_team_id": 94
+  },
+  {
+    "gameid": 279,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 99,
+    "away_team_id": 37
+  },
+  {
+    "gameid": 280,
+    "field": 3,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 100,
+    "away_team_id": 95
+  },
+  {
+    "gameid": 281,
+    "field": 4,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 100,
+    "away_team_id": 97
+  },
+  {
+    "gameid": 282,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 96,
+    "away_team_id": 101
+  },
+  {
+    "gameid": 283,
+    "field": 3,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 34,
+    "away_team_id": 95
+  },
+  {
+    "gameid": 284,
+    "field": 4,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 99,
+    "away_team_id": 37
+  },
+  {
+    "gameid": 285,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 98,
+    "away_team_id": 97
+  },
+  {
+    "gameid": 286,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 96,
+    "away_team_id": 94
+  },
+  {
+    "gameid": 287,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 98,
+    "away_team_id": 34
+  },
+  {
+    "gameid": 288,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 37,
+    "away_team_id": 94
+  },
+  {
+    "gameid": 289,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 98,
+    "away_team_id": 94
+  },
+  {
+    "gameid": 290,
+    "field": 3,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 74,
+    "away_team_id": 69
+  },
+  {
+    "gameid": 291,
+    "field": 4,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 76,
+    "away_team_id": 102
+  },
+  {
+    "gameid": 292,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 65,
+    "away_team_id": 103
+  },
+  {
+    "gameid": 293,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 69,
+    "away_team_id": 76
+  },
+  {
+    "gameid": 294,
+    "field": 3,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 74,
+    "away_team_id": 65
+  },
+  {
+    "gameid": 295,
+    "field": 4,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 102,
+    "away_team_id": 103
+  },
+  {
+    "gameid": 296,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 65,
+    "away_team_id": 69
+  },
+  {
+    "gameid": 297,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 103,
+    "away_team_id": 76
+  },
+  {
+    "gameid": 298,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 102,
+    "away_team_id": 74
+  },
+  {
+    "gameid": 299,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 74,
+    "away_team_id": 69
+  },
+  {
+    "gameid": 300,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 65,
+    "away_team_id": 76
+  },
+  {
+    "gameid": 301,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 69,
+    "away_team_id": 102
+  },
+  {
+    "gameid": 302,
+    "field": 3,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 65,
+    "away_team_id": 103
+  },
+  {
+    "gameid": 303,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 69,
+    "away_team_id": 103
+  },
+  {
+    "gameid": 304,
+    "field": 4,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 55,
+    "away_team_id": 105
+  },
+  {
+    "gameid": 305,
+    "field": 3,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 108,
+    "away_team_id": 110
+  },
+  {
+    "gameid": 306,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 108,
+    "away_team_id": 107
+  },
+  {
+    "gameid": 307,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 109,
+    "away_team_id": 110
+  },
+  {
+    "gameid": 308,
+    "field": 3,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 106,
+    "away_team_id": 55
+  },
+  {
+    "gameid": 309,
+    "field": 4,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 104,
+    "away_team_id": 105
+  },
+  {
+    "gameid": 310,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 104,
+    "away_team_id": 106
+  },
+  {
+    "gameid": 311,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 107,
+    "away_team_id": 109
+  },
+  {
+    "gameid": 312,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 105,
+    "away_team_id": 106
+  },
+  {
+    "gameid": 313,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 104,
+    "away_team_id": 55
+  },
+  {
+    "gameid": 314,
+    "field": 3,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 110,
+    "away_team_id": 107
+  },
+  {
+    "gameid": 315,
+    "field": 4,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 108,
+    "away_team_id": 109
+  },
+  {
+    "gameid": 316,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 104,
+    "away_team_id": 55
+  },
+  {
+    "gameid": 317,
+    "field": 3,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 108,
+    "away_team_id": 109
+  },
+  {
+    "gameid": 318,
+    "field": 4,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 105,
+    "away_team_id": 106
+  },
+  {
+    "gameid": 319,
+    "field": 4,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 107,
+    "away_team_id": 110
+  },
+  {
+    "gameid": 320,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 104,
+    "away_team_id": 109
+  },
+  {
+    "gameid": 321,
+    "field": 3,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 106,
+    "away_team_id": 107
+  },
+  {
+    "gameid": 322,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-04-26",
+    "tourid": 3,
+    "home_team_id": 109,
+    "away_team_id": 106
+  },
+  {
+    "gameid": 323,
+    "field": 121,
+    "referee": null,
+    "divid": 12,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 111,
+    "away_team_id": 80
+  },
+  {
+    "gameid": 324,
+    "field": 121,
+    "referee": null,
+    "divid": 12,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 81,
+    "away_team_id": 111
+  },
+  {
+    "gameid": 325,
+    "field": 121,
+    "referee": null,
+    "divid": 12,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 80,
+    "away_team_id": 81
+  },
+  {
+    "gameid": 326,
+    "field": 121,
+    "referee": null,
+    "divid": 12,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 81,
+    "away_team_id": 111
+  },
+  {
+    "gameid": 327,
+    "field": 121,
+    "referee": null,
+    "divid": 12,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 80,
+    "away_team_id": 111
+  },
+  {
+    "gameid": 328,
+    "field": 122,
+    "referee": null,
+    "divid": 11,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 78,
+    "away_team_id": 79
+  },
+  {
+    "gameid": 329,
+    "field": 122,
+    "referee": null,
+    "divid": 11,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 79,
+    "away_team_id": 112
+  },
+  {
+    "gameid": 330,
+    "field": 122,
+    "referee": null,
+    "divid": 11,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 112,
+    "away_team_id": 78
+  },
+  {
+    "gameid": 331,
+    "field": 122,
+    "referee": null,
+    "divid": 11,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 112,
+    "away_team_id": 79
+  },
+  {
+    "gameid": 332,
+    "field": 122,
+    "referee": null,
+    "divid": 11,
+    "date": "2026-04-25",
+    "tourid": 3,
+    "home_team_id": 78,
+    "away_team_id": 112
+  },
+  {
+    "gameid": 333,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 113,
+    "away_team_id": 115
+  },
+  {
+    "gameid": 334,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 42,
+    "away_team_id": 114
+  },
+  {
+    "gameid": 335,
+    "field": 3,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 116,
+    "away_team_id": 119
+  },
+  {
+    "gameid": 336,
+    "field": 4,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 118,
+    "away_team_id": 117
+  },
+  {
+    "gameid": 337,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 115,
+    "away_team_id": 42
+  },
+  {
+    "gameid": 338,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 113,
+    "away_team_id": 114
+  },
+  {
+    "gameid": 339,
+    "field": 3,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 119,
+    "away_team_id": 118
+  },
+  {
+    "gameid": 340,
+    "field": 4,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 116,
+    "away_team_id": 117
+  },
+  {
+    "gameid": 341,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 114,
+    "away_team_id": 115
+  },
+  {
+    "gameid": 342,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 113,
+    "away_team_id": 42
+  },
+  {
+    "gameid": 343,
+    "field": 3,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 117,
+    "away_team_id": 119
+  },
+  {
+    "gameid": 344,
+    "field": 4,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 116,
+    "away_team_id": 118
+  },
+  {
+    "gameid": 345,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 116,
+    "away_team_id": 115
+  },
+  {
+    "gameid": 346,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 113,
+    "away_team_id": 114
+  },
+  {
+    "gameid": 347,
+    "field": 3,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 117,
+    "away_team_id": 118
+  },
+  {
+    "gameid": 348,
+    "field": 4,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 42,
+    "away_team_id": 119
+  },
+  {
+    "gameid": 349,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 116,
+    "away_team_id": 113
+  },
+  {
+    "gameid": 350,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 117,
+    "away_team_id": 42
+  },
+  {
+    "gameid": 351,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-31",
+    "tourid": 4,
+    "home_team_id": 113,
+    "away_team_id": 117
+  },
+  {
+    "gameid": 352,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 25,
+    "away_team_id": 121
+  },
+  {
+    "gameid": 353,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 122,
+    "away_team_id": 120
+  },
+  {
+    "gameid": 354,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 121,
+    "away_team_id": 122
+  },
+  {
+    "gameid": 355,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 25,
+    "away_team_id": 120
+  },
+  {
+    "gameid": 356,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 120,
+    "away_team_id": 121
+  },
+  {
+    "gameid": 357,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 25,
+    "away_team_id": 122
+  },
+  {
+    "gameid": 358,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 120,
+    "away_team_id": 122
+  },
+  {
+    "gameid": 359,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 121,
+    "away_team_id": 25
+  },
+  {
+    "gameid": 360,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 120,
+    "away_team_id": 121
+  },
+  {
+    "gameid": 361,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 123,
+    "away_team_id": 124
+  },
+  {
+    "gameid": 362,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 83,
+    "away_team_id": 46
+  },
+  {
+    "gameid": 363,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 124,
+    "away_team_id": 83
+  },
+  {
+    "gameid": 364,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 123,
+    "away_team_id": 46
+  },
+  {
+    "gameid": 365,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 46,
+    "away_team_id": 124
+  },
+  {
+    "gameid": 366,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 123,
+    "away_team_id": 83
+  },
+  {
+    "gameid": 367,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 123,
+    "away_team_id": 46
+  },
+  {
+    "gameid": 368,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 124,
+    "away_team_id": 83
+  },
+  {
+    "gameid": 369,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-02-21",
+    "tourid": 5,
+    "home_team_id": 123,
+    "away_team_id": 83
+  },
+  {
+    "gameid": 370,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 31,
+    "away_team_id": 125
+  },
+  {
+    "gameid": 371,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 126,
+    "away_team_id": 32
+  },
+  {
+    "gameid": 372,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 125,
+    "away_team_id": 126
+  },
+  {
+    "gameid": 373,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 31,
+    "away_team_id": 32
+  },
+  {
+    "gameid": 374,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 32,
+    "away_team_id": 125
+  },
+  {
+    "gameid": 375,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 31,
+    "away_team_id": 126
+  },
+  {
+    "gameid": 376,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-02-15",
+    "tourid": 6,
+    "home_team_id": 31,
+    "away_team_id": 126
+  },
+  {
+    "gameid": 377,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-02-15",
+    "tourid": 6,
+    "home_team_id": 32,
+    "away_team_id": 125
+  },
+  {
+    "gameid": 378,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-02-15",
+    "tourid": 6,
+    "home_team_id": 31,
+    "away_team_id": 32
+  },
+  {
+    "gameid": 379,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 64,
+    "away_team_id": 127
+  },
+  {
+    "gameid": 380,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 104,
+    "away_team_id": 60
+  },
+  {
+    "gameid": 381,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 127,
+    "away_team_id": 104
+  },
+  {
+    "gameid": 382,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 64,
+    "away_team_id": 60
+  },
+  {
+    "gameid": 383,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 60,
+    "away_team_id": 127
+  },
+  {
+    "gameid": 384,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 64,
+    "away_team_id": 104
+  },
+  {
+    "gameid": 385,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-02-15",
+    "tourid": 6,
+    "home_team_id": 60,
+    "away_team_id": 127
+  },
+  {
+    "gameid": 386,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-02-15",
+    "tourid": 6,
+    "home_team_id": 64,
+    "away_team_id": 104
+  },
+  {
+    "gameid": 387,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-02-15",
+    "tourid": 6,
+    "home_team_id": 60,
+    "away_team_id": 104
+  },
+  {
+    "gameid": 388,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 68,
+    "away_team_id": 102
+  },
+  {
+    "gameid": 389,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 73,
+    "away_team_id": 128
+  },
+  {
+    "gameid": 390,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 102,
+    "away_team_id": 73
+  },
+  {
+    "gameid": 391,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 68,
+    "away_team_id": 128
+  },
+  {
+    "gameid": 392,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 128,
+    "away_team_id": 102
+  },
+  {
+    "gameid": 393,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-02-14",
+    "tourid": 6,
+    "home_team_id": 68,
+    "away_team_id": 73
+  },
+  {
+    "gameid": 394,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-02-15",
+    "tourid": 6,
+    "home_team_id": 73,
+    "away_team_id": 102
+  },
+  {
+    "gameid": 395,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-02-15",
+    "tourid": 6,
+    "home_team_id": 68,
+    "away_team_id": 128
+  },
+  {
+    "gameid": 396,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-02-15",
+    "tourid": 6,
+    "home_team_id": 73,
+    "away_team_id": 68
+  },
+  {
+    "gameid": 397,
+    "field": null,
+    "referee": null,
+    "divid": 13,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 65,
+    "away_team_id": 37
+  },
+  {
+    "gameid": 398,
+    "field": 111,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 132,
+    "away_team_id": 131
+  },
+  {
+    "gameid": 399,
+    "field": null,
+    "referee": null,
+    "divid": 13,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 131,
+    "away_team_id": 130
+  },
+  {
+    "gameid": 400,
+    "field": 111,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 65,
+    "away_team_id": 132
+  },
+  {
+    "gameid": 401,
+    "field": null,
+    "referee": null,
+    "divid": 13,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 132,
+    "away_team_id": 129
+  },
+  {
+    "gameid": 402,
+    "field": 111,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 131,
+    "away_team_id": 65
+  },
+  {
+    "gameid": 403,
+    "field": 111,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-03-29",
+    "tourid": 7,
+    "home_team_id": 131,
+    "away_team_id": 132
+  },
+  {
+    "gameid": 404,
+    "field": 111,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-03-29",
+    "tourid": 7,
+    "home_team_id": 65,
+    "away_team_id": 132
+  },
+  {
+    "gameid": 405,
+    "field": 121,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 134,
+    "away_team_id": 133
+  },
+  {
+    "gameid": 406,
+    "field": 111,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 136,
+    "away_team_id": 135
+  },
+  {
+    "gameid": 407,
+    "field": 121,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 51,
+    "away_team_id": 134
+  },
+  {
+    "gameid": 408,
+    "field": 111,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 54,
+    "away_team_id": 136
+  },
+  {
+    "gameid": 409,
+    "field": 121,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 133,
+    "away_team_id": 51
+  },
+  {
+    "gameid": 410,
+    "field": 111,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 135,
+    "away_team_id": 54
+  },
+  {
+    "gameid": 411,
+    "field": 121,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 134,
+    "away_team_id": 136
+  },
+  {
+    "gameid": 412,
+    "field": 111,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 51,
+    "away_team_id": 135
+  },
+  {
+    "gameid": 413,
+    "field": 121,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 133,
+    "away_team_id": 54
+  },
+  {
+    "gameid": 414,
+    "field": 121,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-03-29",
+    "tourid": 7,
+    "home_team_id": 134,
+    "away_team_id": 51
+  },
+  {
+    "gameid": 415,
+    "field": 121,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-03-29",
+    "tourid": 7,
+    "home_team_id": 54,
+    "away_team_id": 136
+  },
+  {
+    "gameid": 416,
+    "field": 111,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-03-29",
+    "tourid": 7,
+    "home_team_id": 51,
+    "away_team_id": 133
+  },
+  {
+    "gameid": 417,
+    "field": 121,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-03-29",
+    "tourid": 7,
+    "home_team_id": 136,
+    "away_team_id": 135
+  },
+  {
+    "gameid": 418,
+    "field": 111,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-03-29",
+    "tourid": 7,
+    "home_team_id": 51,
+    "away_team_id": 135
+  },
+  {
+    "gameid": 419,
+    "field": 111,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 129,
+    "away_team_id": 130
+  },
+  {
+    "gameid": 420,
+    "field": 111,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 37,
+    "away_team_id": 129
+  },
+  {
+    "gameid": 421,
+    "field": 111,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 130,
+    "away_team_id": 37
+  },
+  {
+    "gameid": 422,
+    "field": 121,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-03-29",
+    "tourid": 7,
+    "home_team_id": 37,
+    "away_team_id": 130
+  },
+  {
+    "gameid": 423,
+    "field": 111,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-03-29",
+    "tourid": 7,
+    "home_team_id": 129,
+    "away_team_id": 37
+  },
+  {
+    "gameid": 424,
+    "field": 111,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 39,
+    "away_team_id": 137
+  },
+  {
+    "gameid": 425,
+    "field": null,
+    "referee": null,
+    "divid": 14,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 138,
+    "away_team_id": 140
+  },
+  {
+    "gameid": 426,
+    "field": 111,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 39,
+    "away_team_id": 138
+  },
+  {
+    "gameid": 427,
+    "field": null,
+    "referee": null,
+    "divid": 14,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 137,
+    "away_team_id": 139
+  },
+  {
+    "gameid": 428,
+    "field": null,
+    "referee": null,
+    "divid": 14,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 39,
+    "away_team_id": 25
+  },
+  {
+    "gameid": 429,
+    "field": 121,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 138,
+    "away_team_id": 137
+  },
+  {
+    "gameid": 430,
+    "field": 111,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-03-29",
+    "tourid": 7,
+    "home_team_id": 137,
+    "away_team_id": 138
+  },
+  {
+    "gameid": 431,
+    "field": 111,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-03-29",
+    "tourid": 7,
+    "home_team_id": 39,
+    "away_team_id": 138
+  },
+  {
+    "gameid": 432,
+    "field": 111,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 25,
+    "away_team_id": 139
+  },
+  {
+    "gameid": 433,
+    "field": 111,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 25,
+    "away_team_id": 140
+  },
+  {
+    "gameid": 434,
+    "field": 111,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-03-28",
+    "tourid": 7,
+    "home_team_id": 140,
+    "away_team_id": 139
+  },
+  {
+    "gameid": 435,
+    "field": 121,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-03-29",
+    "tourid": 7,
+    "home_team_id": 25,
+    "away_team_id": 140
+  },
+  {
+    "gameid": 436,
+    "field": 111,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-03-29",
+    "tourid": 7,
+    "home_team_id": 139,
+    "away_team_id": 25
+  },
+  {
+    "gameid": 437,
+    "field": 5,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 20,
+    "away_team_id": 88
+  },
+  {
+    "gameid": 438,
+    "field": 5,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 141,
+    "away_team_id": 142
+  },
+  {
+    "gameid": 439,
+    "field": 5,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 20,
+    "away_team_id": 142
+  },
+  {
+    "gameid": 440,
+    "field": 5,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 88,
+    "away_team_id": 141
+  },
+  {
+    "gameid": 441,
+    "field": 5,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 142,
+    "away_team_id": 88
+  },
+  {
+    "gameid": 442,
+    "field": 5,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 20,
+    "away_team_id": 141
+  },
+  {
+    "gameid": 443,
+    "field": 5,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 20,
+    "away_team_id": 88
+  },
+  {
+    "gameid": 444,
+    "field": 5,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 141,
+    "away_team_id": 142
+  },
+  {
+    "gameid": 445,
+    "field": 5,
+    "referee": null,
+    "divid": 5,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 141,
+    "away_team_id": 20
+  },
+  {
+    "gameid": 446,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 46,
+    "away_team_id": 143
+  },
+  {
+    "gameid": 447,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 147,
+    "away_team_id": 144
+  },
+  {
+    "gameid": 448,
+    "field": 4,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 146,
+    "away_team_id": 148
+  },
+  {
+    "gameid": 449,
+    "field": 3,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 145,
+    "away_team_id": 40
+  },
+  {
+    "gameid": 450,
+    "field": 5,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 83,
+    "away_team_id": 46
+  },
+  {
+    "gameid": 451,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 143,
+    "away_team_id": 147
+  },
+  {
+    "gameid": 452,
+    "field": 3,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 40,
+    "away_team_id": 83
+  },
+  {
+    "gameid": 453,
+    "field": 4,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 148,
+    "away_team_id": 145
+  },
+  {
+    "gameid": 454,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 146,
+    "away_team_id": 39
+  },
+  {
+    "gameid": 455,
+    "field": 3,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 144,
+    "away_team_id": 146
+  },
+  {
+    "gameid": 456,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 39,
+    "away_team_id": 147
+  },
+  {
+    "gameid": 457,
+    "field": 4,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 148,
+    "away_team_id": 46
+  },
+  {
+    "gameid": 458,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 40,
+    "away_team_id": 143
+  },
+  {
+    "gameid": 459,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 145,
+    "away_team_id": 83
+  },
+  {
+    "gameid": 460,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 39,
+    "away_team_id": 144
+  },
+  {
+    "gameid": 461,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 147,
+    "away_team_id": 148
+  },
+  {
+    "gameid": 462,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 40,
+    "away_team_id": 46
+  },
+  {
+    "gameid": 463,
+    "field": 3,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 144,
+    "away_team_id": 145
+  },
+  {
+    "gameid": 464,
+    "field": 4,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 39,
+    "away_team_id": 146
+  },
+  {
+    "gameid": 465,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 143,
+    "away_team_id": 147
+  },
+  {
+    "gameid": 466,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 40,
+    "away_team_id": 83
+  },
+  {
+    "gameid": 467,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 143,
+    "away_team_id": 144
+  },
+  {
+    "gameid": 468,
+    "field": 1,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 39,
+    "away_team_id": 40
+  },
+  {
+    "gameid": 469,
+    "field": 2,
+    "referee": null,
+    "divid": 8,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 143,
+    "away_team_id": 39
+  },
+  {
+    "gameid": 470,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 89,
+    "away_team_id": 26
+  },
+  {
+    "gameid": 471,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 150,
+    "away_team_id": 149
+  },
+  {
+    "gameid": 472,
+    "field": 3,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 152,
+    "away_team_id": 151
+  },
+  {
+    "gameid": 473,
+    "field": 4,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 90,
+    "away_team_id": 25
+  },
+  {
+    "gameid": 474,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 26,
+    "away_team_id": 150
+  },
+  {
+    "gameid": 475,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 89,
+    "away_team_id": 149
+  },
+  {
+    "gameid": 476,
+    "field": 3,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 151,
+    "away_team_id": 90
+  },
+  {
+    "gameid": 477,
+    "field": 4,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 152,
+    "away_team_id": 25
+  },
+  {
+    "gameid": 478,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 149,
+    "away_team_id": 26
+  },
+  {
+    "gameid": 479,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 89,
+    "away_team_id": 150
+  },
+  {
+    "gameid": 480,
+    "field": 3,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 25,
+    "away_team_id": 151
+  },
+  {
+    "gameid": 481,
+    "field": 4,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 152,
+    "away_team_id": 90
+  },
+  {
+    "gameid": 482,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 151,
+    "away_team_id": 152
+  },
+  {
+    "gameid": 483,
+    "field": 4,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 89,
+    "away_team_id": 90
+  },
+  {
+    "gameid": 484,
+    "field": 2,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 25,
+    "away_team_id": 150
+  },
+  {
+    "gameid": 485,
+    "field": 3,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 149,
+    "away_team_id": 26
+  },
+  {
+    "gameid": 486,
+    "field": 4,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 151,
+    "away_team_id": 89
+  },
+  {
+    "gameid": 487,
+    "field": 3,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 150,
+    "away_team_id": 149
+  },
+  {
+    "gameid": 488,
+    "field": 1,
+    "referee": null,
+    "divid": 6,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 89,
+    "away_team_id": 150
+  },
+  {
+    "gameid": 489,
+    "field": 3,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 154,
+    "away_team_id": 153
+  },
+  {
+    "gameid": 490,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 31,
+    "away_team_id": 153
+  },
+  {
+    "gameid": 491,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 98,
+    "away_team_id": 154
+  },
+  {
+    "gameid": 492,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 153,
+    "away_team_id": 98
+  },
+  {
+    "gameid": 493,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 31,
+    "away_team_id": 154
+  },
+  {
+    "gameid": 494,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 31,
+    "away_team_id": 98
+  },
+  {
+    "gameid": 495,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 33,
+    "away_team_id": 32
+  },
+  {
+    "gameid": 496,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 37,
+    "away_team_id": 157
+  },
+  {
+    "gameid": 497,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 97,
+    "away_team_id": 31
+  },
+  {
+    "gameid": 498,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 33,
+    "away_team_id": 97
+  },
+  {
+    "gameid": 499,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 32,
+    "away_team_id": 37
+  },
+  {
+    "gameid": 500,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 32,
+    "away_team_id": 155
+  },
+  {
+    "gameid": 501,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 157,
+    "away_team_id": 33
+  },
+  {
+    "gameid": 502,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 155,
+    "away_team_id": 156
+  },
+  {
+    "gameid": 503,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 97,
+    "away_team_id": 157
+  },
+  {
+    "gameid": 504,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 37,
+    "away_team_id": 155
+  },
+  {
+    "gameid": 505,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 32,
+    "away_team_id": 156
+  },
+  {
+    "gameid": 506,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 156,
+    "away_team_id": 37
+  },
+  {
+    "gameid": 507,
+    "field": 3,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 32,
+    "away_team_id": 97
+  },
+  {
+    "gameid": 508,
+    "field": 3,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 31,
+    "away_team_id": 156
+  },
+  {
+    "gameid": 509,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 33,
+    "away_team_id": 154
+  },
+  {
+    "gameid": 510,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 153,
+    "away_team_id": 37
+  },
+  {
+    "gameid": 511,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 155,
+    "away_team_id": 32
+  },
+  {
+    "gameid": 512,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 98,
+    "away_team_id": 31
+  },
+  {
+    "gameid": 513,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 157,
+    "away_team_id": 154
+  },
+  {
+    "gameid": 514,
+    "field": 2,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 155,
+    "away_team_id": 37
+  },
+  {
+    "gameid": 515,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 98,
+    "away_team_id": 154
+  },
+  {
+    "gameid": 516,
+    "field": 1,
+    "referee": null,
+    "divid": 7,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 155,
+    "away_team_id": 98
+  },
+  {
+    "gameid": 517,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 68,
+    "away_team_id": 75
+  },
+  {
+    "gameid": 518,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 160,
+    "away_team_id": 73
+  },
+  {
+    "gameid": 519,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 102,
+    "away_team_id": 76
+  },
+  {
+    "gameid": 520,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 75,
+    "away_team_id": 73
+  },
+  {
+    "gameid": 521,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 160,
+    "away_team_id": 75
+  },
+  {
+    "gameid": 522,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 158,
+    "away_team_id": 76
+  },
+  {
+    "gameid": 523,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 73,
+    "away_team_id": 102
+  },
+  {
+    "gameid": 524,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 76,
+    "away_team_id": 159
+  },
+  {
+    "gameid": 525,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 158,
+    "away_team_id": 68
+  },
+  {
+    "gameid": 526,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 70,
+    "away_team_id": 160
+  },
+  {
+    "gameid": 527,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 159,
+    "away_team_id": 158
+  },
+  {
+    "gameid": 528,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 65,
+    "away_team_id": 102
+  },
+  {
+    "gameid": 529,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 159,
+    "away_team_id": 65
+  },
+  {
+    "gameid": 530,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 68,
+    "away_team_id": 70
+  },
+  {
+    "gameid": 531,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 65,
+    "away_team_id": 70
+  },
+  {
+    "gameid": 532,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 102,
+    "away_team_id": 160
+  },
+  {
+    "gameid": 533,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 159,
+    "away_team_id": 68
+  },
+  {
+    "gameid": 534,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 75,
+    "away_team_id": 65
+  },
+  {
+    "gameid": 535,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 158,
+    "away_team_id": 76
+  },
+  {
+    "gameid": 536,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 70,
+    "away_team_id": 102
+  },
+  {
+    "gameid": 537,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 159,
+    "away_team_id": 73
+  },
+  {
+    "gameid": 538,
+    "field": 1,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 102,
+    "away_team_id": 65
+  },
+  {
+    "gameid": 539,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 158,
+    "away_team_id": 73
+  },
+  {
+    "gameid": 540,
+    "field": 2,
+    "referee": null,
+    "divid": 10,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 65,
+    "away_team_id": 73
+  },
+  {
+    "gameid": 541,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 167,
+    "away_team_id": 166
+  },
+  {
+    "gameid": 542,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 165,
+    "away_team_id": 64
+  },
+  {
+    "gameid": 543,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 64,
+    "away_team_id": 167
+  },
+  {
+    "gameid": 544,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 166,
+    "away_team_id": 165
+  },
+  {
+    "gameid": 545,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 162,
+    "away_team_id": 58
+  },
+  {
+    "gameid": 546,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 161,
+    "away_team_id": 51
+  },
+  {
+    "gameid": 547,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 167,
+    "away_team_id": 165
+  },
+  {
+    "gameid": 548,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 64,
+    "away_team_id": 166
+  },
+  {
+    "gameid": 549,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 51,
+    "away_team_id": 162
+  },
+  {
+    "gameid": 550,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 58,
+    "away_team_id": 161
+  },
+  {
+    "gameid": 551,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 162,
+    "away_team_id": 161
+  },
+  {
+    "gameid": 552,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 51,
+    "away_team_id": 58
+  },
+  {
+    "gameid": 553,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 164,
+    "away_team_id": 127
+  },
+  {
+    "gameid": 554,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 163,
+    "away_team_id": 54
+  },
+  {
+    "gameid": 555,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 54,
+    "away_team_id": 164
+  },
+  {
+    "gameid": 556,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 127,
+    "away_team_id": 163
+  },
+  {
+    "gameid": 557,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 168,
+    "away_team_id": 104
+  },
+  {
+    "gameid": 558,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 55,
+    "away_team_id": 169
+  },
+  {
+    "gameid": 559,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 164,
+    "away_team_id": 163
+  },
+  {
+    "gameid": 560,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 54,
+    "away_team_id": 127
+  },
+  {
+    "gameid": 561,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 168,
+    "away_team_id": 55
+  },
+  {
+    "gameid": 562,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 169,
+    "away_team_id": 104
+  },
+  {
+    "gameid": 563,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 169,
+    "away_team_id": 168
+  },
+  {
+    "gameid": 564,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 104,
+    "away_team_id": 55
+  },
+  {
+    "gameid": 565,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 51,
+    "away_team_id": 167
+  },
+  {
+    "gameid": 566,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 127,
+    "away_team_id": 164
+  },
+  {
+    "gameid": 567,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 163,
+    "away_team_id": 54
+  },
+  {
+    "gameid": 568,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 104,
+    "away_team_id": 166
+  },
+  {
+    "gameid": 569,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 168,
+    "away_team_id": 169
+  },
+  {
+    "gameid": 570,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 58,
+    "away_team_id": 161
+  },
+  {
+    "gameid": 571,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 64,
+    "away_team_id": 162
+  },
+  {
+    "gameid": 572,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 165,
+    "away_team_id": 55
+  },
+  {
+    "gameid": 573,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 51,
+    "away_team_id": 127
+  },
+  {
+    "gameid": 574,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 54,
+    "away_team_id": 166
+  },
+  {
+    "gameid": 575,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 168,
+    "away_team_id": 161
+  },
+  {
+    "gameid": 576,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 162,
+    "away_team_id": 165
+  },
+  {
+    "gameid": 577,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 51,
+    "away_team_id": 166
+  },
+  {
+    "gameid": 578,
+    "field": 2,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 168,
+    "away_team_id": 162
+  },
+  {
+    "gameid": 579,
+    "field": 1,
+    "referee": null,
+    "divid": 9,
+    "date": "2026-01-18",
+    "tourid": 8,
+    "home_team_id": 51,
+    "away_team_id": 162
+  },
+  {
+    "gameid": 580,
+    "field": 5,
+    "referee": null,
+    "divid": 15,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 172,
+    "away_team_id": 173
+  },
+  {
+    "gameid": 581,
+    "field": 5,
+    "referee": null,
+    "divid": 15,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 171,
+    "away_team_id": 172
+  },
+  {
+    "gameid": 582,
+    "field": 5,
+    "referee": null,
+    "divid": 15,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 173,
+    "away_team_id": 170
+  },
+  {
+    "gameid": 583,
+    "field": 5,
+    "referee": null,
+    "divid": 15,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 171,
+    "away_team_id": 173
+  },
+  {
+    "gameid": 584,
+    "field": 5,
+    "referee": null,
+    "divid": 15,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 170,
+    "away_team_id": 172
+  },
+  {
+    "gameid": 585,
+    "field": 5,
+    "referee": null,
+    "divid": 15,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 171,
+    "away_team_id": 170
+  },
+  {
+    "gameid": 586,
+    "field": 5,
+    "referee": null,
+    "divid": 15,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 170,
+    "away_team_id": 173
+  },
+  {
+    "gameid": 587,
+    "field": 5,
+    "referee": null,
+    "divid": 15,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 171,
+    "away_team_id": 172
+  },
+  {
+    "gameid": 588,
+    "field": 5,
+    "referee": null,
+    "divid": 15,
+    "date": "2026-01-17",
+    "tourid": 8,
+    "home_team_id": 170,
+    "away_team_id": 172
+  }
+]

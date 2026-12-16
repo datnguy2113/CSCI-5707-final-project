@@ -1,0 +1,355 @@
+{
+  "record_counts": {
+    "tournaments": 8,
+    "teams": 173,
+    "divisions": 15,
+    "registers": 238,
+    "games": 588,
+    "stats": 1176
+  },
+  "files": {
+    "2026 Shakopee Flag Football Game Schedule_2026.xlsx": {
+      "source_game_rows": 81,
+      "new_games": 81
+    },
+    "2026_Battle_of_the_North_7on7_Showcase_Standings_and_Results.xlsx": {
+      "source_game_rows": 145,
+      "new_games": 145
+    },
+    "2026_MidAmerican_Madness_7on7_Championships_Standings_and_Results.xlsx": {
+      "source_game_rows": 106,
+      "new_games": 106
+    },
+    "2026_Snow_Bowl_Flag_Football_Tournament_Standings_and_Results.xlsx": {
+      "source_game_rows": 19,
+      "new_games": 19
+    },
+    "2026_Ultimare_Warfare_7on7_Face_off__10U_12U__Standings_and_Results.xlsx": {
+      "source_game_rows": 18,
+      "new_games": 18
+    },
+    "2026_Ultimate_Warfare_7on7_Face_off__14U_15U_18U__Standings_and_Results.xlsx": {
+      "source_game_rows": 27,
+      "new_games": 27
+    },
+    "Great_Lakes_Rivals_7on7_Takeover_Standings_and_Results.xlsx": {
+      "source_game_rows": 46,
+      "new_games": 40
+    },
+    "Midwest_Legends_7on7_Classic_2026_Standings_and_Results.xlsx": {
+      "source_game_rows": 152,
+      "new_games": 152
+    }
+  },
+  "duplicate_crossover_rows_removed": 6,
+  "validation": "PASS: exact SQL column names, unique primary keys (including Registers), all foreign keys resolve, every game team is registered, exactly two scores per game with correct team IDs",
+  "null_fields": 21,
+  "null_referees": 588,
+  "division_labels": {
+    "1": "K-1",
+    "2": "2nd-3rd",
+    "3": "Girls 4-5",
+    "4": "Girls 6-8",
+    "5": "8U",
+    "6": "12U",
+    "7": "14U",
+    "8": "10U",
+    "9": "18U",
+    "10": "15U",
+    "11": "14U - Girls",
+    "12": "12U - Girls",
+    "13": "14U/15U crossover",
+    "14": "10U/12U crossover",
+    "15": "Girls Varsity"
+  },
+  "team_division_labels": {
+    "1": "K-1",
+    "2": "K-1",
+    "3": "K-1",
+    "4": "K-1",
+    "5": "K-1",
+    "6": "2nd-3rd",
+    "7": "2nd-3rd",
+    "8": "2nd-3rd",
+    "9": "2nd-3rd",
+    "10": "2nd-3rd",
+    "11": "2nd-3rd",
+    "12": "2nd-3rd",
+    "13": "2nd-3rd",
+    "14": "Girls 4-5",
+    "15": "Girls 4-5",
+    "16": "Girls 4-5",
+    "17": "Girls 6-8",
+    "18": "Girls 6-8",
+    "19": "Girls 6-8",
+    "20": "8U",
+    "21": "8U",
+    "22": "8U",
+    "23": "12U",
+    "24": "12U",
+    "25": "12U",
+    "26": "12U",
+    "27": "12U",
+    "28": "12U",
+    "29": "14U",
+    "30": "14U",
+    "31": "14U",
+    "32": "14U",
+    "33": "14U",
+    "34": "14U",
+    "35": "14U",
+    "36": "14U",
+    "37": "14U",
+    "38": "14U",
+    "39": "10U",
+    "40": "10U",
+    "41": "10U",
+    "42": "10U",
+    "43": "10U",
+    "44": "10U",
+    "45": "10U",
+    "46": "10U",
+    "47": "18U",
+    "48": "18U",
+    "49": "18U",
+    "50": "18U",
+    "51": "18U",
+    "52": "18U",
+    "53": "18U",
+    "54": "18U",
+    "55": "18U",
+    "56": "18U",
+    "57": "18U",
+    "58": "18U",
+    "59": "18U",
+    "60": "18U",
+    "61": "18U",
+    "62": "18U",
+    "63": "18U",
+    "64": "18U",
+    "65": "15U",
+    "66": "15U",
+    "67": "15U",
+    "68": "15U",
+    "69": "15U",
+    "70": "15U",
+    "71": "15U",
+    "72": "15U",
+    "73": "15U",
+    "74": "15U",
+    "75": "15U",
+    "76": "15U",
+    "77": "14U - Girls",
+    "78": "14U - Girls",
+    "79": "14U - Girls",
+    "80": "12U - Girls",
+    "81": "12U - Girls",
+    "82": "12U - Girls",
+    "83": "10U",
+    "84": "10U",
+    "85": "10U",
+    "86": "10U",
+    "87": "8U",
+    "88": "8U",
+    "89": "12U",
+    "90": "12U",
+    "91": "12U",
+    "92": "12U",
+    "93": "12U",
+    "94": "14U",
+    "95": "14U",
+    "96": "14U",
+    "97": "14U",
+    "98": "14U",
+    "99": "14U",
+    "100": "14U",
+    "101": "14U",
+    "102": "15U",
+    "103": "15U",
+    "104": "18U",
+    "105": "18U",
+    "106": "18U",
+    "107": "18U",
+    "108": "18U",
+    "109": "18U",
+    "110": "18U",
+    "111": "12U - Girls",
+    "112": "14U - Girls",
+    "113": "10U",
+    "114": "10U",
+    "115": "10U",
+    "116": "10U",
+    "117": "10U",
+    "118": "10U",
+    "119": "10U",
+    "120": "12U",
+    "121": "12U",
+    "122": "12U",
+    "123": "10U",
+    "124": "10U",
+    "125": "14U",
+    "126": "14U",
+    "127": "18U",
+    "128": "15U",
+    "129": "14U",
+    "130": "14U",
+    "131": "15U",
+    "132": "15U",
+    "133": "18U",
+    "134": "18U",
+    "135": "18U",
+    "136": "18U",
+    "137": "10U",
+    "138": "10U",
+    "139": "12U",
+    "140": "12U",
+    "141": "8U",
+    "142": "8U",
+    "143": "10U",
+    "144": "10U",
+    "145": "10U",
+    "146": "10U",
+    "147": "10U",
+    "148": "10U",
+    "149": "12U",
+    "150": "12U",
+    "151": "12U",
+    "152": "12U",
+    "153": "14U",
+    "154": "14U",
+    "155": "14U",
+    "156": "14U",
+    "157": "14U",
+    "158": "15U",
+    "159": "15U",
+    "160": "15U",
+    "161": "18U",
+    "162": "18U",
+    "163": "18U",
+    "164": "18U",
+    "165": "18U",
+    "166": "18U",
+    "167": "18U",
+    "168": "18U",
+    "169": "18U",
+    "170": "Girls Varsity",
+    "171": "Girls Varsity",
+    "172": "Girls Varsity",
+    "173": "Girls Varsity"
+  },
+  "registration_basis": "Unique union of scored game appearances, tournament standings, and explicit Shakopee team roster; no duplicate team/tournament pairs",
+  "field_codes_by_tournament": {
+    "2": {
+      "SHS Field 7B": 172,
+      "SHS Field 7A": 171,
+      "SHS Field 1": 1,
+      "SHS Field 2": 2,
+      "SHS Field 3": 3,
+      "SHS Field 4": 4,
+      "SHS Field 5": 5,
+      "SHS Field 6": 6
+    },
+    "3": {
+      "MID Indoor Field 1": 1,
+      "MID Indoor Field 2": 2,
+      "MID Outdoor Field 3": 3,
+      "MID Outdoor Field 4": 4,
+      "MID Indoor Quad Field 1A": 111,
+      "MID Indoor Quad Field 1B": 112,
+      "MID Indoor Quad Field 2A": 121,
+      "MID Indoor Quad Field 2B": 122
+    },
+    "4": {
+      "AUG Field 1": 1,
+      "AUG Field 2": 2,
+      "AUG Field 3": 3,
+      "AUG Field 4": 4
+    },
+    "5": {
+      "END Field 1": 1,
+      "END Field 2": 2
+    },
+    "6": {
+      "END Field 1": 1,
+      "END Field 2": 2
+    },
+    "7": {
+      "PHS Field 2": 2,
+      "PHS F1-A": 111,
+      "PHS F2-A": 121,
+      "PHS Field 1": 1
+    },
+    "8": {
+      "CON Field 5": 5,
+      "CON Field 1": 1,
+      "CON Field 2": 2,
+      "CON Field 4": 4,
+      "CON Field 3": 3
+    }
+  },
+  "standings_team_event_pairs_without_games": [],
+  "notes": [
+    {
+      "file": "2026_Ultimare_Warfare_7on7_Face_off__10U_12U__Standings_and_Results.xlsx",
+      "row": 23,
+      "issue": "Bracket placeholders resolved from scored semifinals",
+      "original": [
+        "Bracket Winner B1",
+        "Bracket Winner B2"
+      ],
+      "resolved": [
+        "Iowa Flex",
+        "Sanford Sports"
+      ]
+    },
+    {
+      "file": "2026_Ultimare_Warfare_7on7_Face_off__10U_12U__Standings_and_Results.xlsx",
+      "row": 43,
+      "issue": "Bracket placeholders resolved from scored semifinals",
+      "original": [
+        "Bracket Winner B1",
+        "Bracket Winner B2"
+      ],
+      "resolved": [
+        "Sanford Sports",
+        "Iowa Flex"
+      ]
+    },
+    {
+      "gameid": 397,
+      "issue": "Conflicting field labels in duplicate cross-division listings; field set null"
+    },
+    {
+      "gameid": 399,
+      "issue": "Conflicting field labels in duplicate cross-division listings; field set null"
+    },
+    {
+      "gameid": 401,
+      "issue": "Conflicting field labels in duplicate cross-division listings; field set null"
+    },
+    {
+      "gameid": 425,
+      "issue": "Conflicting field labels in duplicate cross-division listings; field set null"
+    },
+    {
+      "gameid": 427,
+      "issue": "Conflicting field labels in duplicate cross-division listings; field set null"
+    },
+    {
+      "gameid": 428,
+      "issue": "Conflicting field labels in duplicate cross-division listings; field set null"
+    }
+  ],
+  "assumptions": [
+    "Shakopee: use completed games in main export, not overlapping Revised/Sheet1 schedules. Carry forward October 3 date through blank/Champ cells. Shakopee grade-age mapping and team order match existing SQL seed. October short names mapped to existing SQL seed (Blue and Light Blue in 2nd-3rd both map to Light Blue).",
+    "Tournament standings rows are used for team discovery, not scores; scores come from game listings only.",
+    "Team identity: case-insensitive exact name plus age/girls division; preserve color variants; do not merge uncertain aliases. Display names omit converter-added division suffixes; original source identifiers (including Shakopee seed names and embedded age identifiers) are retained. Resolve teams by tid, not name.",
+    "U divisions: max_age is numeric label, not verified eligibility; min_age unknown (null). Girls Varsity ages unknown. Distinct division IDs preserve labels via this report only. Crossover categories retain separate IDs.",
+    "Ultimate Warfare exports kept as separate tournament sessions because dates differ. Great Lakes title year inferred from game dates.",
+    "Tournament field labels encoded as integers (simple field numbers unchanged; lettered codes 100+10*number+letter position); duplicate crossovers with conflicting field labels use null.",
+    "Tournament exports do not designate home/away; first listed team is home for schema purposes.",
+    "Referees omitted (null) to avoid publishing personal names; no contact or player data exported. Use --include-referees only for an approved private dataset.",
+    "Younger Ultimate Warfare bracket placeholders resolved using winners of scored semifinal games B1 and B2.",
+    "Output is a complete replacement seed, not an append to existing data. Do not run current DROP TABLE migration against a populated database."
+  ]
+}

@@ -1,0 +1,694 @@
+[
+  {
+    "tid": 1,
+    "name": "K1-T1-Lime Green"
+  },
+  {
+    "tid": 2,
+    "name": "Flowers K-1st-T2-Green"
+  },
+  {
+    "tid": 3,
+    "name": "K1-T3-Blue"
+  },
+  {
+    "tid": 4,
+    "name": "K1-T4-Red"
+  },
+  {
+    "tid": 5,
+    "name": "K1-T5-Black"
+  },
+  {
+    "tid": 6,
+    "name": "2nd-3rd-T1-Neon Bolts"
+  },
+  {
+    "tid": 7,
+    "name": "2nd-3rd-T2-Grey"
+  },
+  {
+    "tid": 8,
+    "name": "2nd-3rd-T3-Hunter Green (Mean Green)"
+  },
+  {
+    "tid": 9,
+    "name": "2nd-3rd-T4-Light Blue"
+  },
+  {
+    "tid": 10,
+    "name": "2nd-3rd-T5-White"
+  },
+  {
+    "tid": 11,
+    "name": "2nd-3rd-T6-Purple"
+  },
+  {
+    "tid": 12,
+    "name": "2nd-3rd-T7-Orange"
+  },
+  {
+    "tid": 13,
+    "name": "2nd-3rd-T8-Yellow"
+  },
+  {
+    "tid": 14,
+    "name": "Girls 4th-5th-T1-Pink"
+  },
+  {
+    "tid": 15,
+    "name": "Girls 4th-5th-T2-Purple"
+  },
+  {
+    "tid": 16,
+    "name": "Girls 4th-5th-T3-Red"
+  },
+  {
+    "tid": 17,
+    "name": "Girls 6th-8th-T1-Black"
+  },
+  {
+    "tid": 18,
+    "name": "Girls 6th-8th-T2-Lime Green"
+  },
+  {
+    "tid": 19,
+    "name": "Girls 6th-8th-T3-Orange"
+  },
+  {
+    "tid": 20,
+    "name": "MN GRIND"
+  },
+  {
+    "tid": 21,
+    "name": "SF Sharks"
+  },
+  {
+    "tid": 22,
+    "name": "ETS"
+  },
+  {
+    "tid": 23,
+    "name": "SF Sharks"
+  },
+  {
+    "tid": 24,
+    "name": "GRIND 701"
+  },
+  {
+    "tid": 25,
+    "name": "MN GRIND"
+  },
+  {
+    "tid": 26,
+    "name": "MN ICE"
+  },
+  {
+    "tid": 27,
+    "name": "MN GO GET IT"
+  },
+  {
+    "tid": 28,
+    "name": "Jsizzles"
+  },
+  {
+    "tid": 29,
+    "name": "MN GO GET IT"
+  },
+  {
+    "tid": 30,
+    "name": "Iowa Savages"
+  },
+  {
+    "tid": 31,
+    "name": "Showtime"
+  },
+  {
+    "tid": 32,
+    "name": "MFA Made"
+  },
+  {
+    "tid": 33,
+    "name": "MN ICE"
+  },
+  {
+    "tid": 34,
+    "name": "SF Sharks"
+  },
+  {
+    "tid": 35,
+    "name": "MN Phenom"
+  },
+  {
+    "tid": 36,
+    "name": "GRIND 701"
+  },
+  {
+    "tid": 37,
+    "name": "MN GRIND"
+  },
+  {
+    "tid": 38,
+    "name": "612 Promise"
+  },
+  {
+    "tid": 39,
+    "name": "MN GRIND"
+  },
+  {
+    "tid": 40,
+    "name": "MN ICE"
+  },
+  {
+    "tid": 41,
+    "name": "ETS"
+  },
+  {
+    "tid": 42,
+    "name": "612 Promise"
+  },
+  {
+    "tid": 43,
+    "name": "MN Hitmen"
+  },
+  {
+    "tid": 44,
+    "name": "SF Sharks"
+  },
+  {
+    "tid": 45,
+    "name": "GRIND 701"
+  },
+  {
+    "tid": 46,
+    "name": "MN GRIND PREP"
+  },
+  {
+    "tid": 47,
+    "name": "GRIND Seniors"
+  },
+  {
+    "tid": 48,
+    "name": "Sanford Sports"
+  },
+  {
+    "tid": 49,
+    "name": "C4 Athletics"
+  },
+  {
+    "tid": 50,
+    "name": "MN GO GET IT"
+  },
+  {
+    "tid": 51,
+    "name": "MN GRIND GOLD"
+  },
+  {
+    "tid": 52,
+    "name": "Air Raid"
+  },
+  {
+    "tid": 53,
+    "name": "GRIND 701-Nitro"
+  },
+  {
+    "tid": 54,
+    "name": "MN GRIND BLACK"
+  },
+  {
+    "tid": 55,
+    "name": "E7 United"
+  },
+  {
+    "tid": 56,
+    "name": "MN Elite Gold"
+  },
+  {
+    "tid": 57,
+    "name": "GRIND 701-Octane"
+  },
+  {
+    "tid": 58,
+    "name": "MN ICE"
+  },
+  {
+    "tid": 59,
+    "name": "MN Elite Black"
+  },
+  {
+    "tid": 60,
+    "name": "MFA Made"
+  },
+  {
+    "tid": 61,
+    "name": "Wisconsin Bombers"
+  },
+  {
+    "tid": 62,
+    "name": "SF Sharks-White"
+  },
+  {
+    "tid": 63,
+    "name": "Iowa Savages"
+  },
+  {
+    "tid": 64,
+    "name": "Next Level Athletes"
+  },
+  {
+    "tid": 65,
+    "name": "MN GRIND"
+  },
+  {
+    "tid": 66,
+    "name": "Sanford Sports - Red"
+  },
+  {
+    "tid": 67,
+    "name": "MN GO GET IT"
+  },
+  {
+    "tid": 68,
+    "name": "MFA Made"
+  },
+  {
+    "tid": 69,
+    "name": "SF Sharks"
+  },
+  {
+    "tid": 70,
+    "name": "MN ICE"
+  },
+  {
+    "tid": 71,
+    "name": "Sanford Sports - Black"
+  },
+  {
+    "tid": 72,
+    "name": "GRIND 701"
+  },
+  {
+    "tid": 73,
+    "name": "Showtime"
+  },
+  {
+    "tid": 74,
+    "name": "Superstars"
+  },
+  {
+    "tid": 75,
+    "name": "MN Elite"
+  },
+  {
+    "tid": 76,
+    "name": "E7 United"
+  },
+  {
+    "tid": 77,
+    "name": "Iowa Savages"
+  },
+  {
+    "tid": 78,
+    "name": "SF Sharks"
+  },
+  {
+    "tid": 79,
+    "name": "MN GRIND"
+  },
+  {
+    "tid": 80,
+    "name": "SF Sharks"
+  },
+  {
+    "tid": 81,
+    "name": "MN GRIND"
+  },
+  {
+    "tid": 82,
+    "name": "Iowa Savages"
+  },
+  {
+    "tid": 83,
+    "name": "Iowa Flex"
+  },
+  {
+    "tid": 84,
+    "name": "Apex Air"
+  },
+  {
+    "tid": 85,
+    "name": "Nebraska Redwolves"
+  },
+  {
+    "tid": 86,
+    "name": "Level Up"
+  },
+  {
+    "tid": 87,
+    "name": "Wisco Boyz"
+  },
+  {
+    "tid": 88,
+    "name": "Midwest Beast Mode"
+  },
+  {
+    "tid": 89,
+    "name": "Iowa Flex Black"
+  },
+  {
+    "tid": 90,
+    "name": "Iowa Flex White"
+  },
+  {
+    "tid": 91,
+    "name": "Apex Air"
+  },
+  {
+    "tid": 92,
+    "name": "Level Up"
+  },
+  {
+    "tid": 93,
+    "name": "Nebraska Redwolves"
+  },
+  {
+    "tid": 94,
+    "name": "Level Up"
+  },
+  {
+    "tid": 95,
+    "name": "Paramount Elite"
+  },
+  {
+    "tid": 96,
+    "name": "Nebraska Redwolves"
+  },
+  {
+    "tid": 97,
+    "name": "Iowa Flex White"
+  },
+  {
+    "tid": 98,
+    "name": "Iowa Flex Black"
+  },
+  {
+    "tid": 99,
+    "name": "Midwest Beast Mode"
+  },
+  {
+    "tid": 100,
+    "name": "Apex Air"
+  },
+  {
+    "tid": 101,
+    "name": "Wisco Boyz"
+  },
+  {
+    "tid": 102,
+    "name": "Iowa Flex"
+  },
+  {
+    "tid": 103,
+    "name": "Rip City Icon"
+  },
+  {
+    "tid": 104,
+    "name": "Iowa Flex"
+  },
+  {
+    "tid": 105,
+    "name": "Paramount Elite"
+  },
+  {
+    "tid": 106,
+    "name": "SF Sharks"
+  },
+  {
+    "tid": 107,
+    "name": "Level Up"
+  },
+  {
+    "tid": 108,
+    "name": "MN Grind"
+  },
+  {
+    "tid": 109,
+    "name": "Rip City Legends"
+  },
+  {
+    "tid": 110,
+    "name": "Midwest Beast Mode"
+  },
+  {
+    "tid": 111,
+    "name": "Lady Savages"
+  },
+  {
+    "tid": 112,
+    "name": "Iowa Savage"
+  },
+  {
+    "tid": 113,
+    "name": "Grind 10U White"
+  },
+  {
+    "tid": 114,
+    "name": "Minneapolis Kings Blue"
+  },
+  {
+    "tid": 115,
+    "name": "Grind 10U Black"
+  },
+  {
+    "tid": 116,
+    "name": "Minneapolis Kings Green"
+  },
+  {
+    "tid": 117,
+    "name": "Grind Prep"
+  },
+  {
+    "tid": 118,
+    "name": "Grind 8U White"
+  },
+  {
+    "tid": 119,
+    "name": "Jimmy Lee"
+  },
+  {
+    "tid": 120,
+    "name": "Iowa Flex"
+  },
+  {
+    "tid": 121,
+    "name": "Sanford Sports"
+  },
+  {
+    "tid": 122,
+    "name": "Wisco Elite"
+  },
+  {
+    "tid": 123,
+    "name": "Sanford Sports"
+  },
+  {
+    "tid": 124,
+    "name": "MN GRIND Travel"
+  },
+  {
+    "tid": 125,
+    "name": "Iowa Flex"
+  },
+  {
+    "tid": 126,
+    "name": "Wisco Elite"
+  },
+  {
+    "tid": 127,
+    "name": "MN Air Raid"
+  },
+  {
+    "tid": 128,
+    "name": "Wisco Elite"
+  },
+  {
+    "tid": 129,
+    "name": "MSP North"
+  },
+  {
+    "tid": 130,
+    "name": "Team Robinson"
+  },
+  {
+    "tid": 131,
+    "name": "Team GUTS"
+  },
+  {
+    "tid": 132,
+    "name": "TFP Flite Boyz"
+  },
+  {
+    "tid": 133,
+    "name": "TFP Flite Boyz"
+  },
+  {
+    "tid": 134,
+    "name": "812 Dreamerz"
+  },
+  {
+    "tid": 135,
+    "name": "4 Vert Boyz"
+  },
+  {
+    "tid": 136,
+    "name": "Team Robinson White"
+  },
+  {
+    "tid": 137,
+    "name": "Renegades"
+  },
+  {
+    "tid": 138,
+    "name": "Circle City Elite Black Panthers"
+  },
+  {
+    "tid": 139,
+    "name": "MSP North"
+  },
+  {
+    "tid": 140,
+    "name": "NWI Hawks"
+  },
+  {
+    "tid": 141,
+    "name": "Phenom Elite"
+  },
+  {
+    "tid": 142,
+    "name": "Energy"
+  },
+  {
+    "tid": 143,
+    "name": "Hitmen"
+  },
+  {
+    "tid": 144,
+    "name": "MPLS Kings Green"
+  },
+  {
+    "tid": 145,
+    "name": "MPLS Kings Blue"
+  },
+  {
+    "tid": 146,
+    "name": "Recruit Ready"
+  },
+  {
+    "tid": 147,
+    "name": "Jsizzles Elite"
+  },
+  {
+    "tid": 148,
+    "name": "Revolution"
+  },
+  {
+    "tid": 149,
+    "name": "QBFT Elite"
+  },
+  {
+    "tid": 150,
+    "name": "Hitmen"
+  },
+  {
+    "tid": 151,
+    "name": "Recruit Ready"
+  },
+  {
+    "tid": 152,
+    "name": "Revolution"
+  },
+  {
+    "tid": 153,
+    "name": "Hitmen"
+  },
+  {
+    "tid": 154,
+    "name": "NLA Chicago"
+  },
+  {
+    "tid": 155,
+    "name": "QBFT Elite"
+  },
+  {
+    "tid": 156,
+    "name": "Revolution"
+  },
+  {
+    "tid": 157,
+    "name": "Next Level Athletes"
+  },
+  {
+    "tid": 158,
+    "name": "Recruit Ready"
+  },
+  {
+    "tid": 159,
+    "name": "Hitmen"
+  },
+  {
+    "tid": 160,
+    "name": "Revolution"
+  },
+  {
+    "tid": 161,
+    "name": "Revolution"
+  },
+  {
+    "tid": 162,
+    "name": "MN Elite"
+  },
+  {
+    "tid": 163,
+    "name": "Recruit Ready"
+  },
+  {
+    "tid": 164,
+    "name": "MFA Made West"
+  },
+  {
+    "tid": 165,
+    "name": "NLA Chicago"
+  },
+  {
+    "tid": 166,
+    "name": "MFA Made North"
+  },
+  {
+    "tid": 167,
+    "name": "Jack Boyz"
+  },
+  {
+    "tid": 168,
+    "name": "Hitmen"
+  },
+  {
+    "tid": 169,
+    "name": "Chippewa Valley"
+  },
+  {
+    "tid": 170,
+    "name": "Kansas City Heat"
+  },
+  {
+    "tid": 171,
+    "name": "Midwest Beast Mode"
+  },
+  {
+    "tid": 172,
+    "name": "Minnesota Motion"
+  },
+  {
+    "tid": 173,
+    "name": "MN Grind"
+  }
+]
