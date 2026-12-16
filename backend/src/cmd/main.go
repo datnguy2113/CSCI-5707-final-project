@@ -50,7 +50,7 @@ func main() {
 
 	// Stat
 	statRepo := stat.NewRepository(pool)
-	statService := stat.NewService(statRepo)
+	statService := stat.NewService(statRepo, *teamService)
 	statHandler := stat.NewHandler(statService)
 
 	mux.HandleFunc("GET /tournament/all", tournamentHandler.GetAllTournaments)
