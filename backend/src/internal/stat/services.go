@@ -9,6 +9,7 @@ type StatService interface {
 	getAvgScoresByTournamentId(id int64) ([]AvgScore, error)
 	getScoreByTeamIdAndTournamentId(tid int64, tourid int64) ([]Score, error)
 	getStandingByTeamIdInTournamentId(tid int64, tourid int64) (Standing, error)
+	getAverageScoreOfDivisionByTournamentId(tourid int64) ([]AvgScoreByDivision, error)
 }
 
 type Service struct {
@@ -35,6 +36,10 @@ func (s *Service) getAvgScoresByTournamentId(id int64) ([]AvgScore, error) {
 
 func (s *Service) getScoreByTeamIdAndTournamentId(tid int64, tourid int64) ([]Score, error) {
 	return s.repo.getScoreByTeamIdAndTournamentId(tid, tourid)
+}
+
+func (s *Service) getAverageScoreOfDivisionByTournamentId(tourid int64) ([]AvgScoreByDivision, error) {
+	return s.repo.getAverageScoreByDivisionInTournament(tourid)
 }
 
 func (s *Service) getStandingByTeamIdInTournamentId(tid int64, tourid int64) (Standing, error) {
