@@ -17,6 +17,28 @@ func NewHandler(service StatService) *Handler {
 	}
 }
 
+func (h *Handler) GetAvgScoreOfDivisionByTournamentId(w http.ResponseWriter, r *http.Request) {
+	query := r.URL.Query()
+	tourid, err := strconv.ParseInt(query.Get("tourid"), 10, 64)
+	if err != nil {
+		fmt.Println("Error in handler layer")
+		fmt.Println(err)
+	}
+	avgScores, err := h.Service.getAverageScoreOfDivisionByTournamentId(tourid)
+	if err != nil {
+		fmt.Println("Error in handler layer")
+	}
+	body := &AvgScoreByDivisionResponse{
+		AvgScores: avgScores,
+	}
+	response, err := json.Marshal(&body)
+	if err != nil {
+		fmt.Println("Error in handler")
+		fmt.Println(err)
+	}
+	w.Write(response)
+}
+
 func (h *Handler) GetStandingByTeamIdAndTournamentId(w http.ResponseWriter, r *http.Request) {
 	query := r.URL.Query()
 	tourid, err := strconv.ParseInt(query.Get("tourid"), 10, 64)
