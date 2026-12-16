@@ -27,6 +27,7 @@ const Chart = ({bars} : ChartType) => {
                                 height={h}
                                 x={x}
                                 y={y}
+                                rx={8}
                             />
                             <text
                                 x={x + w/2}
@@ -43,7 +44,7 @@ const Chart = ({bars} : ChartType) => {
                                 dominantBaseline="middle"
                                 transformOrigin={`${x + w/2} ${y + h + 100}`}
                                 transform={`rotate(-80)`}
-                                
+
                             >{bar.xLabel}</text>
                         </g>
                         )
