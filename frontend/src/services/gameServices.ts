@@ -6,4 +6,6 @@ const gameService = {
     getByTournamentId: async (id: number) => {
         return (await api.get<{games: Game[]}>(`/game?tourid=${id}`)).games;
     }
-}
+};
+
+export default gameService;
