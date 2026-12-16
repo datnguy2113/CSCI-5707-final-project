@@ -10,6 +10,7 @@ import type { Game } from "../components/UI/cards/GameCard";
 import GameList from "../components/UI/lists/GameList";
 import fetchGamesPlayedByTeamIdAndTournamentId from "../utils/fetchGamePlayedByTeamIdAndTournamentId";
 import ShowWLContexts from "../contexts/ShowWLContext";
+import StandingInfor from "../components/UI/Standing";
 
 const TeamPage = () => {
     const {tid} = useParams();
@@ -18,16 +19,21 @@ const TeamPage = () => {
     const [searchParam, setSearchParam] = useSearchParams();
     const [games, setGames] = useState<Game[]>([]);
     const urlList = useContext(UrlContext) as UrlList;
+    const tourid = Number(searchParam.get("tourid"));
     useEffect(() => {
         fetchTeamById(urlList.teamURL + `/${tid}`).then(team => setTeam(team));
-        fetchScoresByTeamIdAndTournamentId(urlList.statURL + `/score?tourid=${searchParam.get("tourid")}&tid=${tid}`)
+        fetchScoresByTeamIdAndTournamentId(urlList.statURL + `/score?tourid=${tourid}&tid=${tid}`)
         .then(scores => setScores(scores));
-        fetchGamesPlayedByTeamIdAndTournamentId(urlList.gameURL + `/team/${tid}?tourid=${searchParam.get("tourid")}`)
+        fetchGamesPlayedByTeamIdAndTournamentId(urlList.gameURL + `/team/${tid}?tourid=${tourid}`)
         .then(games => setGames(games));
     }, []);
     return (
         <div>
             <p className="font-bold text-3xl">{team && team.name}</p>
+            <StandingInfor
+                tid={Number(tid)}
+                tourid={tourid}
+            />
             <Chart
                     bars={scores.map((score, i) => {
                         return {
