@@ -1,4 +1,3 @@
-"""Convert the eight project workbooks into table.sql-shaped JSON. Python 3.10+."""
 import argparse, collections, datetime as dt, json, re
 from pathlib import Path
 from openpyxl import load_workbook
