@@ -26,6 +26,7 @@ func (r *Repository) getAverageScoreByDivisionInTournament(tourid int64) ([]AvgS
 		S.gameid = G.gameid AND
 		G.divid = D.divid
 		GROUP BY D.divid
+		ORDER BY D.min_age
 	`, tourid);
 	for rows.Next() {
 		var avgScore AvgScoreByDivision
