@@ -29,7 +29,7 @@ func (r *Repository) getAverageScoreByDivisionInTournament(tourid int64) ([]AvgS
 	`, tourid);
 	for rows.Next() {
 		var avgScore AvgScoreByDivision
-		err = rows.Scan(&avgScore.DivId, &avgScore.MinAge, &avgScore.MaxAge, &avgScores)
+		err = rows.Scan(&avgScore.DivId, &avgScore.MinAge, &avgScore.MaxAge, &avgScore.AvgScore)
 		if err != nil {
 			fmt.Println("Error in repo layer")
 			fmt.Println(err)
