@@ -63,7 +63,7 @@ VALUES
     ('K1-T5-Black'),
     ('2nd-3rd-T1-Neon Bolts'),
     ('2nd-3rd-T2-Grey'),
-    ('2nd-3rd-T3-Hunter Green (Mean Green)'),
+    ('2nd-3rd-T3-Hunter Green'),
     ('2nd-3rd-T4-Light Blue'),
     ('2nd-3rd-T5-White'),
     ('2nd-3rd-T6-Purple'),
