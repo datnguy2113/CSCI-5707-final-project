@@ -4,6 +4,10 @@ type AvgScoresResponse struct {
 	AvgScores []AvgScore `json:"avg_scores"`
 }
 
+type AvgScoreByDivisionResponse struct {
+	AvgScores []AvgScoreByDivision `json:"avg_scores"`
+}
+
 type ScoresResponse struct {
 	Scores []Score `json:"scores"`
 }
