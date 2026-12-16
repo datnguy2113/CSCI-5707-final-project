@@ -1,6 +1,11 @@
 package stat
 
-import "fmt"
+import (
+	"cmp"
+	"final_project/src/internal/team"
+	"fmt"
+	"slices"
+)
 
 
 type StatService interface {
@@ -10,15 +15,18 @@ type StatService interface {
 	getScoreByTeamIdAndTournamentId(tid int64, tourid int64) ([]Score, error)
 	getStandingByTeamIdInTournamentId(tid int64, tourid int64) (Standing, error)
 	getAverageScoreOfDivisionByTournamentId(tourid int64) ([]AvgScoreByDivision, error)
+	getRankByTournamentId(tourid int64) ([]Rank, error)
 }
 
 type Service struct {
 	repo *Repository
+	teamService team.TeamService
 }
 
-func NewService(repo *Repository) *Service {
+func NewService(repo *Repository, teamService team.Service) *Service {
 	return &Service{
 		repo: repo,
+		teamService: &teamService,
 	}
 }
 
@@ -55,4 +63,36 @@ func (s *Service) getStandingByTeamIdInTournamentId(tid int64, tourid int64) (St
 		Wins: wins,
 		Losses: numGame - wins,
 	}, err
+}
+
+func (s *Service) getRankByTournamentId(tourid int64) ([]Rank, error) {
+	teams, err := s.teamService.GetTeamsByTournamentId(tourid)
+	if err != nil {
+		fmt.Println("Error in service layer")
+	}
+	var ranks []Rank
+	for _, team := range teams {
+		tid := team.Tid
+		wins, err := s.repo.getNumberOfWinsByTeamIdInTournamentId(tid, tourid)
+		if err != nil {
+			fmt.Println("Error in service layer")
+		}
+		numGame, err := s.repo.getNumberOfGamesPlayedByTeamInTournament(tid, tourid)
+		if err != nil {
+			fmt.Println("Error in service layer")
+		}
+		losses := numGame - wins
+		winRate := wins/numGame
+		ranks = append(ranks, Rank{
+			Tid: tid,
+			Wins: int(wins),
+			Losses: int(losses),
+			TeamName: team.Name,
+			WinRate: float64(winRate),
+		})
+	}
+	slices.SortFunc(ranks, func(a, b Rank) int {
+		return cmp.Compare(a.WinRate, b.WinRate)
+	})
+	return ranks, err
 }
