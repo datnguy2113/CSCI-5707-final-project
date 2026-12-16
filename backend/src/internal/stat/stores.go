@@ -17,6 +17,28 @@ func NewRepository(db *pgxpool.Pool) *Repository {
 	}
 }
 
+func (r *Repository) getAverageScoreByDivisionInTournament(tourid int64) ([]AvgScoreByDivision, error) {
+	var avgScores []AvgScoreByDivision
+	rows, err := r.db.Query(context.Background(), `
+		SELECT D.divid, D.min_age, D.max_age, AVG (S.score) as avg_score
+		FROM Games G, Stats S, Divisions D
+		WHERE G.tourid = ($1) AND
+		S.gameid = G.gameid AND
+		G.divid = D.divid
+		GROUP BY D.divid
+	`, tourid);
+	for rows.Next() {
+		var avgScore AvgScoreByDivision
+		err = rows.Scan(&avgScore.DivId, &avgScore.MinAge, &avgScore.MaxAge, &avgScores)
+		if err != nil {
+			fmt.Println("Error in repo layer")
+			fmt.Println(err)
+		}
+		avgScores = append(avgScores, avgScore)
+	}
+	return avgScores, err
+}
+
 func (r *Repository) getNumberOfGamesPlayedByTeamInTournament(tid int64, tourid int64)(int64, error) {
 	var count int64
 	err := r.db.QueryRow(context.Background(), `
@@ -30,7 +52,6 @@ func (r *Repository) getNumberOfGamesPlayedByTeamInTournament(tid int64, tourid 
 		fmt.Println(err)
 	}
 	return count, err
-	
 }
 
 func (r *Repository) getNumberOfWinsByTeamIdInTournamentId(id int64, tourid int64) (int64, error) {
