@@ -26,7 +26,9 @@ type GameStat struct {
 
 type GameRecord struct {
 	GameId int64 `json:"gameId"`
-	Date time.Time `json:"date"`
+	Day int `json:"day"`
+	Month int `json:"month"`
+	Year int `json:"year"`
 	HomeTeamId int64 `json:"home_team_id"`
 	HomeTeamName string `json:"home_team_name"`
 	HomeTeamScore int	`json:"home_team_score"`
