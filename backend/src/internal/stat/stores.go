@@ -93,12 +93,13 @@ func (r *Repository) getScoreByTeamIdAndTournamentId(tid int64, tourid int64) ([
 	var scores []Score
 	rows, err := r.db.Query(context.Background(), `
 		SELECT T.tid, T.name, S.score
-		FROM Stats S, Games G, Teams T
+		FROM Stats S, Games G, Teams T, Dates D
 		WHERE S.tid = ($1) AND
 		G.tourid = ($2) AND
+		G.dateid = D.dateid AND
 		S.gameid = G.gameid AND
 		T.tid = ($1)
-		ORDER BY G.date, G.gameid
+		ORDER BY D.year, D.month, D.day
 	`, tid, tourid)
 	if err != nil {
 		fmt.Println("Error in repo layer")
@@ -116,10 +117,10 @@ func (r *Repository) getScoreByTeamIdAndTournamentId(tid int64, tourid int64) ([
 	return scores, err
 }
 
-func (r *Repository) getAvgScoreByTournamentId(id int64) ([]AvgScore, error) {
-	var avgScores []AvgScore
+func (r *Repository) getAvgScoreByTournamentId(id int64) ([]AvgScoreByTeam, error) {
+	var avgScores []AvgScoreByTeam
 	rows, err := r.db.Query(context.Background(), `
-		SELECT T.tid, T.name, AVG (S.score) AS avg_score
+		SELECT T.tid, T.name, T.is_boy, AVG (S.score) AS avg_score
 		FROM Stats S, Teams T, Games G, Registers R
 		WHERE G.tourid = ($1) AND
 		R.tourid = ($1) AND
@@ -135,8 +136,8 @@ func (r *Repository) getAvgScoreByTournamentId(id int64) ([]AvgScore, error) {
 		fmt.Println(err)
 	}
 	for rows.Next() {
-		var avgScore AvgScore
-		err := rows.Scan(&avgScore.Tid, &avgScore.Name, &avgScore.AvgScore)
+		var avgScore AvgScoreByTeam
+		err := rows.Scan(&avgScore.Tid, &avgScore.Name, &avgScore.IsBoy, &avgScore.AvgScore)
 		if err != nil {
 			fmt.Println("Error in repo layer")
 			fmt.Println(err)
