@@ -24,7 +24,7 @@ const (
 
 func main() {
 	if err := godotenv.Load(); err != nil {
-		log.Fatalf("error loading .env file: %v", err)
+		log.Println("no .env file, using system environment variables")
 	}
 	pool, err := pgxpool.New(context.Background(), os.Getenv("DB_URL"))
 	if err != nil {
