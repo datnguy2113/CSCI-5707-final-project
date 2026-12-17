@@ -3,7 +3,7 @@ package team
 type TeamService interface {
 	getTeamById(id int64) (Team,error)
 	createTeam(req CreateTeamRequest) (int64, error)
-	getTeamsByTournamentId(id int64) ([]Team, error)
+	GetTeamsByTournamentId(id int64) ([]Team, error)
 }
 
 
@@ -17,7 +17,7 @@ func NewService(repo *Repository) *Service {
 	}
 }
 
-func (s *Service) getTeamsByTournamentId(id int64) ([]Team, error) {
+func (s *Service) GetTeamsByTournamentId(id int64) ([]Team, error) {
 	return s.repo.getTeamsByTournamentId(id)
 }
 

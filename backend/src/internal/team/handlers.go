@@ -25,7 +25,7 @@ func (h *Handler) GetTeamsByTournamentId(w http.ResponseWriter, r *http.Request)
 		fmt.Println("Error in handler")
 		fmt.Println(err)
 	}
-	teams, err := h.service.getTeamsByTournamentId(tourid)
+	teams, err := h.service.GetTeamsByTournamentId(tourid)
 	if err != nil {
 		fmt.Println("Error in handler")
 	}
