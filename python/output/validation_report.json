@@ -3,6 +3,7 @@
     "tournaments": 8,
     "teams": 173,
     "divisions": 15,
+    "dates": 16,
     "registers": 238,
     "games": 588,
     "stats": 1176
@@ -42,7 +43,7 @@
     }
   },
   "duplicate_crossover_rows_removed": 6,
-  "validation": "PASS: exact SQL column names, unique primary keys (including Registers), all foreign keys resolve, every game team is registered, exactly two scores per game with correct team IDs",
+  "validation": "PASS: exact SQL column names, unique primary keys, unique valid calendar dates, all foreign keys resolve, team categories agree with division headings, every game team is registered, exactly two scores per game with correct team IDs",
   "null_fields": 21,
   "null_referees": 588,
   "division_labels": {
@@ -237,6 +238,84 @@
     "172": "Girls Varsity",
     "173": "Girls Varsity"
   },
+  "category_counts": {
+    "boys_open_teams": 155,
+    "girls_teams": 18
+  },
+  "category_by_tournament": [
+    {
+      "tourid": 1,
+      "tournament": "2026 Shakopee Flag Football",
+      "boys_open_registrations": 13,
+      "girls_registrations": 6,
+      "boys_open_games": 59,
+      "girls_games": 22,
+      "has_both": true
+    },
+    {
+      "tourid": 2,
+      "tournament": "2026 Battle of the North 7on7 Showcase",
+      "boys_open_registrations": 57,
+      "girls_registrations": 6,
+      "boys_open_games": 135,
+      "girls_games": 10,
+      "has_both": true
+    },
+    {
+      "tourid": 3,
+      "tournament": "2026 MidAmerican Madness 7on7 Championships",
+      "boys_open_registrations": 41,
+      "girls_registrations": 6,
+      "boys_open_games": 96,
+      "girls_games": 10,
+      "has_both": true
+    },
+    {
+      "tourid": 4,
+      "tournament": "2026 Snow Bowl Flag Football Tournament",
+      "boys_open_registrations": 8,
+      "girls_registrations": 0,
+      "boys_open_games": 19,
+      "girls_games": 0,
+      "has_both": false
+    },
+    {
+      "tourid": 5,
+      "tournament": "2026 Ultimate Warfare 7on7 Face off (10U/12U)",
+      "boys_open_registrations": 8,
+      "girls_registrations": 0,
+      "boys_open_games": 18,
+      "girls_games": 0,
+      "has_both": false
+    },
+    {
+      "tourid": 6,
+      "tournament": "2026 Ultimate Warfare 7on7 Face off (14U/15U/18U)",
+      "boys_open_registrations": 12,
+      "girls_registrations": 0,
+      "boys_open_games": 27,
+      "girls_games": 0,
+      "has_both": false
+    },
+    {
+      "tourid": 7,
+      "tournament": "2026 Great Lakes Rivals 7on7 Takeover",
+      "boys_open_registrations": 18,
+      "girls_registrations": 0,
+      "boys_open_games": 40,
+      "girls_games": 0,
+      "has_both": false
+    },
+    {
+      "tourid": 8,
+      "tournament": "Midwest Legends 7on7 Classic 2026",
+      "boys_open_registrations": 59,
+      "girls_registrations": 4,
+      "boys_open_games": 143,
+      "girls_games": 9,
+      "has_both": true
+    }
+  ],
   "registration_basis": "Unique union of scored game appearances, tournament standings, and explicit Shakopee team roster; no duplicate team/tournament pairs",
   "field_codes_by_tournament": {
     "2": {
@@ -343,7 +422,9 @@
   "assumptions": [
     "Shakopee: use completed games in main export, not overlapping Revised/Sheet1 schedules. Carry forward October 3 date through blank/Champ cells. Shakopee grade-age mapping and team order match existing SQL seed. October short names mapped to existing SQL seed (Blue and Light Blue in 2nd-3rd both map to Light Blue).",
     "Tournament standings rows are used for team discovery, not scores; scores come from game listings only.",
-    "Team identity: case-insensitive exact name plus age/girls division; preserve color variants; do not merge uncertain aliases. Display names omit converter-added division suffixes; original source identifiers (including Shakopee seed names and embedded age identifiers) are retained. Resolve teams by tid, not name.",
+    "Teams.is_boy is false for explicitly labeled girls divisions (including Girls Varsity and Shakopee girls grades), true for other age/grade divisions following the SQL seed convention. True denotes boys/open, not independently verified athlete gender.",
+    "Dates are unique calendar days across every tournament; first-seen IDs preserve Shakopee date IDs 1–4. Games reference dateid, not a date string.",
+    "Team identity: case-insensitive exact name plus age/girls division; preserve color variants; do not merge uncertain aliases. Display names omit converter-added division suffixes; original source identifiers (including Shakopee seed names and meaningful embedded age identifiers) are retained, except two existing GitHub display-name corrections. Resolve teams by tid, not name.",
     "U divisions: max_age is numeric label, not verified eligibility; min_age unknown (null). Girls Varsity ages unknown. Distinct division IDs preserve labels via this report only. Crossover categories retain separate IDs.",
     "Ultimate Warfare exports kept as separate tournament sessions because dates differ. Great Lakes title year inferred from game dates.",
     "Tournament field labels encoded as integers (simple field numbers unchanged; lettered codes 100+10*number+letter position); duplicate crossovers with conflicting field labels use null.",
