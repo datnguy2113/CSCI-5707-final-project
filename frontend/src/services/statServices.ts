@@ -16,6 +16,9 @@ export const statService = {
     getRankByTournamentId: async (tourid: number) => {
         return (await api.get<Rank[]>(`/stat/rank?tourid=${tourid}`))
     },
+    getRankByGenderTournamentId: async (tourid: number, isBoy: boolean) => {
+        return (await api.get<Rank[]>(`/stat/rank?tourid=${tourid}&sort=${isBoy ? "boy" : "girl"}`))
+    },
     getMonthlyParticipants: async () => {
         return (await api.get<MonthlyParticipants[]>(`/stat/teams_num`))
     }

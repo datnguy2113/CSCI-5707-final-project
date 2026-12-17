@@ -1,8 +1,9 @@
 import useRankListInTournament from "../../../hooks/useRankListInTournament";
+import type { Sort } from "../../../pages/TournamentPage";
 import RankCard from "../cards/RankCard";
 
-const RankList = ({tourid} : {tourid: number}) => {
-    const ranks = useRankListInTournament(tourid)
+const RankList = ({tourid, sort} : {tourid: number, sort: Sort}) => {
+    const ranks = useRankListInTournament(tourid, sort);
 
     return (
         <table className="font-bold text-[1.3rem]">

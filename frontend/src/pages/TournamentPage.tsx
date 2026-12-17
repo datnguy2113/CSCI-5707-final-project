@@ -17,7 +17,7 @@ import useRankListInTournament from "../hooks/useRankListInTournament";
 import DivisionList from "../components/UI/lists/DivisionList";
 
 type State = "games" | "teams" | "rank" | "division";
-type Sort = "none" | "girl" | "boy";
+export type Sort = "none" | "girl" | "boy";
 
 const TournamentPage = () => {
     const {tourid} = useParams();
@@ -35,7 +35,7 @@ const TournamentPage = () => {
     const [sort, setSort] = useState<Sort>("none");
     const avgDivScores = useAvgScoreByDivision(Number(tourid));
     const [avgScores, setAvgScores] = useState<AvgScore[]>([]);
-    const ranks = useRankListInTournament(Number(tourid));
+    const ranks = useRankListInTournament(Number(tourid), sort);
     
 
     const handleUrlChange = (state: State) => {
@@ -190,6 +190,7 @@ const TournamentPage = () => {
                 {
                     state === "rank" && <RankList
                                             tourid={Number(tourid)}
+                                            sort={sort}
                     />
                 }
                 {

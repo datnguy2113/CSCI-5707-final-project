@@ -38,9 +38,22 @@ func (h *Handler) GetRankInTournament(w http.ResponseWriter, r *http.Request) {
 		fmt.Println("Error in handler layer")
 		fmt.Println(err)
 	}
-	ranks, err := h.Service.getRankByTournamentId(tourid)
-	if err != nil {
-		fmt.Println("Error in handler layer")
+	var ranks []Rank
+	sort := query.Get("sort")
+	if sort != "" {
+		var isBoy = false
+		if sort == "boy" {
+			isBoy = true
+		}
+		ranks, err = h.Service.getRankByGenderAndTournamentId(tourid, isBoy)
+		if err != nil {
+			fmt.Println("Error in handler layer")
+		}
+	} else {
+		ranks, err = h.Service.getRankByTournamentId(tourid)
+		if err != nil {
+			fmt.Println("Error in handler layer")
+		}
 	}
 	body, err := json.Marshal(&ranks)
 	if err != nil {

@@ -16,6 +16,7 @@ type StatService interface {
 	getStandingByTeamIdInTournamentId(tid int64, tourid int64) (Standing, error)
 	getAverageScoreOfDivisionByTournamentId(tourid int64) ([]AvgScoreByDivision, error)
 	getRankByTournamentId(tourid int64) ([]Rank, error)
+	getRankByGenderAndTournamentId(tourid int64, isBoy bool) ([]Rank, error)
 	getTeamsNumByMonth() ([]TeamsNumByMonth, error)
 }
 
@@ -76,6 +77,39 @@ func (s *Service) getStandingByTeamIdInTournamentId(tid int64, tourid int64) (St
 
 func (s *Service) getRankByTournamentId(tourid int64) ([]Rank, error) {
 	teams, err := s.teamService.GetTeamsByTournamentId(tourid)
+	if err != nil {
+		fmt.Println("Error in service layer")
+	}
+	var ranks []Rank
+	for _, team := range teams {
+		tid := team.Tid
+		wins, err := s.repo.getNumberOfWinsByTeamIdInTournamentId(tid, tourid)
+		if err != nil {
+			fmt.Println("Error in service layer")
+		}
+		numGame, err := s.repo.getNumberOfGamesPlayedByTeamInTournament(tid, tourid)
+		if err != nil {
+			fmt.Println("Error in service layer")
+		}
+		losses := numGame - wins
+		winRate := float64(wins) / float64(numGame)
+		ranks = append(ranks, Rank{
+			Tid:      tid,
+			Wins:     int(wins),
+			Losses:   int(losses),
+			TeamName: team.Name,
+			WinRate:  winRate,
+			IsBoy:    team.IsBoy,
+		})
+	}
+	slices.SortFunc(ranks, func(a, b Rank) int {
+		return cmp.Compare(b.WinRate, a.WinRate)
+	})
+	return ranks, err
+}
+
+func (s *Service) getRankByGenderAndTournamentId(tourid int64, isBoy bool) ([]Rank, error) {
+	teams, err := s.teamService.GetTeamsByGenderAndTournamentId(tourid, isBoy)
 	if err != nil {
 		fmt.Println("Error in service layer")
 	}
