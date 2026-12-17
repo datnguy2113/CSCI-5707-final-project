@@ -2,7 +2,8 @@
 type ChartType = {
     bars: {
         xLabel: string,
-        data: number  
+        data: number,
+        color?: string 
     }[]
 };
 
@@ -27,6 +28,7 @@ const Chart = ({bars} : ChartType) => {
                                 height={h}
                                 x={x}
                                 y={y}
+                                fill={bar.color}
                                 rx={8}
                             />
                             <text
