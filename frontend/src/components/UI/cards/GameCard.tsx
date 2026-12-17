@@ -3,7 +3,9 @@ import ShowWLContexts from "../../../contexts/ShowWLContext";
 
 export type Game = {
     gameId: number,
-    date: Date,
+    day: number,
+    month: number,
+    year: number,
     home_team_id: number,
     home_team_name: string,
     home_team_score: number,
@@ -13,6 +15,8 @@ export type Game = {
     field: number,
     referee: string
 }
+
+const MONTHS = ["January", "Febuary", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
 const GameCard = ({game}: {game: Game}) => {
     const context = useContext(ShowWLContexts);
@@ -24,7 +28,7 @@ const GameCard = ({game}: {game: Game}) => {
     }
     return (
         <div className="flex flex-col gap-3 border-2">
-            <p>{game.date.toString()}</p>
+            <p>{`${MONTHS[game.month - 1]}-${game.year}`}</p>
             <div className="flex gap-4 justify-between items-center">
                 <p className="text-2xl font-bold">{game.home_team_name}</p>
                 <div className="flex gap-3 items-center font-bold text-3xl">
