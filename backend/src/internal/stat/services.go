@@ -11,7 +11,7 @@ import (
 type StatService interface {
 	getStatsByGameId(gameId int64) ([]Stat, error)
 	getStatsByTeamId(gameId int64) ([]Stat, error)
-	getAvgScoresByTournamentId(id int64) ([]AvgScore, error)
+	getAvgScoresByTournamentId(id int64) ([]AvgScoreByTeam, error)
 	getScoreByTeamIdAndTournamentId(tid int64, tourid int64) ([]Score, error)
 	getStandingByTeamIdInTournamentId(tid int64, tourid int64) (Standing, error)
 	getAverageScoreOfDivisionByTournamentId(tourid int64) ([]AvgScoreByDivision, error)
@@ -38,7 +38,7 @@ func (s *Service) getStatsByTeamId(tid int64) ([]Stat, error) {
 	return s.repo.getStatsByTeamId(tid)
 }
 
-func (s *Service) getAvgScoresByTournamentId(id int64) ([]AvgScore, error) {
+func (s *Service) getAvgScoresByTournamentId(id int64) ([]AvgScoreByTeam, error) {
 	return s.repo.getAvgScoreByTournamentId(id);
 }
 
@@ -82,17 +82,17 @@ func (s *Service) getRankByTournamentId(tourid int64) ([]Rank, error) {
 			fmt.Println("Error in service layer")
 		}
 		losses := numGame - wins
-		winRate := wins/numGame
+		winRate := float64(wins)/float64(numGame)
 		ranks = append(ranks, Rank{
 			Tid: tid,
 			Wins: int(wins),
 			Losses: int(losses),
 			TeamName: team.Name,
-			WinRate: float64(winRate),
+			WinRate: winRate,
 		})
 	}
 	slices.SortFunc(ranks, func(a, b Rank) int {
-		return cmp.Compare(a.WinRate, b.WinRate)
+		return cmp.Compare(b.WinRate, a.WinRate)
 	})
 	return ranks, err
 }
