@@ -1,7 +1,15 @@
 package stat
 
-type AvgScoresResponse struct {
-	AvgScores []AvgScore `json:"avg_scores"`
+type AvgScoresByTeamResponse struct {
+	AvgScores []AvgScoreByTeam `json:"avg_scores"`
+}
+
+type Rank struct {
+	Tid int64 `json:"tid"`
+	TeamName string `json:"team_name"`
+	Wins int	`json:"wins"`
+	Losses int	`json:"losses"`
+	WinRate float64 `json:"win_rate"`
 }
 
 type AvgScoreByDivisionResponse struct {
