@@ -59,7 +59,7 @@ func (h Handler) GetTournament(w http.ResponseWriter, r *http.Request) {
 		fmt.Println(err)
 		fmt.Println("Error in converting id")
 	}
-	tournament, err :=  h.service.getTournamentById(id)
+	tournament, err := h.service.getTournamentById(id)
 	if err != nil {
 		fmt.Println("Error in handler:")
 		fmt.Println(err)

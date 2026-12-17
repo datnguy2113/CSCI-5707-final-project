@@ -7,7 +7,6 @@ import (
 	"slices"
 )
 
-
 type StatService interface {
 	getStatsByGameId(gameId int64) ([]Stat, error)
 	getStatsByTeamId(gameId int64) ([]Stat, error)
@@ -21,13 +20,13 @@ type StatService interface {
 }
 
 type Service struct {
-	repo *Repository
+	repo        *Repository
 	teamService team.TeamService
 }
 
 func NewService(repo *Repository, teamService team.Service) *Service {
 	return &Service{
-		repo: repo,
+		repo:        repo,
 		teamService: &teamService,
 	}
 }
@@ -41,7 +40,7 @@ func (s *Service) getStatsByTeamId(tid int64) ([]Stat, error) {
 }
 
 func (s *Service) getAvgScoresByTournamentId(id int64) ([]AvgScoreByTeam, error) {
-	return s.repo.getAvgScoreByTournamentId(id);
+	return s.repo.getAvgScoreByTournamentId(id)
 }
 
 func (s *Service) getScoreByTeamIdAndTournamentId(tid int64, tourid int64) ([]Score, error) {
@@ -70,7 +69,7 @@ func (s *Service) getStandingByTeamIdInTournamentId(tid int64, tourid int64) (St
 		fmt.Println("Error in service layer")
 	}
 	return Standing{
-		Wins: wins,
+		Wins:   wins,
 		Losses: numGame - wins,
 	}, err
 }
@@ -92,14 +91,14 @@ func (s *Service) getRankByTournamentId(tourid int64) ([]Rank, error) {
 			fmt.Println("Error in service layer")
 		}
 		losses := numGame - wins
-		winRate := float64(wins)/float64(numGame)
+		winRate := float64(wins) / float64(numGame)
 		ranks = append(ranks, Rank{
-			Tid: tid,
-			Wins: int(wins),
-			Losses: int(losses),
+			Tid:      tid,
+			Wins:     int(wins),
+			Losses:   int(losses),
 			TeamName: team.Name,
-			WinRate: winRate,
-			IsBoy: team.IsBoy,
+			WinRate:  winRate,
+			IsBoy:    team.IsBoy,
 		})
 	}
 	slices.SortFunc(ranks, func(a, b Rank) int {

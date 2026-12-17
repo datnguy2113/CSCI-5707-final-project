@@ -30,7 +30,7 @@ func (r *Repository) getTournamentsByTeamId(tid int64) ([]TournamentStatForTeam,
 		G.gameid = S.gameid AND
 		S.tid = ($1)
 		GROUP BY T.tourid
-	`, tid);
+	`, tid)
 	if err != nil {
 		fmt.Println("Error in the repo layer")
 		fmt.Println(err)
@@ -82,11 +82,11 @@ func (r *Repository) getAllTournament() ([]Tournament, error) {
 	for rows.Next() {
 		var tournament Tournament
 		err := rows.Scan(
-			&tournament.Tourid, 
-			&tournament.Name, 
-			&tournament.Day, 
-			&tournament.Month, 
-			&tournament.Year, 
+			&tournament.Tourid,
+			&tournament.Name,
+			&tournament.Day,
+			&tournament.Month,
+			&tournament.Year,
 			&tournament.TeamsNum)
 		if err != nil {
 			fmt.Println("Error happened in repo layer")
@@ -97,7 +97,6 @@ func (r *Repository) getAllTournament() ([]Tournament, error) {
 	return tournaments, err
 }
 
- 
 func (r *Repository) createTournament(req CreateTournamentRequest) (int64, error) {
 	var newId int64
 	err := r.db.QueryRow(context.Background(), `

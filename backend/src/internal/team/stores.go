@@ -6,7 +6,6 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 )
 
-
 type Repository struct {
 	db *pgxpool.Pool
 }
@@ -30,8 +29,6 @@ func (r *Repository) getTeamById(id int64) (Team, error) {
 	}
 	return team, err
 }
-
-
 
 func (r *Repository) getTeamsByTournamentId(id int64) ([]Team, error) {
 	var teams []Team
@@ -91,7 +88,6 @@ func (r *Repository) getTeamsByGenderAndTournamentId(id int64, isBoy bool) ([]Te
 	}
 	return teams, err
 }
-
 
 func (r *Repository) createTeam(req CreateTeamRequest) (int64, error) {
 	var id int64

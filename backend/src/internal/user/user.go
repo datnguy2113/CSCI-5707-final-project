@@ -1,11 +1,11 @@
 package user
 
 type User struct {
-	Id int 	`json:"id"`
-	Name string `json:"name"`
-	Email string `json:"email"`
+	Id       int    `json:"id"`
+	Name     string `json:"name"`
+	Email    string `json:"email"`
 	Password string `json:"password"`
-	IsAdmin bool `json:"is_admin"`
+	IsAdmin  bool   `json:"is_admin"`
 }
 
 type UserBuilder struct {

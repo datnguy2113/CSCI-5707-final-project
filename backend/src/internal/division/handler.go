@@ -7,7 +7,6 @@ import (
 	"strconv"
 )
 
-
 type Handler struct {
 	service DivisionService
 }
@@ -32,7 +31,7 @@ func (h *Handler) GetDivisionByTournamentId(w http.ResponseWriter, r *http.Reque
 	body, err := json.Marshal(&divisions)
 	if err != nil {
 		fmt.Println("Error in handler layer")
-		fmt.Println(err);
+		fmt.Println(err)
 	}
 	w.Write(body)
 }

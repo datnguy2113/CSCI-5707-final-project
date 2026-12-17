@@ -19,6 +19,6 @@ func (s *Service) getDivisionById(id int64) (Division, error) {
 	return s.repo.getDivisionById(id)
 }
 
-func (s *Service) getDivisionByTournamentId(tourid int64) ([]Division, error){
+func (s *Service) getDivisionByTournamentId(tourid int64) ([]Division, error) {
 	return s.repo.getDivisionByTournamentId(tourid)
 }

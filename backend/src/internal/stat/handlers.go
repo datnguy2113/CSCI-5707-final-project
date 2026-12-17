@@ -72,7 +72,6 @@ func (h *Handler) GetAvgScoreOfDivisionByTournamentId(w http.ResponseWriter, r *
 	w.Write(response)
 }
 
-
 func (h *Handler) GetStandingByTeamIdAndTournamentId(w http.ResponseWriter, r *http.Request) {
 	query := r.URL.Query()
 	tourid, err := strconv.ParseInt(query.Get("tourid"), 10, 64)
@@ -156,7 +155,6 @@ func (h *Handler) GetAvgScoresByTournamentId(w http.ResponseWriter, r *http.Requ
 	w.Write(jsonResponse)
 }
 
-
 func (h *Handler) getStatsById(w http.ResponseWriter, r *http.Request) {
-	
+
 }

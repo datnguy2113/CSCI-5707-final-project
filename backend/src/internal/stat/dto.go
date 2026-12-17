@@ -5,12 +5,12 @@ type AvgScoresByTeamResponse struct {
 }
 
 type Rank struct {
-	Tid int64 `json:"tid"`
-	TeamName string `json:"team_name"`
-	IsBoy bool `json:"is_boy"`
-	Wins int	`json:"wins"`
-	Losses int	`json:"losses"`
-	WinRate float64 `json:"win_rate"`
+	Tid      int64   `json:"tid"`
+	TeamName string  `json:"team_name"`
+	IsBoy    bool    `json:"is_boy"`
+	Wins     int     `json:"wins"`
+	Losses   int     `json:"losses"`
+	WinRate  float64 `json:"win_rate"`
 }
 
 type AvgScoreByDivisionResponse struct {
@@ -22,6 +22,6 @@ type ScoresResponse struct {
 }
 
 type Standing struct {
-	Wins int64 `json:"wins"`
+	Wins   int64 `json:"wins"`
 	Losses int64 `json:"losses"`
 }

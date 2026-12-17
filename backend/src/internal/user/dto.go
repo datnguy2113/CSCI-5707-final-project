@@ -1,8 +1,8 @@
-package user 
+package user
 
 type CreateUserRequest struct {
-	Name string `json:"name"`
-	Email string `json:"email"`
-	Password string	`json:"password"`
-	IsAdmin bool `json:"isAdmin"`
+	Name     string `json:"name"`
+	Email    string `json:"email"`
+	Password string `json:"password"`
+	IsAdmin  bool   `json:"isAdmin"`
 }

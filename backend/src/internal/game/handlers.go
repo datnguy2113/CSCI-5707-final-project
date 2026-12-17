@@ -18,7 +18,6 @@ func NewHandler(s GameService) *Handler {
 	}
 }
 
-
 func (h *Handler) GetGamesPlayedByTeamIdInTournamentId(w http.ResponseWriter, r *http.Request) {
 	tid, err := strconv.ParseInt(r.PathValue("tid"), 10, 64)
 	query := r.URL.Query()

@@ -45,14 +45,13 @@ func (r *Repository) getDivisionByTournamentId(tourid int64) ([]Division, error)
 func (r *Repository) getDivisionById(id int64) (Division, error) {
 	var division Division
 	err := r.db.QueryRow(context.Background(),
-	`	SELECT *
+		`	SELECT *
 		FROM Divisions D
 		WHERE D.divid = ($1)
-	`,id).Scan(&division.DivId, &division.MinAge, &division.MaxAge)
+	`, id).Scan(&division.DivId, &division.MinAge, &division.MaxAge)
 	if err != nil {
 		fmt.Println("Error in repo layer")
 		fmt.Println(err)
 	}
 	return division, err
 }
-

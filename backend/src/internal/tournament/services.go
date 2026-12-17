@@ -7,7 +7,7 @@ type TournamentService interface {
 	getTournamentById(id int64) (Tournament, error)
 	createTournament(req CreateTournamentRequest) (int64, error)
 	getAllTournaments() ([]Tournament, error)
-	getTournamentStatByTeamId(tid int64) ([]TournamentStatForTeam, error) 
+	getTournamentStatByTeamId(tid int64) ([]TournamentStatForTeam, error)
 }
 
 type Service struct {
@@ -39,7 +39,6 @@ func (s *Service) getTournamentByName(name string) error {
 func (s *Service) getTournamentById(id int64) (Tournament, error) {
 	return s.repo.getTournamentById(id)
 }
-
 
 func (s *Service) getTournamentStatByTeamId(tid int64) ([]TournamentStatForTeam, error) {
 	return s.repo.getTournamentsByTeamId(tid)

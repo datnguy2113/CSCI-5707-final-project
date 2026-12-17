@@ -10,10 +10,12 @@ import (
 	"final_project/src/internal/tournament"
 	"final_project/src/migrations"
 	"fmt"
+	"log"
 	"net/http"
 	"os"
 
 	"github.com/jackc/pgx/v5/pgxpool"
+	"github.com/joho/godotenv"
 )
 
 const (
@@ -21,7 +23,10 @@ const (
 )
 
 func main() {
-	pool, err := pgxpool.New(context.Background(), "postgres://datnguyen:@localhost:5432/postgres")
+	if err := godotenv.Load(); err != nil {
+		log.Fatalf("error loading .env file: %v", err)
+	}
+	pool, err := pgxpool.New(context.Background(), os.Getenv("DB_URL"))
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Unable to connect to database: %v\n", err)
 		os.Exit(1)
@@ -83,7 +88,11 @@ func main() {
 
 	mux.HandleFunc("GET /division", divisionHandler.GetDivisionByTournamentId)
 
-	fmt.Printf("Server listen on port: %d\n", PORT)
-	http.ListenAndServe(fmt.Sprintf(":%d", PORT), middlewares.CorsMiddleware(mux))
+	port := os.Getenv("PORT")
+	if port == "" {
+		port = "4000"
+	}
+	fmt.Printf("Server listen on port: %s\n", port)
+	http.ListenAndServe(fmt.Sprintf(":%s", port), middlewares.CorsMiddleware(mux))
 
 }

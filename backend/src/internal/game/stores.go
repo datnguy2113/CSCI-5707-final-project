@@ -6,7 +6,6 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 )
 
-
 type Repository struct {
 	db *pgxpool.Pool
 }
@@ -18,7 +17,7 @@ func NewRepository(db *pgxpool.Pool) *Repository {
 }
 
 func (r *Repository) getGameById(id int64) (Game, error) {
-	var game Game;
+	var game Game
 	err := r.db.QueryRow(context.Background(), `
 		SELECT *
 		FROM Games G
@@ -31,8 +30,8 @@ func (r *Repository) getGameById(id int64) (Game, error) {
 	return game, err
 }
 
-func (r *Repository) createGame(req CreateGameRequest) (int64, error){
-	var id int64;
+func (r *Repository) createGame(req CreateGameRequest) (int64, error) {
+	var id int64
 	err := r.db.QueryRow(context.Background(), `
 		INSERT INTO Games (field, referee, date, divid, tourid, home_team_id, away_team_id)
 		VALUES ($1, $2, $3, $4, $5)
@@ -46,7 +45,7 @@ func (r *Repository) createGame(req CreateGameRequest) (int64, error){
 }
 
 func (r *Repository) getGamesPlayedByTeamIdInTournamentId(tid int64, tourid int64) ([]GameRecord, error) {
-	var records []GameRecord;
+	var records []GameRecord
 	rows, err := r.db.Query(context.Background(), `
 		SELECT G.gameid, D.day, D.month, D.year, T1.tid, T1.name, S1.score, T2.tid, T2.name, S2.score, G.field, G.referee
 		FROM Games G, Teams T1, Teams T2, Stats S1, Stats S2, Dates D
@@ -80,7 +79,7 @@ func (r *Repository) getGamesPlayedByTeamIdInTournamentId(tid int64, tourid int6
 	for rows.Next() {
 		var record GameRecord
 		err = rows.Scan(
-			&record.GameId, 
+			&record.GameId,
 			&record.Day,
 			&record.Month,
 			&record.Year,
@@ -92,7 +91,7 @@ func (r *Repository) getGamesPlayedByTeamIdInTournamentId(tid int64, tourid int6
 			&record.AwayTeamScore,
 			&record.Field,
 			&record.Referee,
-		) 		
+		)
 		if err != nil {
 			fmt.Println("Error in repo layer")
 			fmt.Println(err)
@@ -133,7 +132,7 @@ func (r *Repository) getWinningGamesByTeamIdAndTournamentId(tid int64, tourid in
 	// 	var record GameRecord
 	// 	var isHome bool
 	// 	err = rows.Scan(
-	// 		&record.GameId, 
+	// 		&record.GameId,
 	// 		&record.Date,
 	// 		&record.HomeTeamName,
 	// 		&record.HomeTeamScore,
@@ -151,12 +150,12 @@ func (r *Repository) getWinningGamesByTeamIdAndTournamentId(tid int64, tourid in
 	// 		record.HomeTeamName = homeTeam
 	// 		record.HomeTeamScore = homeScore
 	// 	}
- 		
+
 	// 	records = append(records, record)
 	// }
 	// fmt.Println(len(records))
 	return records, nil
-} 
+}
 
 func (r *Repository) getGamesByTournamentId(tourid int64) ([]GameRecord, error) {
 	var records []GameRecord
@@ -181,7 +180,7 @@ func (r *Repository) getGamesByTournamentId(tourid int64) ([]GameRecord, error) 
 		S2.gameid = G.gameid AND
 		S1.tid = T1.tid AND
 		S2.tid = T2.tid 
-	`, tourid);
+	`, tourid)
 	if err != nil {
 		fmt.Println("Error in repo layer")
 		fmt.Println(err)
@@ -217,6 +216,3 @@ func (r *Repository) getGamesByTournamentId(tourid int64) ([]GameRecord, error) 
 	}
 	return records, err
 }
-
-
-
