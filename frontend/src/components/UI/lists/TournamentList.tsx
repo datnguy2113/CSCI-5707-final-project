@@ -1,5 +1,4 @@
 import useTournamentList from "../../../hooks/useTournamentList";
-import type { Tournament } from "../cards/TournamentCards";
 import TournamentCards from "../cards/TournamentCards";
 
 

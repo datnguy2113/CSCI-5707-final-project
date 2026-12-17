@@ -20,7 +20,7 @@ type State = "games" | "tournaments";
 const TeamPage = () => {
     const {tid} = useParams();
     const [team, setTeam] = useState<Team | null>(null);
-    const [scores, setScores] = useState<Score[]>([]);
+    const [_, setScores] = useState<Score[]>([]);
     const [searchParam, setSearchParam] = useSearchParams();
     const [games, setGames] = useState<Game[]>([]);
     const urlList = useContext(UrlContext) as UrlList;

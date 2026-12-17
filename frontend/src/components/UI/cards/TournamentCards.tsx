@@ -1,4 +1,4 @@
-import { Link, useNavigate } from "react-router";
+import { useNavigate } from "react-router";
 import { MONTHS } from "../../../pages/HomePage";
 
 export type Tournament = {

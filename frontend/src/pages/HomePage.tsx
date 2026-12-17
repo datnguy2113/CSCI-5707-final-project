@@ -1,7 +1,6 @@
 import TournamentList from "../components/UI/lists/TournamentList";
 import Chart from "../features/Charts";
 import useMonthlyParticipants from "../hooks/useMontlyParticipants";
-import useTournamentList from "../hooks/useTournamentList";
 
 
 export type MonthlyParticipants = {

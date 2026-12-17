@@ -16,7 +16,7 @@ const Chart = ({bars, barScale} : ChartType) => {
     const GAP = 20;
     
     return (
-        <svg viewBox="0 0 250 250" preserveAspectRatio="xMinYMin meet" className="w-full h-[20rem]">
+        <svg viewBox="0 0 250 250" preserveAspectRatio="xMinYMin meet" className="w-full h-80">
             {bars.map((bar, i) => {
                 const w = dataWidth;
                 const h = bar.data *SCALE + 10;

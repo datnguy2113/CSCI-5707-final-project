@@ -20,7 +20,7 @@ const DoulbeBarChart = ({bars, barScale} : ChartType) => {
     const SMALL_GAP = 5;
     
     return (
-        <svg viewBox="0 0 250 250" preserveAspectRatio="xMinYMin meet" className="w-full h-[20rem]">
+        <svg viewBox="0 0 250 250" preserveAspectRatio="xMinYMin meet" className="w-full h-80">
             {bars.map((bar, i) => {
                 const w = dataWidth;
                 const h1 = bar.data1 *SCALE + 10;
