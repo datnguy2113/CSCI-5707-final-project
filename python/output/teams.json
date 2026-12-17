@@ -1,694 +1,867 @@
 [
   {
     "tid": 1,
-    "name": "K1-T1-Lime Green"
+    "name": "K1-T1-Lime Green",
+    "is_boy": true
   },
   {
     "tid": 2,
-    "name": "Flowers K-1st-T2-Green"
+    "name": "Flowers K-1st-T2-Green",
+    "is_boy": true
   },
   {
     "tid": 3,
-    "name": "K1-T3-Blue"
+    "name": "K1-T3-Blue",
+    "is_boy": true
   },
   {
     "tid": 4,
-    "name": "K1-T4-Red"
+    "name": "K1-T4-Red",
+    "is_boy": true
   },
   {
     "tid": 5,
-    "name": "K1-T5-Black"
+    "name": "K1-T5-Black",
+    "is_boy": true
   },
   {
     "tid": 6,
-    "name": "2nd-3rd-T1-Neon Bolts"
+    "name": "2nd-3rd-T1-Neon Bolts",
+    "is_boy": true
   },
   {
     "tid": 7,
-    "name": "2nd-3rd-T2-Grey"
+    "name": "2nd-3rd-T2-Grey",
+    "is_boy": true
   },
   {
     "tid": 8,
-    "name": "2nd-3rd-T3-Hunter Green (Mean Green)"
+    "name": "2nd-3rd-T3-Hunter Green (Mean Green)",
+    "is_boy": true
   },
   {
     "tid": 9,
-    "name": "2nd-3rd-T4-Light Blue"
+    "name": "2nd-3rd-T4-Light Blue",
+    "is_boy": true
   },
   {
     "tid": 10,
-    "name": "2nd-3rd-T5-White"
+    "name": "2nd-3rd-T5-White",
+    "is_boy": true
   },
   {
     "tid": 11,
-    "name": "2nd-3rd-T6-Purple"
+    "name": "2nd-3rd-T6-Purple",
+    "is_boy": true
   },
   {
     "tid": 12,
-    "name": "2nd-3rd-T7-Orange"
+    "name": "2nd-3rd-T7-Orange",
+    "is_boy": true
   },
   {
     "tid": 13,
-    "name": "2nd-3rd-T8-Yellow"
+    "name": "2nd-3rd-T8-Yellow",
+    "is_boy": true
   },
   {
     "tid": 14,
-    "name": "Girls 4th-5th-T1-Pink"
+    "name": "Girls 4th-5th-T1-Pink",
+    "is_boy": false
   },
   {
     "tid": 15,
-    "name": "Girls 4th-5th-T2-Purple"
+    "name": "Girls 4th-5th-T2-Purple",
+    "is_boy": false
   },
   {
     "tid": 16,
-    "name": "Girls 4th-5th-T3-Red"
+    "name": "Girls 4th-5th-T3-Red",
+    "is_boy": false
   },
   {
     "tid": 17,
-    "name": "Girls 6th-8th-T1-Black"
+    "name": "Girls 6th-8th-T1-Black",
+    "is_boy": false
   },
   {
     "tid": 18,
-    "name": "Girls 6th-8th-T2-Lime Green"
+    "name": "Girls 6th-8th-T2-Lime Green",
+    "is_boy": false
   },
   {
     "tid": 19,
-    "name": "Girls 6th-8th-T3-Orange"
+    "name": "Girls 6th-8th-T3-Orange",
+    "is_boy": false
   },
   {
     "tid": 20,
-    "name": "MN GRIND"
+    "name": "MN GRIND",
+    "is_boy": true
   },
   {
     "tid": 21,
-    "name": "SF Sharks"
+    "name": "SF Sharks",
+    "is_boy": true
   },
   {
     "tid": 22,
-    "name": "ETS"
+    "name": "ETS",
+    "is_boy": true
   },
   {
     "tid": 23,
-    "name": "SF Sharks"
+    "name": "SF Sharks",
+    "is_boy": true
   },
   {
     "tid": 24,
-    "name": "GRIND 701"
+    "name": "GRIND 701",
+    "is_boy": true
   },
   {
     "tid": 25,
-    "name": "MN GRIND"
+    "name": "MN GRIND",
+    "is_boy": true
   },
   {
     "tid": 26,
-    "name": "MN ICE"
+    "name": "MN ICE",
+    "is_boy": true
   },
   {
     "tid": 27,
-    "name": "MN GO GET IT"
+    "name": "MN GO GET IT",
+    "is_boy": true
   },
   {
     "tid": 28,
-    "name": "Jsizzles"
+    "name": "Jsizzles",
+    "is_boy": true
   },
   {
     "tid": 29,
-    "name": "MN GO GET IT"
+    "name": "MN GO GET IT",
+    "is_boy": true
   },
   {
     "tid": 30,
-    "name": "Iowa Savages"
+    "name": "Iowa Savages",
+    "is_boy": true
   },
   {
     "tid": 31,
-    "name": "Showtime"
+    "name": "Showtime",
+    "is_boy": true
   },
   {
     "tid": 32,
-    "name": "MFA Made"
+    "name": "MFA Made",
+    "is_boy": true
   },
   {
     "tid": 33,
-    "name": "MN ICE"
+    "name": "MN ICE",
+    "is_boy": true
   },
   {
     "tid": 34,
-    "name": "SF Sharks"
+    "name": "SF Sharks",
+    "is_boy": true
   },
   {
     "tid": 35,
-    "name": "MN Phenom"
+    "name": "MN Phenom",
+    "is_boy": true
   },
   {
     "tid": 36,
-    "name": "GRIND 701"
+    "name": "GRIND 701",
+    "is_boy": true
   },
   {
     "tid": 37,
-    "name": "MN GRIND"
+    "name": "MN GRIND",
+    "is_boy": true
   },
   {
     "tid": 38,
-    "name": "612 Promise"
+    "name": "612 Promise",
+    "is_boy": true
   },
   {
     "tid": 39,
-    "name": "MN GRIND"
+    "name": "MN GRIND",
+    "is_boy": true
   },
   {
     "tid": 40,
-    "name": "MN ICE"
+    "name": "MN ICE",
+    "is_boy": true
   },
   {
     "tid": 41,
-    "name": "ETS"
+    "name": "ETS",
+    "is_boy": true
   },
   {
     "tid": 42,
-    "name": "612 Promise"
+    "name": "612 Promise",
+    "is_boy": true
   },
   {
     "tid": 43,
-    "name": "MN Hitmen"
+    "name": "MN Hitmen",
+    "is_boy": true
   },
   {
     "tid": 44,
-    "name": "SF Sharks"
+    "name": "SF Sharks",
+    "is_boy": true
   },
   {
     "tid": 45,
-    "name": "GRIND 701"
+    "name": "GRIND 701",
+    "is_boy": true
   },
   {
     "tid": 46,
-    "name": "MN GRIND PREP"
+    "name": "MN GRIND PREP",
+    "is_boy": true
   },
   {
     "tid": 47,
-    "name": "GRIND Seniors"
+    "name": "GRIND Seniors",
+    "is_boy": true
   },
   {
     "tid": 48,
-    "name": "Sanford Sports"
+    "name": "Sanford Sports",
+    "is_boy": true
   },
   {
     "tid": 49,
-    "name": "C4 Athletics"
+    "name": "C4 Athletics",
+    "is_boy": true
   },
   {
     "tid": 50,
-    "name": "MN GO GET IT"
+    "name": "MN GO GET IT",
+    "is_boy": true
   },
   {
     "tid": 51,
-    "name": "MN GRIND GOLD"
+    "name": "MN GRIND GOLD",
+    "is_boy": true
   },
   {
     "tid": 52,
-    "name": "Air Raid"
+    "name": "Air Raid",
+    "is_boy": true
   },
   {
     "tid": 53,
-    "name": "GRIND 701-Nitro"
+    "name": "GRIND 701-Nitro",
+    "is_boy": true
   },
   {
     "tid": 54,
-    "name": "MN GRIND BLACK"
+    "name": "MN GRIND BLACK",
+    "is_boy": true
   },
   {
     "tid": 55,
-    "name": "E7 United"
+    "name": "E7 United",
+    "is_boy": true
   },
   {
     "tid": 56,
-    "name": "MN Elite Gold"
+    "name": "MN Elite Gold",
+    "is_boy": true
   },
   {
     "tid": 57,
-    "name": "GRIND 701-Octane"
+    "name": "GRIND 701-Octane",
+    "is_boy": true
   },
   {
     "tid": 58,
-    "name": "MN ICE"
+    "name": "MN ICE",
+    "is_boy": true
   },
   {
     "tid": 59,
-    "name": "MN Elite Black"
+    "name": "MN Elite Black",
+    "is_boy": true
   },
   {
     "tid": 60,
-    "name": "MFA Made"
+    "name": "MFA Made",
+    "is_boy": true
   },
   {
     "tid": 61,
-    "name": "Wisconsin Bombers"
+    "name": "Wisconsin Bombers",
+    "is_boy": true
   },
   {
     "tid": 62,
-    "name": "SF Sharks-White"
+    "name": "SF Sharks-White",
+    "is_boy": true
   },
   {
     "tid": 63,
-    "name": "Iowa Savages"
+    "name": "Iowa Savages",
+    "is_boy": true
   },
   {
     "tid": 64,
-    "name": "Next Level Athletes"
+    "name": "Next Level Athletes",
+    "is_boy": true
   },
   {
     "tid": 65,
-    "name": "MN GRIND"
+    "name": "MN GRIND",
+    "is_boy": true
   },
   {
     "tid": 66,
-    "name": "Sanford Sports - Red"
+    "name": "Sanford Sports - Red",
+    "is_boy": true
   },
   {
     "tid": 67,
-    "name": "MN GO GET IT"
+    "name": "MN GO GET IT",
+    "is_boy": true
   },
   {
     "tid": 68,
-    "name": "MFA Made"
+    "name": "MFA Made",
+    "is_boy": true
   },
   {
     "tid": 69,
-    "name": "SF Sharks"
+    "name": "SF Sharks",
+    "is_boy": true
   },
   {
     "tid": 70,
-    "name": "MN ICE"
+    "name": "MN ICE",
+    "is_boy": true
   },
   {
     "tid": 71,
-    "name": "Sanford Sports - Black"
+    "name": "Sanford Sports - Black",
+    "is_boy": true
   },
   {
     "tid": 72,
-    "name": "GRIND 701"
+    "name": "GRIND 701",
+    "is_boy": true
   },
   {
     "tid": 73,
-    "name": "Showtime"
+    "name": "Showtime",
+    "is_boy": true
   },
   {
     "tid": 74,
-    "name": "Superstars"
+    "name": "Superstars",
+    "is_boy": true
   },
   {
     "tid": 75,
-    "name": "MN Elite"
+    "name": "MN Elite",
+    "is_boy": true
   },
   {
     "tid": 76,
-    "name": "E7 United"
+    "name": "E7 United",
+    "is_boy": true
   },
   {
     "tid": 77,
-    "name": "Iowa Savages"
+    "name": "Iowa Savages",
+    "is_boy": false
   },
   {
     "tid": 78,
-    "name": "SF Sharks"
+    "name": "SF Sharks",
+    "is_boy": false
   },
   {
     "tid": 79,
-    "name": "MN GRIND"
+    "name": "MN GRIND",
+    "is_boy": false
   },
   {
     "tid": 80,
-    "name": "SF Sharks"
+    "name": "SF Sharks",
+    "is_boy": false
   },
   {
     "tid": 81,
-    "name": "MN GRIND"
+    "name": "MN GRIND",
+    "is_boy": false
   },
   {
     "tid": 82,
-    "name": "Iowa Savages"
+    "name": "Iowa Savages",
+    "is_boy": false
   },
   {
     "tid": 83,
-    "name": "Iowa Flex"
+    "name": "Iowa Flex",
+    "is_boy": true
   },
   {
     "tid": 84,
-    "name": "Apex Air"
+    "name": "Apex Air",
+    "is_boy": true
   },
   {
     "tid": 85,
-    "name": "Nebraska Redwolves"
+    "name": "Nebraska Redwolves",
+    "is_boy": true
   },
   {
     "tid": 86,
-    "name": "Level Up"
+    "name": "Level Up",
+    "is_boy": true
   },
   {
     "tid": 87,
-    "name": "Wisco Boyz"
+    "name": "Wisco Boyz",
+    "is_boy": true
   },
   {
     "tid": 88,
-    "name": "Midwest Beast Mode"
+    "name": "Midwest Beast Mode",
+    "is_boy": true
   },
   {
     "tid": 89,
-    "name": "Iowa Flex Black"
+    "name": "Iowa Flex Black",
+    "is_boy": true
   },
   {
     "tid": 90,
-    "name": "Iowa Flex White"
+    "name": "Iowa Flex White",
+    "is_boy": true
   },
   {
     "tid": 91,
-    "name": "Apex Air"
+    "name": "Apex Air",
+    "is_boy": true
   },
   {
     "tid": 92,
-    "name": "Level Up"
+    "name": "Level Up",
+    "is_boy": true
   },
   {
     "tid": 93,
-    "name": "Nebraska Redwolves"
+    "name": "Nebraska Redwolves",
+    "is_boy": true
   },
   {
     "tid": 94,
-    "name": "Level Up"
+    "name": "Level Up",
+    "is_boy": true
   },
   {
     "tid": 95,
-    "name": "Paramount Elite"
+    "name": "Paramount Elite",
+    "is_boy": true
   },
   {
     "tid": 96,
-    "name": "Nebraska Redwolves"
+    "name": "Nebraska Redwolves",
+    "is_boy": true
   },
   {
     "tid": 97,
-    "name": "Iowa Flex White"
+    "name": "Iowa Flex White",
+    "is_boy": true
   },
   {
     "tid": 98,
-    "name": "Iowa Flex Black"
+    "name": "Iowa Flex Black",
+    "is_boy": true
   },
   {
     "tid": 99,
-    "name": "Midwest Beast Mode"
+    "name": "Midwest Beast Mode",
+    "is_boy": true
   },
   {
     "tid": 100,
-    "name": "Apex Air"
+    "name": "Apex Air",
+    "is_boy": true
   },
   {
     "tid": 101,
-    "name": "Wisco Boyz"
+    "name": "Wisco Boyz",
+    "is_boy": true
   },
   {
     "tid": 102,
-    "name": "Iowa Flex"
+    "name": "Iowa Flex",
+    "is_boy": true
   },
   {
     "tid": 103,
-    "name": "Rip City Icon"
+    "name": "Rip City Icon",
+    "is_boy": true
   },
   {
     "tid": 104,
-    "name": "Iowa Flex"
+    "name": "Iowa Flex",
+    "is_boy": true
   },
   {
     "tid": 105,
-    "name": "Paramount Elite"
+    "name": "Paramount Elite",
+    "is_boy": true
   },
   {
     "tid": 106,
-    "name": "SF Sharks"
+    "name": "SF Sharks",
+    "is_boy": true
   },
   {
     "tid": 107,
-    "name": "Level Up"
+    "name": "Level Up",
+    "is_boy": true
   },
   {
     "tid": 108,
-    "name": "MN Grind"
+    "name": "MN Grind",
+    "is_boy": true
   },
   {
     "tid": 109,
-    "name": "Rip City Legends"
+    "name": "Rip City Legends",
+    "is_boy": true
   },
   {
     "tid": 110,
-    "name": "Midwest Beast Mode"
+    "name": "Midwest Beast Mode",
+    "is_boy": true
   },
   {
     "tid": 111,
-    "name": "Lady Savages"
+    "name": "Lady Savages",
+    "is_boy": false
   },
   {
     "tid": 112,
-    "name": "Iowa Savage"
+    "name": "Iowa Savage",
+    "is_boy": false
   },
   {
     "tid": 113,
-    "name": "Grind White"
+    "name": "Grind White",
+    "is_boy": true
   },
   {
     "tid": 114,
-    "name": "Minneapolis Kings Blue"
+    "name": "Minneapolis Kings Blue",
+    "is_boy": true
   },
   {
     "tid": 115,
-    "name": "Grind Black"
+    "name": "Grind Black",
+    "is_boy": true
   },
   {
     "tid": 116,
-    "name": "Minneapolis Kings Green"
+    "name": "Minneapolis Kings Green",
+    "is_boy": true
   },
   {
     "tid": 117,
-    "name": "Grind Prep"
+    "name": "Grind Prep",
+    "is_boy": true
   },
   {
     "tid": 118,
-    "name": "Grind 8U White"
+    "name": "Grind 8U White",
+    "is_boy": true
   },
   {
     "tid": 119,
-    "name": "Jimmy Lee"
+    "name": "Jimmy Lee",
+    "is_boy": true
   },
   {
     "tid": 120,
-    "name": "Iowa Flex"
+    "name": "Iowa Flex",
+    "is_boy": true
   },
   {
     "tid": 121,
-    "name": "Sanford Sports"
+    "name": "Sanford Sports",
+    "is_boy": true
   },
   {
     "tid": 122,
-    "name": "Wisco Elite"
+    "name": "Wisco Elite",
+    "is_boy": true
   },
   {
     "tid": 123,
-    "name": "Sanford Sports"
+    "name": "Sanford Sports",
+    "is_boy": true
   },
   {
     "tid": 124,
-    "name": "MN GRIND Travel"
+    "name": "MN GRIND Travel",
+    "is_boy": true
   },
   {
     "tid": 125,
-    "name": "Iowa Flex"
+    "name": "Iowa Flex",
+    "is_boy": true
   },
   {
     "tid": 126,
-    "name": "Wisco Elite"
+    "name": "Wisco Elite",
+    "is_boy": true
   },
   {
     "tid": 127,
-    "name": "MN Air Raid"
+    "name": "MN Air Raid",
+    "is_boy": true
   },
   {
     "tid": 128,
-    "name": "Wisco Elite"
+    "name": "Wisco Elite",
+    "is_boy": true
   },
   {
     "tid": 129,
-    "name": "MSP North"
+    "name": "MSP North",
+    "is_boy": true
   },
   {
     "tid": 130,
-    "name": "Team Robinson"
+    "name": "Team Robinson",
+    "is_boy": true
   },
   {
     "tid": 131,
-    "name": "Team GUTS"
+    "name": "Team GUTS",
+    "is_boy": true
   },
   {
     "tid": 132,
-    "name": "TFP Flite Boyz"
+    "name": "TFP Flite Boyz",
+    "is_boy": true
   },
   {
     "tid": 133,
-    "name": "TFP Flite Boyz"
+    "name": "TFP Flite Boyz",
+    "is_boy": true
   },
   {
     "tid": 134,
-    "name": "812 Dreamerz"
+    "name": "812 Dreamerz",
+    "is_boy": true
   },
   {
     "tid": 135,
-    "name": "4 Vert Boyz"
+    "name": "4 Vert Boyz",
+    "is_boy": true
   },
   {
     "tid": 136,
-    "name": "Team Robinson White"
+    "name": "Team Robinson White",
+    "is_boy": true
   },
   {
     "tid": 137,
-    "name": "Renegades"
+    "name": "Renegades",
+    "is_boy": true
   },
   {
     "tid": 138,
-    "name": "Circle City Elite Black Panthers"
+    "name": "Circle City Elite Black Panthers",
+    "is_boy": true
   },
   {
     "tid": 139,
-    "name": "MSP North"
+    "name": "MSP North",
+    "is_boy": true
   },
   {
     "tid": 140,
-    "name": "NWI Hawks"
+    "name": "NWI Hawks",
+    "is_boy": true
   },
   {
     "tid": 141,
-    "name": "Phenom Elite"
+    "name": "Phenom Elite",
+    "is_boy": true
   },
   {
     "tid": 142,
-    "name": "Energy"
+    "name": "Energy",
+    "is_boy": true
   },
   {
     "tid": 143,
-    "name": "Hitmen"
+    "name": "Hitmen",
+    "is_boy": true
   },
   {
     "tid": 144,
-    "name": "MPLS Kings Green"
+    "name": "MPLS Kings Green",
+    "is_boy": true
   },
   {
     "tid": 145,
-    "name": "MPLS Kings Blue"
+    "name": "MPLS Kings Blue",
+    "is_boy": true
   },
   {
     "tid": 146,
-    "name": "Recruit Ready"
+    "name": "Recruit Ready",
+    "is_boy": true
   },
   {
     "tid": 147,
-    "name": "Jsizzles Elite"
+    "name": "Jsizzles Elite",
+    "is_boy": true
   },
   {
     "tid": 148,
-    "name": "Revolution"
+    "name": "Revolution",
+    "is_boy": true
   },
   {
     "tid": 149,
-    "name": "QBFT Elite"
+    "name": "QBFT Elite",
+    "is_boy": true
   },
   {
     "tid": 150,
-    "name": "Hitmen"
+    "name": "Hitmen",
+    "is_boy": true
   },
   {
     "tid": 151,
-    "name": "Recruit Ready"
+    "name": "Recruit Ready",
+    "is_boy": true
   },
   {
     "tid": 152,
-    "name": "Revolution"
+    "name": "Revolution",
+    "is_boy": true
   },
   {
     "tid": 153,
-    "name": "Hitmen"
+    "name": "Hitmen",
+    "is_boy": true
   },
   {
     "tid": 154,
-    "name": "NLA Chicago"
+    "name": "NLA Chicago",
+    "is_boy": true
   },
   {
     "tid": 155,
-    "name": "QBFT Elite"
+    "name": "QBFT Elite",
+    "is_boy": true
   },
   {
     "tid": 156,
-    "name": "Revolution"
+    "name": "Revolution",
+    "is_boy": true
   },
   {
     "tid": 157,
-    "name": "Next Level Athletes"
+    "name": "Next Level Athletes",
+    "is_boy": true
   },
   {
     "tid": 158,
-    "name": "Recruit Ready"
+    "name": "Recruit Ready",
+    "is_boy": true
   },
   {
     "tid": 159,
-    "name": "Hitmen"
+    "name": "Hitmen",
+    "is_boy": true
   },
   {
     "tid": 160,
-    "name": "Revolution"
+    "name": "Revolution",
+    "is_boy": true
   },
   {
     "tid": 161,
-    "name": "Revolution"
+    "name": "Revolution",
+    "is_boy": true
   },
   {
     "tid": 162,
-    "name": "MN Elite"
+    "name": "MN Elite",
+    "is_boy": true
   },
   {
     "tid": 163,
-    "name": "Recruit Ready"
+    "name": "Recruit Ready",
+    "is_boy": true
   },
   {
     "tid": 164,
-    "name": "MFA Made West"
+    "name": "MFA Made West",
+    "is_boy": true
   },
   {
     "tid": 165,
-    "name": "NLA Chicago"
+    "name": "NLA Chicago",
+    "is_boy": true
   },
   {
     "tid": 166,
-    "name": "MFA Made North"
+    "name": "MFA Made North",
+    "is_boy": true
   },
   {
     "tid": 167,
-    "name": "Jack Boyz"
+    "name": "Jack Boyz",
+    "is_boy": true
   },
   {
     "tid": 168,
-    "name": "Hitmen"
+    "name": "Hitmen",
+    "is_boy": true
   },
   {
     "tid": 169,
-    "name": "Chippewa Valley"
+    "name": "Chippewa Valley",
+    "is_boy": true
   },
   {
     "tid": 170,
-    "name": "Kansas City Heat"
+    "name": "Kansas City Heat",
+    "is_boy": false
   },
   {
     "tid": 171,
-    "name": "Midwest Beast Mode"
+    "name": "Midwest Beast Mode",
+    "is_boy": false
   },
   {
     "tid": 172,
-    "name": "Minnesota Motion"
+    "name": "Minnesota Motion",
+    "is_boy": false
   },
   {
     "tid": 173,
-    "name": "MN Grind"
+    "name": "MN Grind",
+    "is_boy": false
   }
 ]

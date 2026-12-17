@@ -9,6 +9,16 @@ SHAK_DIVS={'K-1st Grade Flag':('K-1',(5,7)), 'K-1':('K-1',(5,7)), '2nd-3rd Grade
 ALIASES={'K-1':{'Lime Green':1,'Green':2,'Blue':3,'Red':4,'Black':5},'2nd-3rd':{'Neon':6,'Grey':7,'Green':8,'Light Blue':9,'Blue':9,'White':10,'Purple':11,'Orange':12,'Yellow':13},'Girls 4-5':{'Pink':14,'Purple':15,'Red':16},'Girls 6-8':{'Black':17,'Lime Green':18,'Orange':19}}
 DIV_RE=re.compile(r'\d+U(?: - Girls)?|Girls Varsity')
 
+# Keep GitHub's two existing manual display-name corrections reproducible.
+DISPLAY_NAMES={'Grind 10U White':'Grind White','Grind 10U Black':'Grind Black'}
+
+def is_boys_division(label):
+    # The source labels girls divisions explicitly; otherwise ordinary U/grade
+    # divisions are treated as boys/open, following the Shakopee SQL seed.
+    if 'girls' in label.casefold():return False
+    if label in ('K-1','2nd-3rd') or re.fullmatch(r'\d+U',label):return True
+    raise ValueError(f'Unknown team division: {label!r}')
+
 def clean(v): return re.sub(r'\s+',' ',str(v)).strip()
 def strip_seed(v): return re.sub(r'^\[\d+\]\s*','',clean(v))
 def num(v):
@@ -19,9 +29,9 @@ def dump(path,obj): path.write_text(json.dumps(obj,indent=2,ensure_ascii=False,a
 def convert(source,out,include_referees=False):
     out.mkdir(parents=True,exist_ok=True)
     tables={k:[] for k in TABLES}
-    indexes={k:{} for k in ('tournaments','teams','divisions')}; div_labels={}; team_div_labels={}; provenance=[]; notes=[]; counts={}; fields={}; cross_seen={}; standings=set(); game_team_keys=set()
+    indexes={k:{} for k in ('tournaments','teams','divisions','dates')}; div_labels={}; team_div_labels={}; provenance=[]; notes=[]; counts={}; fields={}; cross_seen={}; standings=set(); game_team_keys=set()
     def entity(table,key,attrs):
-        ids={'tournaments':'tourid','teams':'tid','divisions':'divid'}
+        ids={'tournaments':'tourid','teams':'tid','divisions':'divid','dates':'dateid'}
         if key not in indexes[table]:
             i=len(tables[table])+1;indexes[table][key]=i;tables[table].append({ids[table]:i,**attrs})
         return indexes[table][key]
@@ -37,7 +47,7 @@ def convert(source,out,include_referees=False):
         # Keep division in the identity key, not in the display name.
         # Source-embedded identifiers (e.g. Grind 8U White) remain intact.
         key=(name.casefold(),label)
-        i=entity('teams',key,{'name':name});team_div_labels[i]=label;return i
+        i=entity('teams',key,{'name':DISPLAY_NAMES.get(name,name),'is_boy':is_boys_division(label)});team_div_labels[i]=label;return i
     def event(name):return entity('tournaments',name,{'name':name})
     def ages(label):
         if label=='Girls Varsity':return (None,None)
@@ -54,18 +64,21 @@ def convert(source,out,include_referees=False):
         code=int(n.group(1)) if not n.group(2) else 100+int(n.group(1))*10+ord(n.group(2).upper())-64
         if code in m.values(): raise ValueError(f'Field code collision: {key}')
         m[key]=code;return code
+    def date_id(day):
+        value=dt.date.fromisoformat(day)
+        return entity('dates',value,{'day':value.day,'month':value.month,'year':value.year})
     def add_game(tid,div,day,field,ref,home,away,hs,as_,src):
         if home==away:raise ValueError(f'Self-match: {src}')
         i=len(tables['games'])+1
-        tables['games'].append(dict(gameid=i,field=field,referee=ref,divid=div,date=day,tourid=tid,home_team_id=home,away_team_id=away))
+        tables['games'].append(dict(gameid=i,field=field,referee=ref,divid=div,dateid=date_id(day),tourid=tid,home_team_id=home,away_team_id=away))
         tables['stats'] += [dict(gameid=i,tid=home,score=num(hs)),dict(gameid=i,tid=away,score=num(as_))]
         provenance.append(dict(gameid=i,sources=[src]));game_team_keys.update((home,away));return i
     files=sorted(source.glob('*.xlsx'));shak=[p for p in files if 'Shakopee' in p.name];others=[p for p in files if p.name.endswith('Standings_and_Results.xlsx')]
     if len(shak)!=1 or len(others)!=7: raise ValueError('Expected one Shakopee and seven standings/results workbooks; use the supplied folder.')
     p=shak[0];tid=event(SHAK_NAME)
     for index,n in enumerate(SHAK_TEAMS,1):
-        i=entity('teams',('Shakopee',n),{'name':n})
         label= 'K-1' if index<=5 else '2nd-3rd' if index<=13 else 'Girls 4-5' if index<=16 else 'Girls 6-8'
+        i=entity('teams',('Shakopee',n),{'name':n,'is_boy':is_boys_division(label)})
         team_div_labels[i]=label
         # Shakopee roster is explicit even if a team has no completed game.
         standings.add((tid,i))
@@ -132,6 +145,25 @@ def convert(source,out,include_referees=False):
     appearances={(g['tourid'],i) for g in tables['games'] for i in (g['home_team_id'],g['away_team_id'])}
     tables['registers']=[{'tid':i,'tourid':t} for t,i in sorted(appearances|standings)]
     validate(tables)
+    category={r['tid']:r['is_boy'] for r in tables['teams']}
+    # Validate every team's category using its source division, not its name.
+    for i,label in team_div_labels.items():
+        if category[i]!=is_boys_division(label):raise ValueError(f'Category mismatch for team {i}')
+    for g,p in zip(tables['games'],provenance):
+        label=div_labels[g['divid']]
+        # Crossover records involve age groups, not boys/girls crossovers.
+        expected=False if 'girls' in label.casefold() else True
+        if category[g['home_team_id']]!=expected or category[g['away_team_id']]!=expected:
+            raise ValueError(f'Game category does not match source division: {p}')
+    # Event-level summary counts unique registrations and completed games.
+    gender_by_event=[]
+    for t in tables['tournaments']:
+        tid=t['tourid']
+        teams=collections.Counter(category[r['tid']] for r in tables['registers'] if r['tourid']==tid)
+        games=collections.Counter(category[g['home_team_id']] for g in tables['games'] if g['tourid']==tid)
+        gender_by_event.append({'tourid':tid,'tournament':t['name'],'boys_open_registrations':teams[True],
+                                'girls_registrations':teams[False],'boys_open_games':games[True],
+                                'girls_games':games[False],'has_both':bool(teams[True] and teams[False])})
     # Preserve standings-only teams in Teams.
     ids={k:{r[col] for r in tables[k]} for k,col in [('tournaments','tourid'),('teams','tid'),('divisions','divid'),('games','gameid')]}
     for k,v in ids.items():assert len(v)==len(tables[k])
@@ -144,7 +176,7 @@ def convert(source,out,include_referees=False):
     assert sum(x['new_games'] for x in counts.values())==len(tables['games'])
     for k,v in tables.items():dump(out/f'{k}.json',v)
     dump(out/'game_provenance.json',provenance)
-    report={'record_counts':{k:len(v) for k,v in tables.items()},'files':counts,'duplicate_crossover_rows_removed':sum(x['source_game_rows']-x['new_games'] for x in counts.values()),'validation':'PASS: exact SQL column names, unique primary keys (including Registers), all foreign keys resolve, every game team is registered, exactly two scores per game with correct team IDs','null_fields':sum(g['field'] is None for g in tables['games']),'null_referees':sum(g['referee'] is None for g in tables['games']),'division_labels':div_labels,'team_division_labels':team_div_labels,'registration_basis':'Unique union of scored game appearances, tournament standings, and explicit Shakopee team roster; no duplicate team/tournament pairs','field_codes_by_tournament':fields,'standings_team_event_pairs_without_games':[{'tourid':t,'tid':i} for t,i in sorted(standings-appearances)],'notes':notes,'assumptions':['Shakopee: use completed games in main export, not overlapping Revised/Sheet1 schedules. Carry forward October 3 date through blank/Champ cells. Shakopee grade-age mapping and team order match existing SQL seed. October short names mapped to existing SQL seed (Blue and Light Blue in 2nd-3rd both map to Light Blue).','Tournament standings rows are used for team discovery, not scores; scores come from game listings only.','Team identity: case-insensitive exact name plus age/girls division; preserve color variants; do not merge uncertain aliases. Display names omit converter-added division suffixes; original source identifiers (including Shakopee seed names and embedded age identifiers) are retained. Resolve teams by tid, not name.','U divisions: max_age is numeric label, not verified eligibility; min_age unknown (null). Girls Varsity ages unknown. Distinct division IDs preserve labels via this report only. Crossover categories retain separate IDs.','Ultimate Warfare exports kept as separate tournament sessions because dates differ. Great Lakes title year inferred from game dates.','Tournament field labels encoded as integers (simple field numbers unchanged; lettered codes 100+10*number+letter position); duplicate crossovers with conflicting field labels use null.','Tournament exports do not designate home/away; first listed team is home for schema purposes.',('Shakopee Ref #1 retained except Forfeit/N/A; tournament referee data unavailable.' if include_referees else 'Referees omitted (null) to avoid publishing personal names; no contact or player data exported. Use --include-referees only for an approved private dataset.'), 'Younger Ultimate Warfare bracket placeholders resolved using winners of scored semifinal games B1 and B2.','Output is a complete replacement seed, not an append to existing data. Do not run current DROP TABLE migration against a populated database.']}
+    report={'record_counts':{k:len(v) for k,v in tables.items()},'files':counts,'duplicate_crossover_rows_removed':sum(x['source_game_rows']-x['new_games'] for x in counts.values()),'validation':'PASS: exact SQL column names, unique primary keys, unique valid calendar dates, all foreign keys resolve, team categories agree with division headings, every game team is registered, exactly two scores per game with correct team IDs','null_fields':sum(g['field'] is None for g in tables['games']),'null_referees':sum(g['referee'] is None for g in tables['games']),'division_labels':div_labels,'team_division_labels':team_div_labels,'category_counts':{'boys_open_teams':sum(category.values()),'girls_teams':len(category)-sum(category.values())},'category_by_tournament':gender_by_event,'registration_basis':'Unique union of scored game appearances, tournament standings, and explicit Shakopee team roster; no duplicate team/tournament pairs','field_codes_by_tournament':fields,'standings_team_event_pairs_without_games':[{'tourid':t,'tid':i} for t,i in sorted(standings-appearances)],'notes':notes,'assumptions':['Shakopee: use completed games in main export, not overlapping Revised/Sheet1 schedules. Carry forward October 3 date through blank/Champ cells. Shakopee grade-age mapping and team order match existing SQL seed. October short names mapped to existing SQL seed (Blue and Light Blue in 2nd-3rd both map to Light Blue).','Tournament standings rows are used for team discovery, not scores; scores come from game listings only.','Teams.is_boy is false for explicitly labeled girls divisions (including Girls Varsity and Shakopee girls grades), true for other age/grade divisions following the SQL seed convention. True denotes boys/open, not independently verified athlete gender.','Dates are unique calendar days across every tournament; first-seen IDs preserve Shakopee date IDs 1–4. Games reference dateid, not a date string.','Team identity: case-insensitive exact name plus age/girls division; preserve color variants; do not merge uncertain aliases. Display names omit converter-added division suffixes; original source identifiers (including Shakopee seed names and meaningful embedded age identifiers) are retained, except two existing GitHub display-name corrections. Resolve teams by tid, not name.','U divisions: max_age is numeric label, not verified eligibility; min_age unknown (null). Girls Varsity ages unknown. Distinct division IDs preserve labels via this report only. Crossover categories retain separate IDs.','Ultimate Warfare exports kept as separate tournament sessions because dates differ. Great Lakes title year inferred from game dates.','Tournament field labels encoded as integers (simple field numbers unchanged; lettered codes 100+10*number+letter position); duplicate crossovers with conflicting field labels use null.','Tournament exports do not designate home/away; first listed team is home for schema purposes.',('Shakopee Ref #1 retained except Forfeit/N/A; tournament referee data unavailable.' if include_referees else 'Referees omitted (null) to avoid publishing personal names; no contact or player data exported. Use --include-referees only for an approved private dataset.'), 'Younger Ultimate Warfare bracket placeholders resolved using winners of scored semifinal games B1 and B2.','Output is a complete replacement seed, not an append to existing data. Do not run current DROP TABLE migration against a populated database.']}
     dump(out/'validation_report.json',report);print(json.dumps(report['record_counts'],indent=2));print('source game rows',sum(v['source_game_rows'] for v in counts.values()))
 
 if __name__=='__main__':

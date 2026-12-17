@@ -6,6 +6,8 @@ from psycopg import sql
 
 from validate_json import TABLES, IDENTITY_TABLES, read_tables, validate
 
+# TABLES loads Dates before Games and advances its identity sequence.
+
 def load(folder, dsn):
     tables = read_tables(folder)
     validate(tables)
