@@ -23,7 +23,7 @@ func (r *Repository) getTeamById(id int64) (Team, error) {
 		SELECT *
 		FROM Teams T
 		WHERE T.tid = ($1)
-	`, id).Scan(&team.Tid, &team.Name)
+	`, id).Scan(&team.Tid, &team.Name, &team.IsBoy)
 	if err != nil {
 		fmt.Println("Error in repo layer: ")
 		fmt.Println(err)
@@ -36,7 +36,7 @@ func (r *Repository) getTeamById(id int64) (Team, error) {
 func (r *Repository) getTeamsByTournamentId(id int64) ([]Team, error) {
 	var teams []Team
 	rows, err := r.db.Query(context.Background(), `
-		SELECT T.tid, T.name
+		SELECT T.tid, T.name, T.is_boy
 		FROM Registers R, Teams T
 		WHERE R.tid = T.tid AND R.tourid = ($1)
 	`, id)
@@ -46,7 +46,7 @@ func (r *Repository) getTeamsByTournamentId(id int64) ([]Team, error) {
 	}
 	for rows.Next() {
 		var team Team
-		err := rows.Scan(&team.Tid, &team.Name)
+		err := rows.Scan(&team.Tid, &team.Name, &team.IsBoy)
 		if err != nil {
 			fmt.Println("Error in repo layer")
 			fmt.Println(err)
