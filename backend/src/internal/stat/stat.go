@@ -6,9 +6,10 @@ type Stat struct {
 	Score int `json:"score"`
 }
 
-type AvgScore struct {
+type AvgScoreByTeam struct {
 	Tid int64 `json:"tid"`
 	AvgScore float64 `json:"avg_score"`
+	IsBoy bool `json:"is_boy"`
 	Name string `json:"name"`
 }
 
