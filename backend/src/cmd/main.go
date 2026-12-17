@@ -70,6 +70,7 @@ func main() {
 	mux.HandleFunc("GET /stat/score", statHandler.GetScoreByTeamIdAndTournamentId)
 	mux.HandleFunc("GET /stat/standing", statHandler.GetStandingByTeamIdAndTournamentId)
 	mux.HandleFunc("GET /stat/score/avg/division", statHandler.GetAvgScoreOfDivisionByTournamentId)
+	mux.HandleFunc("GET /stat/rank", statHandler.GetRankInTournament)
 
 	fmt.Printf("Server listen on port: %d\n", PORT)
 	http.ListenAndServe(fmt.Sprintf(":%d", PORT), middlewares.CorsMiddleware(mux))
