@@ -1,4 +1,4 @@
-import { useNavigate, useParams, useSearchParams } from "react-router";
+import { useParams } from "react-router";
 
 export type TournamentStat = {
     tourid: number,
@@ -9,7 +9,6 @@ export type TournamentStat = {
 
 const TournamentStatCard = ({stat} : {stat: TournamentStat}) => {
     const {tid} = useParams();
-    const navigate = useNavigate();
     return (
         <tr className="border-2 cursor-pointer" onClick={() => window.location.replace(`/team/${tid}?tourid=${stat.tourid}&state=games`)}>
             <td className="p-[1em]">{stat.name}</td>
