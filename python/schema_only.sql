@@ -1,5 +1,5 @@
--- DDL only from backend/src/migrations/table.sql (Git blob 052765c4e516c64ebc89a477efe67b6f0d758577).
--- Use in a fresh database; does not drop tables or insert the old seed.
+-- DDL only from backend/src/migrations/table.sql (Git blob 98f05cb2cbcd839377f236498edffdad8c64bc46).
+-- Run in a fresh development database. No destructive statements or seed inserts.
 CREATE TABLE IF NOT EXISTS Tournaments (
     tourid BIGINT GENERATED ALWAYS AS IDENTITY,
     name TEXT,
@@ -9,6 +9,7 @@ CREATE TABLE IF NOT EXISTS Tournaments (
 CREATE TABLE IF NOT EXISTS Teams (
     tid BIGINT GENERATED ALWAYS AS IDENTITY,
     name TEXT,
+    is_boy BOOLEAN,
     PRIMARY KEY (tid)
 );
 
@@ -19,12 +20,21 @@ CREATE TABLE IF NOT EXISTS Divisions (
     PRIMARY KEY (divid)
 );
 
+CREATE TABLE IF NOT EXISTS Dates (
+    dateid BIGINT GENERATED ALWAYS AS IDENTITY,
+    day int,
+    month int,
+    year int,
+    PRIMARY KEY (dateid),
+    UNIQUE (year, month, day)
+);
+
 CREATE TABLE IF NOT EXISTS Games (
     gameid BIGINT GENERATED ALWAYS AS IDENTITY,
     field int,
     referee TEXT,
     divid BIGINT NOT NULL,
-    date Date,
+    dateid BIGINT,
     tourid BIGINT NOT NULL,
     home_team_id BIGINT,
     away_team_id BIGINT,
@@ -32,7 +42,8 @@ CREATE TABLE IF NOT EXISTS Games (
     FOREIGN KEY (divid) REFERENCES Divisions ON DELETE NO ACTION,
     FOREIGN KEY (tourid) REFERENCES Tournaments ON DELETE NO ACTION,
     FOREIGN KEY (home_team_id) REFERENCES Teams ON DELETE NO ACTION,
-    FOREIGN KEY (away_team_id) REFERENCES Teams ON DELETE NO ACTION
+    FOREIGN KEY (away_team_id) REFERENCES Teams ON DELETE NO ACTION,
+    FOREIGN KEY (dateid) REFERENCES Dates ON DELETE NO ACTION
 );
 
 CREATE TABLE IF NOT EXISTS Stats (

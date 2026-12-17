@@ -1,4 +1,4 @@
-"""Validate the six-table My7on7 JSON seed before importing it."""
+"""Validate the seven-table My7on7 JSON seed before importing it."""
 import argparse
 import collections
 import datetime
@@ -7,13 +7,14 @@ from pathlib import Path
 
 TABLES = {
     'tournaments': ('tourid', 'name'),
-    'teams': ('tid', 'name'),
+    'teams': ('tid', 'name', 'is_boy'),
     'divisions': ('divid', 'min_age', 'max_age'),
+    'dates': ('dateid', 'day', 'month', 'year'),
     'registers': ('tid', 'tourid'),
-    'games': ('gameid', 'field', 'referee', 'divid', 'date', 'tourid', 'home_team_id', 'away_team_id'),
+    'games': ('gameid', 'field', 'referee', 'divid', 'dateid', 'tourid', 'home_team_id', 'away_team_id'),
     'stats': ('gameid', 'tid', 'score'),
 }
-IDENTITY_TABLES = {'tournaments', 'teams', 'divisions', 'games'}
+IDENTITY_TABLES = {'tournaments', 'teams', 'divisions', 'dates', 'games'}
 
 
 def require(condition, message):
@@ -44,6 +45,17 @@ def validate(tables):
             require(isinstance(row['name'], str) and row['name'].strip(),
                     f'{name}: invalid name')
 
+    for row in tables['teams']:
+        require(type(row['is_boy']) is bool, f"Teams: boolean is_boy required for team {row['tid']}")
+
+    calendar = set()
+    for row in tables['dates']:
+        parts = (row['year'], row['month'], row['day'])
+        require(all(type(value) is int for value in parts), f'Dates: non-integer calendar date {row}')
+        value = datetime.date(*parts)  # Reject invalid months, days and leap dates.
+        require(value not in calendar, f'Dates: duplicate calendar date {row}')
+        calendar.add(value)
+
     registrations = set()
     for row in tables['registers']:
         pair = row['tid'], row['tourid']
@@ -69,10 +81,10 @@ def validate(tables):
         scores[gid].add(tid)
 
     for g in tables['games']:
-        gid, did, event, home, away = (g[k] for k in
-            ('gameid', 'divid', 'tourid', 'home_team_id', 'away_team_id'))
-        require(all(type(v) is int for v in (did, event, home, away)) and
-                did in ids['divisions'] and event in ids['tournaments'] and
+        gid, did, dateid, event, home, away = (g[k] for k in
+            ('gameid', 'divid', 'dateid', 'tourid', 'home_team_id', 'away_team_id'))
+        require(all(type(v) is int for v in (did, dateid, event, home, away)) and
+                did in ids['divisions'] and dateid in ids['dates'] and event in ids['tournaments'] and
                 home in ids['teams'] and away in ids['teams'], f'Games: invalid foreign key {gid}')
         require(home != away, f'Games: self-match {gid}')
         require((home, event) in registrations and (away, event) in registrations,
@@ -82,8 +94,6 @@ def validate(tables):
                 f'Games: invalid field {gid}')
         require(g['referee'] is None or isinstance(g['referee'], str),
                 f'Games: invalid referee {gid}')
-        require(isinstance(g['date'], str), f'Games: invalid date {gid}')
-        datetime.date.fromisoformat(g['date'])
 
     return {name: len(tables[name]) for name in TABLES}
 
@@ -98,4 +108,4 @@ if __name__ == '__main__':
     p.add_argument('folder', type=Path)
     args = p.parse_args()
     print(json.dumps(validate(read_tables(args.folder)), indent=2))
-    print('PASS: schema, primary keys, foreign keys, registrations and scores')
+    print('PASS: schema, primary keys, foreign keys, registrations, calendar dates, team categories and scores')
