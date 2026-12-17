@@ -1,7 +1,8 @@
 export type AvgScore = {
     tid: number,
     avg_score: number,
-    name: string
+    name: string,
+    is_boy: boolean
 }
 
 type AvgScoresResponse = {
