@@ -7,6 +7,7 @@ type AvgScoresByTeamResponse struct {
 type Rank struct {
 	Tid int64 `json:"tid"`
 	TeamName string `json:"team_name"`
+	IsBoy bool `json:"is_boy"`
 	Wins int	`json:"wins"`
 	Losses int	`json:"losses"`
 	WinRate float64 `json:"win_rate"`

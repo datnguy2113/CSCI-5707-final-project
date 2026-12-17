@@ -18,6 +18,24 @@ func NewHandler(service TournamentService) *Handler {
 	}
 }
 
+func (h Handler) GetTournamentStatsByTeamId(w http.ResponseWriter, r *http.Request) {
+	id, err := strconv.ParseInt(r.PathValue("tid"), 10, 64)
+	if err != nil {
+		fmt.Println("Error in handler layer")
+		fmt.Println(err)
+	}
+	tournamentStats, err := h.service.getTournamentStatByTeamId(id)
+	if err != nil {
+		fmt.Println("Error in handler layer")
+	}
+	body, err := json.Marshal(&tournamentStats)
+	if err != nil {
+		fmt.Println("Error in handler layer")
+		fmt.Println(err)
+	}
+	w.Write(body)
+}
+
 func (h Handler) GetAllTournaments(w http.ResponseWriter, r *http.Request) {
 	tournaments, err := h.service.getAllTournaments()
 	if err != nil {

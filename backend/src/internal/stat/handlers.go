@@ -17,6 +17,20 @@ func NewHandler(service StatService) *Handler {
 	}
 }
 
+func (h *Handler) GetTeamsNumByMonth(w http.ResponseWriter, r *http.Request) {
+	teamsNum, err := h.Service.getTeamsNumByMonth()
+	if err != nil {
+		fmt.Println("Error in the handler layer")
+		fmt.Println(err)
+	}
+	body, err := json.Marshal(&teamsNum)
+	if err != nil {
+		fmt.Println("Error in the handler layer")
+		fmt.Println(err)
+	}
+	w.Write(body)
+}
+
 func (h *Handler) GetRankInTournament(w http.ResponseWriter, r *http.Request) {
 	query := r.URL.Query()
 	tourid, err := strconv.ParseInt(query.Get("tourid"), 10, 64)
@@ -112,10 +126,24 @@ func (h *Handler) GetAvgScoresByTournamentId(w http.ResponseWriter, r *http.Requ
 		fmt.Println(err)
 		return
 	}
-	avgScores, err := h.Service.getAvgScoresByTournamentId(tourid)
-	if err != nil {
-		fmt.Println("Error in handler layer")
-		return
+	var avgScores []AvgScoreByTeam
+	sort := query.Get("sort")
+	if sort != "" {
+		isBoy := false
+		if sort == "boy" {
+			isBoy = true
+		}
+		avgScores, err = h.Service.getAvgScoreByGenderAndTournamentId(tourid, isBoy)
+		if err != nil {
+			fmt.Println("Error in handler layer")
+			return
+		}
+	} else {
+		avgScores, err = h.Service.getAvgScoresByTournamentId(tourid)
+		if err != nil {
+			fmt.Println("Error in handler layer")
+			return
+		}
 	}
 	response := &AvgScoresByTeamResponse{
 		AvgScores: avgScores,

@@ -2,6 +2,7 @@ package main
 
 import (
 	"context"
+	"final_project/src/internal/division"
 	"final_project/src/internal/game"
 	"final_project/src/internal/middlewares"
 	"final_project/src/internal/stat"
@@ -9,9 +10,10 @@ import (
 	"final_project/src/internal/tournament"
 	"final_project/src/migrations"
 	"fmt"
-	"github.com/jackc/pgx/v5/pgxpool"
 	"net/http"
 	"os"
+
+	"github.com/jackc/pgx/v5/pgxpool"
 )
 
 const (
@@ -53,9 +55,15 @@ func main() {
 	statService := stat.NewService(statRepo, *teamService)
 	statHandler := stat.NewHandler(statService)
 
+	// division
+	divisionRepo := division.NewRepository(pool)
+	divisionService := division.NewService(divisionRepo)
+	divisionHandler := division.NewHandler(divisionService)
+
 	mux.HandleFunc("GET /tournament/all", tournamentHandler.GetAllTournaments)
 	mux.HandleFunc("POST /tournament", tournamentHandler.CreateTournament)
 	mux.HandleFunc("GET /tournament/{tourid}", tournamentHandler.GetTournament)
+	mux.HandleFunc("GET /tournament/team/{tid}", tournamentHandler.GetTournamentStatsByTeamId)
 
 	mux.HandleFunc("POST /team", teamHandler.CreateTeam)
 	mux.HandleFunc("GET /team", teamHandler.GetTeamsByTournamentId)
@@ -71,6 +79,9 @@ func main() {
 	mux.HandleFunc("GET /stat/standing", statHandler.GetStandingByTeamIdAndTournamentId)
 	mux.HandleFunc("GET /stat/score/avg/division", statHandler.GetAvgScoreOfDivisionByTournamentId)
 	mux.HandleFunc("GET /stat/rank", statHandler.GetRankInTournament)
+	mux.HandleFunc("GET /stat/teams_num", statHandler.GetTeamsNumByMonth)
+
+	mux.HandleFunc("GET /division", divisionHandler.GetDivisionByTournamentId)
 
 	fmt.Printf("Server listen on port: %d\n", PORT)
 	http.ListenAndServe(fmt.Sprintf(":%d", PORT), middlewares.CorsMiddleware(mux))

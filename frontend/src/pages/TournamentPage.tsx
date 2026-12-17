@@ -14,8 +14,10 @@ import fetchAvgScoresByTournamentId from "../utils/fetchAvgScoresByTournamentId"
 import useAvgScoreByDivision from "../hooks/useAvgScoresByDivision";
 import RankList from "../components/UI/lists/RankList";
 import useRankListInTournament from "../hooks/useRankListInTournament";
+import DivisionList from "../components/UI/lists/DivisionList";
 
-type State = "games" | "teams" | "rank";
+type State = "games" | "teams" | "rank" | "division";
+type Sort = "none" | "girl" | "boy";
 
 const TournamentPage = () => {
     const {tourid} = useParams();
@@ -28,8 +30,9 @@ const TournamentPage = () => {
         initialState = searchParam.get("state") as State;
     }
     const [state, setState] = useState<State>(initialState);
-    const [teams, setTeams] = useState<Team[] | null>(null);
-    const [games, setGames] = useState<Game[] | null>(null);
+    const [teams, setTeams] = useState<Team[]>([]);
+    const [games, setGames] = useState<Game[]>([]);
+    const [sort, setSort] = useState<Sort>("none");
     const avgDivScores = useAvgScoreByDivision(Number(tourid));
     const [avgScores, setAvgScores] = useState<AvgScore[]>([]);
     const ranks = useRankListInTournament(Number(tourid));
@@ -45,57 +48,67 @@ const TournamentPage = () => {
     useEffect(() => {
         fetchTournamentById(urlList.tournamentURL + `/${tourid}`)
         .then(tournament => setTournamentName(tournament.name));
-        fetchAvgScoresByTournamentId(urlList.statURL + `/score/avg?tourid=${tourid}`)
+        fetchAvgScoresByTournamentId(urlList.statURL + `/score/avg?tourid=${tourid}${sort != "none" ? `&sort=${sort}` : ""}`)
         .then(avgScores => {
-            console.log(avgScores);
             setAvgScores(avgScores)
         })
-    }, [])
+    }, [sort])
 
     useEffect(() => {
         if (state === "teams") {
-            fetchTeamByTournamentId(urlList.teamURL + `?tourid=${tourid}`)
+            fetchTeamByTournamentId(urlList.teamURL + `?tourid=${tourid}${sort !== "none" ? `&sort=${sort}` : ""}`)
             .then(teams => setTeams(teams));
         }
         else if (state === "games"){
             fetchGamesByTournamentId(urlList.gameURL + `?tourid=${tourid}`)
             .then(games => setGames(games));
         }
-    }, [state]);
+    }, [state, sort]);
     
 
     return (
         <div>
-            <div>
-                <p className="text-3xl font-bold">{tournamentName}</p>
+            <div className="flex flex-col gap-5">
+                <div>
+                    <p className="text-[1.3rem] font-bold">{tournamentName}</p>
+                </div>
                 {state === "teams" && <Chart
-                    bars={avgScores.map(avgScore => {
+                    bars={avgScores.map((avgScore, i) => {
                         return {
-                            xLabel: avgScore.name,
+                            xLabel: `${i + 1}`,
                             data: avgScore.avg_score,
                             color: avgScore.is_boy ? "#7EACB5" : "#BF4646"
                         }
                     })}
+                    barScale={4}
                 />}
                 {state === "rank" && <Chart
                     bars={ranks.map((rank, i) => {
                         return {
-                            xLabel: `${i + 1} ${rank.team_name}`,
-                            data: rank.win_rate * 20
+                            xLabel: `${i + 1}`,
+                            data: rank.win_rate,
+                            color: rank.is_boy ? "#7EACB5" : "#BF4646"
                         }
                     })}
+                    barScale={100}
                 />}
-                {/* <Chart
-                    bars={avgDivScores.map(avgScore => {
-                        return {
-                            xLabel: `${avgScore.min_age} - ${avgScore.max_age}`,
-                            data: avgScore.avg_score
-                        }
-                    })}
-                /> */}
-                <div className="flex gap-4">
+                {state === "division" && 
+                (<>
+                    <p className="font-semibold">Average Score By Age</p>
+                    <Chart
+                        bars={avgDivScores.map(avgScore => {
+                            return {
+                                xLabel: `${avgScore.min_age} - ${avgScore.max_age}`,
+                                data: avgScore.avg_score
+                            }
+                        })}
+                        barScale={8}
+                    />
+                </>
+                )}
+                <div className="flex">
                     <button 
-                        className="border-2 p-[.5em] rounded-[.5em] cursor-pointer font-bold"
+                        className="p-[.5em] cursor-pointer font-bold grow"
                         style={
                             {
                                 backgroundColor: state == "games" ? "black" : "white",
@@ -105,13 +118,12 @@ const TournamentPage = () => {
                         onClick={() => {
                             setState("games");
                             handleUrlChange("games");
-                            setTeams(null);
                         }}
                     >
                         Games
                     </button>
                     <button 
-                        className="border-2 p-[.5em] rounded-[.5em] cursor-pointer font-bold"
+                        className="p-[.5em] cursor-pointer font-bold grow"
                         style={
                             {
                                 backgroundColor: state == "teams" ? "black" : "white",
@@ -121,13 +133,12 @@ const TournamentPage = () => {
                         onClick={() => {
                             setState("teams");
                             handleUrlChange("teams");
-                            setGames(null);
                         }}
                     >
                         Teams
                     </button>
                     <button
-                        className="border-2 p-[.5em] rounded-[.5em] cursor-pointer font-bold"
+                        className="p-[.5em] cursor-pointer font-bold grow"
                         style={
                             {
                                 backgroundColor: state == "rank" ? "black" : "white",
@@ -137,27 +148,54 @@ const TournamentPage = () => {
                         onClick={() => {
                             setState("rank");
                             handleUrlChange("rank");
-                            setGames(null);
-                            setTeams(null);
                         }}
                     >
                         Rank
                     </button>
+                    <button
+                        className="p-[.5em] cursor-pointer font-bold grow"
+                        style={
+                            {
+                                backgroundColor: state === "division" ? "black" : "white",
+                                color: state == "division" ? "white" : "black"
+                            }
+                        }
+                        onClick={() => {
+                            setState("division");
+                            handleUrlChange("division");
+                        }}
+                    >
+                        Divison
+                    </button>
                 </div>
-                {teams && 
+                {(state === "teams" || state === "rank") && (
+                    <div className="flex gap-4 font-bold self-end items-center">
+                        <label >Sort:</label>
+                        <select className="p-[1em] bg-[#EDDCC6] border-2" value={sort} onChange={e => setSort(e.target.value as Sort)}>
+                            <option value="none">None</option>
+                            <option value="girl">Girl</option>
+                            <option value="boy">Boy</option>
+                        </select>
+                    </div>
+                )}
+                {state === "teams" &&
                     <>
-                        <p>{`Number of team: ${teams.length}`}</p>
                         <TeamList
                             teams={teams}
                         />
                 </>}
-                {games && <GameList
+                {state === "games" && <GameList
                     games={games}
                 />}
                 {
                     state === "rank" && <RankList
                                             tourid={Number(tourid)}
                     />
+                }
+                {
+                    state === "division" && <DivisionList
+                                                tourid={Number(tourid)}
+                                            />
                 }
             </div>
         </div>

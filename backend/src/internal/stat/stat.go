@@ -26,3 +26,8 @@ type Score struct {
 	Name string `json:"name"`
 }
 
+type TeamsNumByMonth struct {
+	Month int `json:"month"`
+	TeamsNum int `json:"teams_num"`
+}
+

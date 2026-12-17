@@ -4,6 +4,7 @@ type TeamService interface {
 	getTeamById(id int64) (Team,error)
 	createTeam(req CreateTeamRequest) (int64, error)
 	GetTeamsByTournamentId(id int64) ([]Team, error)
+	GetTeamsByGenderAndTournamentId(tourid int64, isBoy bool) ([]Team, error)
 }
 
 
@@ -27,5 +28,9 @@ func (s *Service) getTeamById(id int64) (Team,error) {
 
 func (s *Service) createTeam(req CreateTeamRequest) (int64, error) {
 	return s.repo.createTeam(req)
+}
+
+func (s *Service) GetTeamsByGenderAndTournamentId(tourid int64, isBoy bool) ([]Team, error) {
+	return s.repo.getTeamsByGenderAndTournamentId(tourid, isBoy)
 }
 

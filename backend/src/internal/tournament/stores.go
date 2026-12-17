@@ -16,13 +16,50 @@ func NewRepository(db *pgxpool.Pool) *Repository {
 	}
 }
 
+func (r *Repository) getTournamentsByTeamId(tid int64) ([]TournamentStatForTeam, error) {
+	var tournamentStats []TournamentStatForTeam
+	rows, err := r.db.Query(context.Background(), `
+		SELECT  T.tourid, 
+				T.name, 
+				COUNT (*) AS game_played, 
+				AVG (S.score) AS avg_score
+		FROM Tournaments T, Registers R, Games G, Stats S
+		WHERE R.tid = ($1) AND 
+		R.tourid = T.tourid AND
+		G.tourid = T.tourid AND
+		G.gameid = S.gameid AND
+		S.tid = ($1)
+		GROUP BY T.tourid
+	`, tid);
+	if err != nil {
+		fmt.Println("Error in the repo layer")
+		fmt.Println(err)
+	}
+	for rows.Next() {
+		var tournamentStat TournamentStatForTeam
+		err = rows.Scan(
+			&tournamentStat.Tourid,
+			&tournamentStat.Name,
+			&tournamentStat.GamesPlayed,
+			&tournamentStat.AvgScore,
+		)
+		if err != nil {
+			fmt.Println("Error in the repo layer")
+			fmt.Println(err)
+		}
+		tournamentStats = append(tournamentStats, tournamentStat)
+	}
+	return tournamentStats, err
+}
+
 func (r *Repository) getTournamentById(id int64) (Tournament, error) {
 	var tournament Tournament
 	err := r.db.QueryRow(context.Background(), `
-		SELECT *
-		FROM Tournaments T
-		WHERE T.tourid = ($1)
-	`, id).Scan(&tournament.Tourid, &tournament.Name)
+		SELECT T.tourid, T.name, D.day, D.month, D.year, COUNT (*) AS teams_num
+		FROM Tournaments T, Dates D, Registers R
+		WHERE T.tourid = ($1) AND T.dateid = D.dateid AND T.tourid = R.tourid
+		GROUP BY T.tourid, T.name, D.day, D.month, D.year
+	`, id).Scan(&tournament.Tourid, &tournament.Name, &tournament.Day, &tournament.Month, &tournament.Year, &tournament.TeamsNum)
 	if err != nil {
 		fmt.Println(err)
 	}
@@ -32,8 +69,11 @@ func (r *Repository) getTournamentById(id int64) (Tournament, error) {
 func (r *Repository) getAllTournament() ([]Tournament, error) {
 	var tournaments []Tournament
 	rows, err := r.db.Query(context.Background(), `
-		SELECT *
-		FROM Tournaments T
+		SELECT T.tourid, T.name, D.day, D.month, D.year, COUNT (*) AS teams_num
+		FROM Tournaments T, Dates D, Registers R
+		WHERE T.dateid = D.dateid AND
+		R.tourid = T.tourid
+		GROUP BY T.tourid, T.name, D.day, D.month, D.year
 	`)
 	if err != nil {
 		fmt.Println("Error  happened in repo layer")
@@ -41,7 +81,13 @@ func (r *Repository) getAllTournament() ([]Tournament, error) {
 	}
 	for rows.Next() {
 		var tournament Tournament
-		err := rows.Scan(&tournament.Tourid, &tournament.Name)
+		err := rows.Scan(
+			&tournament.Tourid, 
+			&tournament.Name, 
+			&tournament.Day, 
+			&tournament.Month, 
+			&tournament.Year, 
+			&tournament.TeamsNum)
 		if err != nil {
 			fmt.Println("Error happened in repo layer")
 			fmt.Println(err)

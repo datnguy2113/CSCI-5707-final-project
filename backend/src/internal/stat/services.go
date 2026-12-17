@@ -12,10 +12,12 @@ type StatService interface {
 	getStatsByGameId(gameId int64) ([]Stat, error)
 	getStatsByTeamId(gameId int64) ([]Stat, error)
 	getAvgScoresByTournamentId(id int64) ([]AvgScoreByTeam, error)
+	getAvgScoreByGenderAndTournamentId(id int64, isBoy bool) ([]AvgScoreByTeam, error)
 	getScoreByTeamIdAndTournamentId(tid int64, tourid int64) ([]Score, error)
 	getStandingByTeamIdInTournamentId(tid int64, tourid int64) (Standing, error)
 	getAverageScoreOfDivisionByTournamentId(tourid int64) ([]AvgScoreByDivision, error)
 	getRankByTournamentId(tourid int64) ([]Rank, error)
+	getTeamsNumByMonth() ([]TeamsNumByMonth, error)
 }
 
 type Service struct {
@@ -46,8 +48,16 @@ func (s *Service) getScoreByTeamIdAndTournamentId(tid int64, tourid int64) ([]Sc
 	return s.repo.getScoreByTeamIdAndTournamentId(tid, tourid)
 }
 
+func (s *Service) getAvgScoreByGenderAndTournamentId(id int64, isBoy bool) ([]AvgScoreByTeam, error) {
+	return s.repo.getAvgScoreByGenderAndTournamentId(id, isBoy)
+}
+
 func (s *Service) getAverageScoreOfDivisionByTournamentId(tourid int64) ([]AvgScoreByDivision, error) {
 	return s.repo.getAverageScoreByDivisionInTournament(tourid)
+}
+
+func (s *Service) getTeamsNumByMonth() ([]TeamsNumByMonth, error) {
+	return s.repo.getTeamsNumByMonth()
 }
 
 func (s *Service) getStandingByTeamIdInTournamentId(tid int64, tourid int64) (Standing, error) {
@@ -89,6 +99,7 @@ func (s *Service) getRankByTournamentId(tourid int64) ([]Rank, error) {
 			Losses: int(losses),
 			TeamName: team.Name,
 			WinRate: winRate,
+			IsBoy: team.IsBoy,
 		})
 	}
 	slices.SortFunc(ranks, func(a, b Rank) int {

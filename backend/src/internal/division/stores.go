@@ -3,18 +3,43 @@ package division
 import (
 	"context"
 	"fmt"
-
-	"github.com/jackc/pgx/v5"
+	"github.com/jackc/pgx/v5/pgxpool"
 )
 
 type Repository struct {
-	db *pgx.Conn
+	db *pgxpool.Pool
 }
 
-func NewRepository(db *pgx.Conn) *Repository {
+func NewRepository(db *pgxpool.Pool) *Repository {
 	return &Repository{
 		db: db,
 	}
+}
+
+func (r *Repository) getDivisionByTournamentId(tourid int64) ([]Division, error) {
+	var divisions []Division
+	rows, err := r.db.Query(context.Background(), `
+		SELECT DISTINCT D.divid, D.min_age, D.max_age
+		FROM Games G, Divisions D
+		WHERE G.tourid = ($1) AND
+		G.divid = D.divid
+		ORDER BY min_age
+	`, tourid)
+	if err != nil {
+		fmt.Println("Error in repo layer")
+		fmt.Println(err)
+	}
+	for rows.Next() {
+		var division Division
+		err := rows.Scan(&division.DivId, &division.MinAge, &division.MaxAge)
+		if err != nil {
+			fmt.Println("Error in repo layer")
+			fmt.Println(err)
+		}
+		divisions = append(divisions, division)
+	}
+	return divisions, err
+
 }
 
 func (r *Repository) getDivisionById(id int64) (Division, error) {

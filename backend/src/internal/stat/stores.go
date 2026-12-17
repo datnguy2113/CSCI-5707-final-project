@@ -17,6 +17,27 @@ func NewRepository(db *pgxpool.Pool) *Repository {
 	}
 }
 
+func (r *Repository) getTeamsNumByMonth() ([]TeamsNumByMonth,error) {
+	var teamsNum []TeamsNumByMonth
+	rows, err := r.db.Query(context.Background(), `
+		SELECT D.month, COUNT (DISTINCT S.tid) as teams_num
+		FROM Games G, Dates D, Stats S
+		WHERE G.dateid = D.dateid AND
+		G.gameid = S.gameid
+		GROUP BY D.month
+	`)
+	for rows.Next() {
+		var num TeamsNumByMonth
+		err = rows.Scan(&num.Month, &num.TeamsNum)
+		if err != nil {
+			fmt.Println("Error in repo layer")
+			fmt.Println(err)
+		}
+		teamsNum = append(teamsNum, num)
+	}
+	return teamsNum, err
+} 
+
 func (r *Repository) getAverageScoreByDivisionInTournament(tourid int64) ([]AvgScoreByDivision, error) {
 	var avgScores []AvgScoreByDivision
 	rows, err := r.db.Query(context.Background(), `
@@ -46,7 +67,7 @@ func (r *Repository) getNumberOfGamesPlayedByTeamInTournament(tid int64, tourid 
 		SELECT COUNT (*)
 		FROM Games G
 		WHERE G.tourid = ($2) AND
-		G.home_team_id = ($1) OR G.away_team_id = ($1)
+		(G.home_team_id = ($1) OR G.away_team_id = ($1))
 	`, tid, tourid).Scan(&count)
 	if err != nil {
 		fmt.Println("Error in repo layer")
@@ -117,6 +138,39 @@ func (r *Repository) getScoreByTeamIdAndTournamentId(tid int64, tourid int64) ([
 	return scores, err
 }
 
+func (r *Repository) getAvgScoreByGenderAndTournamentId(id int64, isBoy bool) ([]AvgScoreByTeam, error) {
+	var avgScores []AvgScoreByTeam
+	rows, err := r.db.Query(context.Background(), `
+		SELECT T.tid, T.name, T.is_boy, AVG (S.score) AS avg_score
+		FROM Stats S, Teams T, Games G, Registers R
+		WHERE G.tourid = ($1) AND
+		R.tourid = ($1) AND
+		R.tid = T.tid AND
+		(G.home_team_id = T.tid OR G.away_team_id = T.tid) AND
+		G.gameid = S.gameid AND
+		S.tid = T.tid AND
+		T.is_boy = ($2) AND
+		S.score > -1
+		GROUP BY T.tid
+		ORDER BY avg_score DESC
+	`, id, isBoy)
+	if err != nil {
+		fmt.Println("Error in repo layer")
+		fmt.Println(err)
+	}
+	for rows.Next() {
+		var avgScore AvgScoreByTeam
+		err := rows.Scan(&avgScore.Tid, &avgScore.Name, &avgScore.IsBoy, &avgScore.AvgScore)
+		if err != nil {
+			fmt.Println("Error in repo layer")
+			fmt.Println(err)
+		}
+		avgScores = append(avgScores, avgScore)
+	}
+	return avgScores, err
+}
+
+
 func (r *Repository) getAvgScoreByTournamentId(id int64) ([]AvgScoreByTeam, error) {
 	var avgScores []AvgScoreByTeam
 	rows, err := r.db.Query(context.Background(), `
@@ -130,6 +184,7 @@ func (r *Repository) getAvgScoreByTournamentId(id int64) ([]AvgScoreByTeam, erro
 		S.tid = T.tid AND
 		S.score > -1
 		GROUP BY T.tid
+		ORDER BY avg_score DESC
 	`, id)
 	if err != nil {
 		fmt.Println("Error in repo layer")

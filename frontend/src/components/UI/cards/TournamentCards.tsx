@@ -1,8 +1,13 @@
-import { Link } from "react-router";
+import { Link, useNavigate } from "react-router";
+import { MONTHS } from "../../../pages/HomePage";
 
 export type Tournament = {
     tourid: number,
-    name: string
+    name: string,
+    day: number,
+    month: number,
+    year: number,
+    teams_num: number
 }
 
 type TournamentCardsType = {
@@ -10,12 +15,13 @@ type TournamentCardsType = {
 }
 
 const TournamentCards = ({tournament}: TournamentCardsType) => {
+    const navigate = useNavigate();
     return (
-        <Link to={`/tournament/${tournament.tourid}`}>
-            <div className="border-[0.2em] p-[1.5em] cursor-pointer">
-                <p className="font-bold text-2xl">{tournament.name}</p>
-            </div>
-        </Link>
+        <tr className="cursor-pointer font-bold border-2 text-2xl" onClick={() => navigate(`/tournament/${tournament.tourid}`)}>
+            <td className="p-[1em]">{tournament.name}</td>
+            <td className="text-center">{`${MONTHS[tournament.month - 1]} - ${tournament.year}`}</td>
+            <td className="text-center">{tournament.teams_num}</td>
+        </tr>
     );
 };
 

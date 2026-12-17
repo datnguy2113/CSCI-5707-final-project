@@ -27,23 +27,15 @@ const GameCard = ({game}: {game: Game}) => {
                    || (game.away_team_id == context.teamId && game.away_team_score > game.home_team_score)
     }
     return (
-        <div className="flex flex-col gap-3 border-2">
-            <p>{`${MONTHS[game.month - 1]}-${game.year}`}</p>
-            <div className="flex gap-4 justify-between items-center">
-                <p className="text-2xl font-bold">{game.home_team_name}</p>
-                <div className="flex gap-3 items-center font-bold text-3xl">
-                    {showingWL && <p>{`${winning ? "W" : "L"}`}</p>}
-                    <p>{game.home_team_score}</p>
-                    <p>-</p>
-                    <p>{game.away_team_score}</p>
-                </div>
-                <p className="text-2xl font-bold">{game.away_team_name}</p>
-            </div>
-            <div>
-                <p>{`Field: ${game.field}`}</p>
-                <p>{`Referee: ${game.referee}`}</p>
-            </div>
-        </div>
+        <tr className="border-2 font-bold text-[1.1rem] text-center">
+            <td className="p-[1em] whitespace-nowrap">{`${MONTHS[game.month - 1]} ${game.year}`}</td>
+            <td>{game.home_team_name}</td>
+            <td>{game.away_team_name}</td>
+            <td className="px-[1em] whitespace-nowrap">{`${showingWL ? (winning ? "W" : "L") : ""}${game.home_team_score}-${game.away_team_score}`}</td>
+            <td className="px-[1em]">{`field: ${game.field ? game.field : "N/A"}`}</td>
+            <td className="px-[1em]">{game.referee}</td>
+        </tr>
+        
     );
 };
 
